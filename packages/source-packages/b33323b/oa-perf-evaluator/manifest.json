@@ -1,0 +1,201 @@
+{
+  "package_id": "oa-perf-evaluator",
+  "title": "Historical synthetic performance harness and candidate evaluator",
+  "label": "HISTORICAL SOURCE ONLY",
+  "status": "source-pinned; package tests and measurements not run; no current-product verification",
+  "source": {
+    "repository": "AvilaLabs/OpenATCA",
+    "commit": "b33323b10572e3ac36c64d1d054a6e8a179acaa8",
+    "contract_anchor": "tools/oa-perf/src/cli.rs",
+    "source_files": [
+      {
+        "path": ".github/workflows/ci.yml",
+        "source_sha256": "e91663cdce338137b74783e67cb905cf9e05311aed5eba51e56059e08a079350",
+        "bytes": 29102,
+        "disposition": "build-or-test-companion"
+      },
+      {
+        "path": "Cargo.lock",
+        "source_sha256": "a884758f4d67bf7883ec9d9a258cebf41beb563bc3677283bdfd42224f982fa5",
+        "bytes": 9926,
+        "disposition": "build-or-test-companion"
+      },
+      {
+        "path": "Cargo.toml",
+        "source_sha256": "d13402867b7edadafc12f0831d6812912e5cf667bcef09a1b8abfa2c70a7261c",
+        "bytes": 3156,
+        "disposition": "build-or-test-companion"
+      },
+      {
+        "path": "docs/VALIDATION.md",
+        "source_sha256": "04fa958f0ecd5ce15feb5b5389a062e33081f1bdd0fbe209951381ecf91b11c1",
+        "bytes": 13722,
+        "disposition": "build-or-test-companion"
+      },
+      {
+        "path": "rust-toolchain.toml",
+        "source_sha256": "a84ff04ed9735f00343e37e11cc030ff4a795cfe48c3b488dc6116b4a250a662",
+        "bytes": 460,
+        "disposition": "build-or-test-companion"
+      },
+      {
+        "path": "tools/oa-perf/Cargo.toml",
+        "source_sha256": "7ff8153fb281548e6d9a89db1e6bfdf943eebbe68881295a1e05d7791902ef12",
+        "bytes": 917,
+        "disposition": "package-source"
+      },
+      {
+        "path": "tools/oa-perf/src/capacity.rs",
+        "source_sha256": "263e73b78457ce1971843a0edbea51f1cac86c3c3dd48efd3cb075de4a4766ff",
+        "bytes": 141586,
+        "disposition": "package-source"
+      },
+      {
+        "path": "tools/oa-perf/src/cli.rs",
+        "source_sha256": "891587dc8dd40cf4bfafe353b41ec491889c80dfb2f0f88c811808560a122e8a",
+        "bytes": 38073,
+        "disposition": "package-source"
+      },
+      {
+        "path": "tools/oa-perf/src/clip.rs",
+        "source_sha256": "48d2802671b93fb123f3f42e5e79a5a8713d1e59c9f0f7e04733ad15bebec106",
+        "bytes": 12941,
+        "disposition": "package-source"
+      },
+      {
+        "path": "tools/oa-perf/src/gen.rs",
+        "source_sha256": "5e51590d58367a56c8d2f58b0493d6a5a427043217cc643f448cb7f39ed3a884",
+        "bytes": 36452,
+        "disposition": "package-source"
+      },
+      {
+        "path": "tools/oa-perf/src/lib.rs",
+        "source_sha256": "cbc4b8db672f9fc41b8348228c26a426590da530221cfedbfa1c3580bc7f6766",
+        "bytes": 897,
+        "disposition": "package-source"
+      },
+      {
+        "path": "tools/oa-perf/src/main.rs",
+        "source_sha256": "1997d74676d889cc8d887d7e23e6caf020c1f1c151959b1445768f146967076b",
+        "bytes": 384,
+        "disposition": "package-source"
+      },
+      {
+        "path": "tools/oa-perf/src/stats.rs",
+        "source_sha256": "779f85841d59029533397ed8a1ad933e4afeab6871b0aca87c3bd54a1da42a4b",
+        "bytes": 9807,
+        "disposition": "package-source"
+      },
+      {
+        "path": "tools/oa-perf/src/sys.rs",
+        "source_sha256": "84628025f6c454de4562a9d150cf3097f1b6a44cdf01dec0cbdcbd03c33ac44a",
+        "bytes": 2165,
+        "disposition": "package-source"
+      },
+      {
+        "path": "tools/oa-perf/tests/parallel_final.rs",
+        "source_sha256": "f0845602b2d82758aa91c897326dabdf8547b18da2826fd32ad690218be7206b",
+        "bytes": 21868,
+        "disposition": "package-test-or-example"
+      },
+      {
+        "path": "tools/oa-perf/tests/seal_line.rs",
+        "source_sha256": "1677e4011bb79208ea7483437e5d817f812952ba9ff447ad03e1bdf05a35d025",
+        "bytes": 2360,
+        "disposition": "package-test-or-example"
+      },
+      {
+        "path": "tools/sealed_guard.py",
+        "source_sha256": "92b963384cc4429bb1cf98a63952ebcd0aa9f2592a791d57c0880845b7723a11",
+        "bytes": 52327,
+        "disposition": "build-or-test-companion"
+      },
+      {
+        "path": "tools/test_sealed_guard.py",
+        "source_sha256": "4cee8b8b10e152d0b2c8b7b1e9ed987ebbe67cc65c293c80bc8c7521f56d3a1a",
+        "bytes": 31914,
+        "disposition": "build-or-test-companion"
+      },
+      {
+        "path": "tools/test_validate_candidate.py",
+        "source_sha256": "154f168757699072b9ab5f40e804626b49b8653b3e3507ad206797b6c713af64",
+        "bytes": 21394,
+        "disposition": "build-or-test-companion"
+      },
+      {
+        "path": "tools/validate_candidate.py",
+        "source_sha256": "15d63f514cace804a91b04d04f9f73a4f7bf65c35c02358141b1df75cfce4394",
+        "bytes": 51129,
+        "disposition": "build-or-test-companion"
+      }
+    ],
+    "mixed_file_ranges": [],
+    "mixed_source_context": [],
+    "manifest_path": "source/b33323b/manifest.json",
+    "manifest_sha256": "5afc79aa149353ddf8de21dd064928078e0f57983f7b4fd7adc5b0837f6fe6d7",
+    "execution_source": "Full public repository checkout at the exact b333 commit; no overlay or source rewrite.",
+    "execution_mode": "exact-source"
+  },
+  "toolchain_and_recipe": {
+    "toolchain": "Rust 1.89.0 and Python 3.14.4 (historical validator test environment)",
+    "run_command": [
+      "Not run; evaluator source/reference revisions and run-input/result bindings are UNKNOWN."
+    ],
+    "required_bindings": [
+      "Synthetic settings or a caller-provided OAF clip; candidate revisions, reference environment and clip hashes UNKNOWN."
+    ],
+    "output_contract": [
+      "Historical CSV/KV performance reports or candidate-validation JSON; no run outputs included."
+    ],
+    "tests": [
+      "cargo +1.89.0 test --locked --offline -p oa-perf",
+      "python3 tools/test_validate_candidate.py",
+      "python3 tools/test_sealed_guard.py (historical validator-specific guard cases)"
+    ],
+    "scope_limit": "Source provenance only. No recipe, package tests, private input, or historical result was executed or included."
+  },
+  "input_bindings": [
+    {
+      "kind": "run-specific external or recorded inputs",
+      "sha256": "UNKNOWN",
+      "state": "not supplied; reproduction and result claims remain unqualified"
+    }
+  ],
+  "output_contract": [
+    "Historical CSV/KV performance reports or candidate-validation JSON; no run outputs included."
+  ],
+  "tests": [
+    {
+      "command": "cargo +1.89.0 test --locked --offline -p oa-perf",
+      "result": "not-run; source files are pinned below"
+    },
+    {
+      "command": "python3 tools/test_validate_candidate.py",
+      "result": "not-run; source files are pinned below"
+    },
+    {
+      "command": "python3 tools/test_sealed_guard.py (historical validator-specific guard cases)",
+      "result": "not-run; source files are pinned below"
+    }
+  ],
+  "historical_test_references": [
+    {
+      "path": "tools/test_sealed_guard.py",
+      "source_blob": "cd67cb3f3bafeff319227bde84f0b31119c6d9ab",
+      "test_names": [
+        "test_each_argument_of_each_python_tool_is_refused_on_its_own",
+        "test_validate_candidate_guards_every_path_it_takes_from_the_reference_env",
+        "test_the_python_tools_refuse_a_sealed_path_with_exit_2_and_write_nothing"
+      ],
+      "status": "historical source reference; not a current test result"
+    }
+  ],
+  "scope_limit": "No actual run, input, or output is included; source retrieval does not establish run provenance or current product behavior.",
+  "nonclaims": [
+    "This package is not current-product verification or a current capability claim.",
+    "No private or FAA-derived input/output was copied.",
+    "UNKNOWN run bindings are not replaced by fabricated hashes."
+  ],
+  "readme_path": "packages/source-packages/b33323b/oa-perf-evaluator/README.md",
+  "readme_sha256": "6ba4db7570d3b05f42fc22d62f329d9b116698fc570b7fbeaf3a2f0461bbbf07"
+}

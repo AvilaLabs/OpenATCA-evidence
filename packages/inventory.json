@@ -54,5 +54,16 @@
     "source_manifest_entries": 243,
     "compatibility_overlay_files": 11,
     "vendored_source_bytes": 0
-  }
+  },
+  "source_only_package_groups": [
+    {
+      "source_commit": "b33323b10572e3ac36c64d1d054a6e8a179acaa8",
+      "index_path": "packages/source-packages/b33323b/index.json",
+      "index_sha256": "be6c40974c036541f88df074d7ab95560142574562ee5a293c4799e3c4450e0f",
+      "source_manifest_path": "source/b33323b/manifest.json",
+      "source_manifest_sha256": "5afc79aa149353ddf8de21dd064928078e0f57983f7b4fd7adc5b0837f6fe6d7",
+      "package_count": 4,
+      "count_scope": "Additional source-only historical packages, excluded from the original 64c44e7 run catalog and its package_count; no executed run or current-code verification is claimed."
+    }
+  ]
 }

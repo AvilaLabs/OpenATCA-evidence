@@ -1,0 +1,42 @@
+{
+  "schema": "openatca.source-package-discovery.v1",
+  "source_commit": "b33323b10572e3ac36c64d1d054a6e8a179acaa8",
+  "source_manifest_path": "source/b33323b/manifest.json",
+  "source_manifest_sha256": "5afc79aa149353ddf8de21dd064928078e0f57983f7b4fd7adc5b0837f6fe6d7",
+  "package_count": 4,
+  "count_scope": "Four additional b333 source-only historical packages; separate from the existing 64c44e7 run catalog and not counted as executed runs.",
+  "packages": [
+    {
+      "package_id": "oa-ca-run",
+      "title": "Historical conflict-alert run shell",
+      "manifest_path": "packages/source-packages/b33323b/oa-ca-run/manifest.json",
+      "manifest_sha256": "7d814eb407fcddc6ac2e40afad988d98ac2253a5087ec901c27674595bae6e2d",
+      "readme_path": "packages/source-packages/b33323b/oa-ca-run/README.md",
+      "readme_sha256": "6edf947b1b8f4b7c1c5c799d95ec425cf08513f4fe7512e1d4270be9f1f4b807"
+    },
+    {
+      "package_id": "oa-compass-export",
+      "title": "Historical ASTERIX export and radar replay shell",
+      "manifest_path": "packages/source-packages/b33323b/oa-compass-export/manifest.json",
+      "manifest_sha256": "6401be254cb3744a3e5367a74fa0a28c79818ef5a1481f4beca3b4035adf3631",
+      "readme_path": "packages/source-packages/b33323b/oa-compass-export/README.md",
+      "readme_sha256": "18a59d0239b4b1a89fb4c286038d8c0d811e430dd20fddd64056adb47ff6522e"
+    },
+    {
+      "package_id": "oa-perf-evaluator",
+      "title": "Historical synthetic performance harness and candidate evaluator",
+      "manifest_path": "packages/source-packages/b33323b/oa-perf-evaluator/manifest.json",
+      "manifest_sha256": "d51b91ffbd846dd870d7bc282332743833a7098572234dccb873e7a5ea14b058",
+      "readme_path": "packages/source-packages/b33323b/oa-perf-evaluator/README.md",
+      "readme_sha256": "6ba4db7570d3b05f42fc22d62f329d9b116698fc570b7fbeaf3a2f0461bbbf07"
+    },
+    {
+      "package_id": "oa-replay-diff",
+      "title": "Historical offline replay-difference analyst shell",
+      "manifest_path": "packages/source-packages/b33323b/oa-replay-diff/manifest.json",
+      "manifest_sha256": "bc823b84736a2d4f3023118bcd9ac69db3a5a4b9078fe8f6dd3937fc91dbbc12",
+      "readme_path": "packages/source-packages/b33323b/oa-replay-diff/README.md",
+      "readme_sha256": "990d4309eba8fb849d46a4a943383a1336a8ec564c97e41758aafdae5bb93295"
+    }
+  ]
+}

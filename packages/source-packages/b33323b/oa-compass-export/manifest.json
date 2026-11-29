@@ -1,0 +1,306 @@
+{
+  "package_id": "oa-compass-export",
+  "title": "Historical ASTERIX export and radar replay shell",
+  "label": "HISTORICAL SOURCE ONLY",
+  "status": "source-pinned; package tests and measurements not run; no current-product verification",
+  "source": {
+    "repository": "AvilaLabs/OpenATCA",
+    "commit": "b33323b10572e3ac36c64d1d054a6e8a179acaa8",
+    "contract_anchor": "tools/oa-compass/RADAR_REPLAY.md",
+    "source_files": [
+      {
+        "path": "Cargo.lock",
+        "source_sha256": "a884758f4d67bf7883ec9d9a258cebf41beb563bc3677283bdfd42224f982fa5",
+        "bytes": 9926,
+        "disposition": "build-or-test-companion"
+      },
+      {
+        "path": "Cargo.toml",
+        "source_sha256": "d13402867b7edadafc12f0831d6812912e5cf667bcef09a1b8abfa2c70a7261c",
+        "bytes": 3156,
+        "disposition": "build-or-test-companion"
+      },
+      {
+        "path": "rust-toolchain.toml",
+        "source_sha256": "a84ff04ed9735f00343e37e11cc030ff4a795cfe48c3b488dc6116b4a250a662",
+        "bytes": 460,
+        "disposition": "build-or-test-companion"
+      },
+      {
+        "path": "tools/oa-compass/Cargo.toml",
+        "source_sha256": "855071ecdd9f7915186257b9fa12c70cd6e70eefea1c747d2e02630f592e28e5",
+        "bytes": 1332,
+        "disposition": "package-source"
+      },
+      {
+        "path": "tools/oa-compass/RADAR_REPLAY.md",
+        "source_sha256": "64795790a1b2f442a5a5558e06a1fd1e6a6fedac6af9a3c5122de460bd8fc2fe",
+        "bytes": 3760,
+        "disposition": "package-source"
+      },
+      {
+        "path": "tools/oa-compass/src/core/addrcheck.rs",
+        "source_sha256": "3447b4476722e91e7436e7b5b0c2277c7d2e36bea00dd2d565fdc55772d1db17",
+        "bytes": 6131,
+        "disposition": "package-source"
+      },
+      {
+        "path": "tools/oa-compass/src/core/adsb.rs",
+        "source_sha256": "99cadc88d9c7cbbfc24b8756a10d34e5c0f8d352b745c5b9c0b3628a525f3230",
+        "bytes": 26325,
+        "disposition": "package-source"
+      },
+      {
+        "path": "tools/oa-compass/src/core/convert.rs",
+        "source_sha256": "67a6a7b105b79c440fd6c82acab699476010f62b879ec66b55ff22bf084f177e",
+        "bytes": 22077,
+        "disposition": "package-source"
+      },
+      {
+        "path": "tools/oa-compass/src/core/mod.rs",
+        "source_sha256": "b7a922673f9eb6ba8673cceee4fc1ee05c9fdb5f20534f27a0976b83f7b1913f",
+        "bytes": 220,
+        "disposition": "package-source"
+      },
+      {
+        "path": "tools/oa-compass/src/core/stats.rs",
+        "source_sha256": "828cd6ca474d4ab890f34ef8ed36c5c2c5763748fbb27c99ead4317da5ebea29",
+        "bytes": 1866,
+        "disposition": "package-source"
+      },
+      {
+        "path": "tools/oa-compass/src/core/time.rs",
+        "source_sha256": "d322f5f74af37198aac6d68051d9c301179acacbcd2e498644f52321f102790e",
+        "bytes": 3903,
+        "disposition": "package-source"
+      },
+      {
+        "path": "tools/oa-compass/src/core/walk.rs",
+        "source_sha256": "9f25f99ee2c1bef529524a05b8ad2b73e96f43499cb6cdc42be65cc7cda71171",
+        "bytes": 3498,
+        "disposition": "package-source"
+      },
+      {
+        "path": "tools/oa-compass/src/lib.rs",
+        "source_sha256": "47b742e0a28a4a45e76aba2f55b76ef8c121cdabeaef4428dff042fead4f0f24",
+        "bytes": 6967,
+        "disposition": "package-source"
+      },
+      {
+        "path": "tools/oa-compass/src/main.rs",
+        "source_sha256": "c25419adb49965a25355ed13ccc717f78ec078fbe5d65411da2ea699f1a50102",
+        "bytes": 4989,
+        "disposition": "package-source"
+      },
+      {
+        "path": "tools/oa-compass/src/shell/adsb_export.rs",
+        "source_sha256": "264cd8b67399d7c1ff8e5a5259ddb8fc80666429aefb053a09a1af66309c11dc",
+        "bytes": 18742,
+        "disposition": "package-source"
+      },
+      {
+        "path": "tools/oa-compass/src/shell/args.rs",
+        "source_sha256": "847646455af2e90136ebb6ef4488e1e060758c8f7b92b9055abe449ca52f952e",
+        "bytes": 5826,
+        "disposition": "package-source"
+      },
+      {
+        "path": "tools/oa-compass/src/shell/dirs.rs",
+        "source_sha256": "7d7fccdc06d27d0826ecf876d92cd62a4d0e0e1ec0e587483e126d2d3be14df3",
+        "bytes": 3386,
+        "disposition": "package-source"
+      },
+      {
+        "path": "tools/oa-compass/src/shell/encode.rs",
+        "source_sha256": "2a13eca4454d0b03312752164c643fc13d39de3f6dfc5388f0cb5de12eadfdc3",
+        "bytes": 9596,
+        "disposition": "package-source"
+      },
+      {
+        "path": "tools/oa-compass/src/shell/error.rs",
+        "source_sha256": "4d0abb50ec189bd20e6a9e777fd6d42f5480e0bf93a480714fd369edff7bd28a",
+        "bytes": 2683,
+        "disposition": "package-source"
+      },
+      {
+        "path": "tools/oa-compass/src/shell/export.rs",
+        "source_sha256": "bef6584b551da035f001fb599e6432e0948e3c804dec889108bce90a343e3f35",
+        "bytes": 16939,
+        "disposition": "package-source"
+      },
+      {
+        "path": "tools/oa-compass/src/shell/guard.rs",
+        "source_sha256": "a5ca475205dcda7b6ecd1bcd7c7a7b8e5e0f9af417658b3ce500734c985b9a3a",
+        "bytes": 4157,
+        "disposition": "package-source"
+      },
+      {
+        "path": "tools/oa-compass/src/shell/job.rs",
+        "source_sha256": "c625579e0520c5d85dfe1b2c0f8de98b570183aa29a55795312290eb225e085c",
+        "bytes": 29952,
+        "disposition": "package-source"
+      },
+      {
+        "path": "tools/oa-compass/src/shell/mod.rs",
+        "source_sha256": "24cc9e3dd104fc0aac10f33820c993500de8fb23be4298c2666ec90d606d2eda",
+        "bytes": 853,
+        "disposition": "package-source"
+      },
+      {
+        "path": "tools/oa-compass/src/shell/notes.rs",
+        "source_sha256": "83f1ac163a6d1ea063e25903f60f8c5b1c485b43a1d92565e81b9d76afa91d38",
+        "bytes": 36435,
+        "disposition": "package-source"
+      },
+      {
+        "path": "tools/oa-compass/src/shell/output_fs.rs",
+        "source_sha256": "4a8a9e4e83b0e3d709697745122ef411d1e6c8736c42e77aadadb86581e950b6",
+        "bytes": 1340,
+        "disposition": "package-source"
+      },
+      {
+        "path": "tools/oa-compass/src/shell/radar.rs",
+        "source_sha256": "51f108b3f117fe4573cffb00b70666317ae7d25e243c3b5ac78208280c2f67be",
+        "bytes": 28401,
+        "disposition": "package-source"
+      },
+      {
+        "path": "tools/oa-compass/src/shell/run.rs",
+        "source_sha256": "22826c6e6d64053021fb4f9def2aa5086ad75c29d9569f12d98790e83d1164d6",
+        "bytes": 37731,
+        "disposition": "package-source"
+      },
+      {
+        "path": "tools/oa-compass/src/shell/slice.rs",
+        "source_sha256": "f42fa80b967de94978b6ae946b5c3aba402777e245d6d86fb3c28e04c4d4d7de",
+        "bytes": 23047,
+        "disposition": "package-source"
+      },
+      {
+        "path": "tools/oa-compass/tests/adsb.rs",
+        "source_sha256": "50ed1c10b67f048cbf02a74b4114bb65d10f88aafbaf843540afc108fb22433e",
+        "bytes": 50767,
+        "disposition": "package-test-or-example"
+      },
+      {
+        "path": "tools/oa-compass/tests/args.rs",
+        "source_sha256": "75c32e4f402d9613ad98dad15c5b0a5039352ea70b076ce944cf1a46de271d04",
+        "bytes": 9658,
+        "disposition": "package-test-or-example"
+      },
+      {
+        "path": "tools/oa-compass/tests/asterix_adsb.rs",
+        "source_sha256": "d34a99de263ff9eb4dca61936ad31a6eef5641421e963ab644c796472dc8ffff",
+        "bytes": 12002,
+        "disposition": "package-test-or-example"
+      },
+      {
+        "path": "tools/oa-compass/tests/asterix_captures.rs",
+        "source_sha256": "317f0090db533dc0649c3bd556a79b0cee87944a42f7329ffa1b9b8da593cdd6",
+        "bytes": 38283,
+        "disposition": "package-test-or-example"
+      },
+      {
+        "path": "tools/oa-compass/tests/asterix_corpus_common/mod.rs",
+        "source_sha256": "6da1501de2f0968317dfc7c72342a17ce4628ae6d8dee692a43181ac152d5bb1",
+        "bytes": 12687,
+        "disposition": "package-test-or-example"
+      },
+      {
+        "path": "tools/oa-compass/tests/asterix_corpus_common/pcap.rs",
+        "source_sha256": "b8b4481958d5f92b2d79fa382625c36eae853b97b823f6bab9a601055f73efc1",
+        "bytes": 4498,
+        "disposition": "package-test-or-example"
+      },
+      {
+        "path": "tools/oa-compass/tests/asterix_interface_conformance.rs",
+        "source_sha256": "b1e2b558be1b254d1ecf828c9868da44d2ee3bdf3b08c102202e1fbb27fc1d61",
+        "bytes": 3638,
+        "disposition": "package-test-or-example"
+      },
+      {
+        "path": "tools/oa-compass/tests/convert.rs",
+        "source_sha256": "fed1dfdcfd6513180fca1e4470cf75bb1a30cda911a7b97795e20adf77758d46",
+        "bytes": 14649,
+        "disposition": "package-test-or-example"
+      },
+      {
+        "path": "tools/oa-compass/tests/export.rs",
+        "source_sha256": "c5bc76b34974db031707ae83e43b73b493f5ebae88432c98091f5c72befc281e",
+        "bytes": 36280,
+        "disposition": "package-test-or-example"
+      },
+      {
+        "path": "tools/oa-compass/tests/job.rs",
+        "source_sha256": "0c3fca57c3549bac9c2d1eac5d52af25f8d1be23ae8bfba905eb6511bd10db96",
+        "bytes": 73029,
+        "disposition": "package-test-or-example"
+      },
+      {
+        "path": "tools/oa-compass/tests/json_suite.rs",
+        "source_sha256": "1ec6815355815fd822e9ea4f75e9fe51084d829dcb14a4f15986bf325deeb674",
+        "bytes": 6097,
+        "disposition": "package-test-or-example"
+      },
+      {
+        "path": "tools/oa-compass/tests/radar.rs",
+        "source_sha256": "5cacbede6a44a3b2e9d401c9d8fa75cc93fd3daa1192050181d75165e3a6c6e9",
+        "bytes": 10046,
+        "disposition": "package-test-or-example"
+      },
+      {
+        "path": "tools/oa-compass/tests/slice.rs",
+        "source_sha256": "efea2185b6dbd4b6cd284820f3e12c9991349f6ff628d5c7d2876ceec004e5ad",
+        "bytes": 25468,
+        "disposition": "package-test-or-example"
+      }
+    ],
+    "mixed_file_ranges": [],
+    "mixed_source_context": [],
+    "manifest_path": "source/b33323b/manifest.json",
+    "manifest_sha256": "5afc79aa149353ddf8de21dd064928078e0f57983f7b4fd7adc5b0837f6fe6d7",
+    "execution_source": "Full public repository checkout at the exact b333 commit; no overlay or source rewrite.",
+    "execution_mode": "exact-source"
+  },
+  "toolchain_and_recipe": {
+    "toolchain": "Rust 1.89.0",
+    "run_command": [
+      "Not run; this package contains source only and no qualified recording run."
+    ],
+    "required_bindings": [
+      "Caller-supplied OAF clip or ordered CAT048 ASTERIX stream, date/window and sensor settings; run hashes UNKNOWN."
+    ],
+    "output_contract": [
+      "Historical ASTERIX output files and directory metadata/README; no run outputs included."
+    ],
+    "tests": [
+      "cargo +1.89.0 test --locked --offline -p oa-compass"
+    ],
+    "scope_limit": "Source provenance only. No recipe, package tests, private input, or historical result was executed or included."
+  },
+  "input_bindings": [
+    {
+      "kind": "run-specific external or recorded inputs",
+      "sha256": "UNKNOWN",
+      "state": "not supplied; reproduction and result claims remain unqualified"
+    }
+  ],
+  "output_contract": [
+    "Historical ASTERIX output files and directory metadata/README; no run outputs included."
+  ],
+  "tests": [
+    {
+      "command": "cargo +1.89.0 test --locked --offline -p oa-compass",
+      "result": "not-run; source files are pinned below"
+    }
+  ],
+  "historical_test_references": [],
+  "scope_limit": "No actual run, input, or output is included; source retrieval does not establish run provenance or current product behavior.",
+  "nonclaims": [
+    "This package is not current-product verification or a current capability claim.",
+    "No private or FAA-derived input/output was copied.",
+    "UNKNOWN run bindings are not replaced by fabricated hashes."
+  ],
+  "readme_path": "packages/source-packages/b33323b/oa-compass-export/README.md",
+  "readme_sha256": "18a59d0239b4b1a89fb4c286038d8c0d811e430dd20fddd64056adb47ff6522e"
+}

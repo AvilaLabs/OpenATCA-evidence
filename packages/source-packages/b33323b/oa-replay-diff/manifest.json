@@ -1,0 +1,120 @@
+{
+  "package_id": "oa-replay-diff",
+  "title": "Historical offline replay-difference analyst shell",
+  "label": "HISTORICAL SOURCE ONLY",
+  "status": "source-pinned; package tests and measurements not run; no current-product verification",
+  "source": {
+    "repository": "AvilaLabs/OpenATCA",
+    "commit": "b33323b10572e3ac36c64d1d054a6e8a179acaa8",
+    "contract_anchor": "tools/oa-replay-diff/README.md",
+    "source_files": [
+      {
+        "path": "Cargo.lock",
+        "source_sha256": "a884758f4d67bf7883ec9d9a258cebf41beb563bc3677283bdfd42224f982fa5",
+        "bytes": 9926,
+        "disposition": "build-or-test-companion"
+      },
+      {
+        "path": "Cargo.toml",
+        "source_sha256": "d13402867b7edadafc12f0831d6812912e5cf667bcef09a1b8abfa2c70a7261c",
+        "bytes": 3156,
+        "disposition": "build-or-test-companion"
+      },
+      {
+        "path": "rust-toolchain.toml",
+        "source_sha256": "a84ff04ed9735f00343e37e11cc030ff4a795cfe48c3b488dc6116b4a250a662",
+        "bytes": 460,
+        "disposition": "build-or-test-companion"
+      },
+      {
+        "path": "tools/oa-replay-diff/Cargo.toml",
+        "source_sha256": "fb7bee1f6acac1d9b06156aa767328a7f11f55a7d7421e1e56e7dbc2d574bcf7",
+        "bytes": 518,
+        "disposition": "package-source"
+      },
+      {
+        "path": "tools/oa-replay-diff/README.md",
+        "source_sha256": "84aecdfeac4e3cc94717107a3ee17f651f73882526b4d836023c35b8ca8d14a7",
+        "bytes": 5721,
+        "disposition": "package-source"
+      },
+      {
+        "path": "tools/oa-replay-diff/src/diff.rs",
+        "source_sha256": "101ca0898b398a3a0ded0316178e6da87be51d1bc8c9d83728c10e939bff6b80",
+        "bytes": 73075,
+        "disposition": "package-source"
+      },
+      {
+        "path": "tools/oa-replay-diff/src/files.rs",
+        "source_sha256": "8f4cd404a98e8268577de8b50359c92b72c4aafd568cb02b7fa3a4062cd393bd",
+        "bytes": 12261,
+        "disposition": "package-source"
+      },
+      {
+        "path": "tools/oa-replay-diff/src/lib.rs",
+        "source_sha256": "6eb2ab50741417e29f105d085723aba6995a47b15a5d524d8b5e4edd9b602cbb",
+        "bytes": 713,
+        "disposition": "package-source"
+      },
+      {
+        "path": "tools/oa-replay-diff/src/main.rs",
+        "source_sha256": "048414aa124a2e6718f092f8965418b08e5125f709fd11ab6c9c0c702ce05621",
+        "bytes": 11090,
+        "disposition": "package-source"
+      },
+      {
+        "path": "tools/oa-replay-diff/tests/cli.rs",
+        "source_sha256": "a5ac7d6a2ed8c2fb17f609b829f2503033298371b86dfadb39eec252913edfcd",
+        "bytes": 14662,
+        "disposition": "package-test-or-example"
+      }
+    ],
+    "mixed_file_ranges": [],
+    "mixed_source_context": [],
+    "manifest_path": "source/b33323b/manifest.json",
+    "manifest_sha256": "5afc79aa149353ddf8de21dd064928078e0f57983f7b4fd7adc5b0837f6fe6d7",
+    "execution_source": "Full public repository checkout at the exact b333 commit; no overlay or source rewrite.",
+    "execution_mode": "exact-source"
+  },
+  "toolchain_and_recipe": {
+    "toolchain": "Rust 1.89.0",
+    "run_command": [
+      "Not run; digest, row, witness inputs and output bindings are UNKNOWN."
+    ],
+    "required_bindings": [
+      "Caller-supplied tracker digest files and optional canonical row files; file hashes UNKNOWN."
+    ],
+    "output_contract": [
+      "Text difference summary and optional caller-selected summary file; no result output included."
+    ],
+    "tests": [
+      "cargo +1.89.0 test --locked --offline -p oa-replay-diff"
+    ],
+    "scope_limit": "Source provenance only. No recipe, package tests, private input, or historical result was executed or included."
+  },
+  "input_bindings": [
+    {
+      "kind": "run-specific external or recorded inputs",
+      "sha256": "UNKNOWN",
+      "state": "not supplied; reproduction and result claims remain unqualified"
+    }
+  ],
+  "output_contract": [
+    "Text difference summary and optional caller-selected summary file; no result output included."
+  ],
+  "tests": [
+    {
+      "command": "cargo +1.89.0 test --locked --offline -p oa-replay-diff",
+      "result": "not-run; source files are pinned below"
+    }
+  ],
+  "historical_test_references": [],
+  "scope_limit": "No actual run, input, or output is included; source retrieval does not establish run provenance or current product behavior.",
+  "nonclaims": [
+    "This package is not current-product verification or a current capability claim.",
+    "No private or FAA-derived input/output was copied.",
+    "UNKNOWN run bindings are not replaced by fabricated hashes."
+  ],
+  "readme_path": "packages/source-packages/b33323b/oa-replay-diff/README.md",
+  "readme_sha256": "990d4309eba8fb849d46a4a943383a1336a8ec564c97e41758aafdae5bb93295"
+}
