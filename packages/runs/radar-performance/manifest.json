@@ -1,0 +1,85 @@
+{
+  "package_id": "radar-performance",
+  "title": "Recorded radar timing study",
+  "label": "EXACT-SOURCE HISTORICAL",
+  "status": "source-covered; run unqualified unless all required input bindings are verified",
+  "source": {
+    "repository": "AvilaLabs/OpenATCA",
+    "commit": "64c44e714bc47bdeb956e671d7e15aa4f06edfde",
+    "contract_anchor": "docs/RADAR_STAGE_TIMING.md",
+    "source_files": [
+      {
+        "path": "docs/evidence/radar-polar-20261123/baseline-seconds.csv",
+        "source_sha256": "e8f31a79ec2a3152a88009ffa24427d42dc5d2a969ba222989c864f5d7dddbf1",
+        "bytes": 460,
+        "disposition": "companion"
+      },
+      {
+        "path": "docs/evidence/radar-polar-20261123/baseline.kv",
+        "source_sha256": "fca03c1884b438154a52758745a0b905a53154a2ac04137b8dd1f12b54ceb1b7",
+        "bytes": 8979,
+        "disposition": "companion"
+      },
+      {
+        "path": "docs/evidence/radar-polar-20261123/final-seconds.csv",
+        "source_sha256": "0174e041ecc23819e9b77fdb7be987353a8d76e42083fd219db73c4e70055589",
+        "bytes": 468,
+        "disposition": "companion"
+      },
+      {
+        "path": "docs/evidence/radar-polar-20261123/final.kv",
+        "source_sha256": "865d7a2adb88ab6b4a71d3c8110c47864b6612d3e2da38f5a60369f459f84270",
+        "bytes": 9385,
+        "disposition": "companion"
+      },
+      {
+        "path": "validation/network-stress-10240-v1.json",
+        "source_sha256": "40c7a58ab28e2789d9fef3ff2e86077fa290ae75456ded9fb6e329e246c89b3b",
+        "bytes": 6104,
+        "disposition": "companion"
+      }
+    ],
+    "mixed_file_ranges": [],
+    "mixed_source_context": [],
+    "manifest_path": "source/64c44e7/manifest.json",
+    "execution_source": "Original public checkout at the pinned commit; apply only separately hashed compatibility overlays listed on source file records to an isolated execution copy.",
+    "execution_mode": "exact-source"
+  },
+  "toolchain_and_recipe": {
+    "toolchain": "No execution toolchain; source-pinned historical output only",
+    "run_command": [
+      "historical-output-package-only"
+    ],
+    "required_bindings": [
+      "source-pinned result blobs from accepted source commit"
+    ],
+    "output_contract": [
+      "baseline/final seconds CSV and KV measurement artifacts, exactly as included in pinned source"
+    ],
+    "tests": [
+      "No new measurement is run; retained product harness tests check current code separately."
+    ],
+    "scope_limit": "Recorded artifacts are historical measurements, not fresh performance results."
+  },
+  "input_bindings": [
+    {
+      "kind": "run-specific recorded/private inputs",
+      "sha256": "UNKNOWN",
+      "state": "not-qualified until an authorized input owner supplies a verifiable binding"
+    }
+  ],
+  "output_contract": [
+    "baseline/final seconds CSV and KV measurement artifacts, exactly as included in pinned source"
+  ],
+  "tests": [
+    {
+      "command": "No new measurement is run; retained product harness tests check current code separately.",
+      "result": "not-run; source test files are pinned below"
+    }
+  ],
+  "scope_limit": "Recorded artifacts are historical measurements, not fresh performance results.",
+  "nonclaims": [
+    "No private or FAA-derived input/output was copied.",
+    "An UNKNOWN input hash blocks execution qualification; it is not replaced by a fabricated digest."
+  ]
+}

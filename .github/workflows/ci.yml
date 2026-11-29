@@ -1,0 +1,49 @@
+name: evidence-ci
+on:
+  push:
+    branches: [main, 'train/**', 'wip/**']
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  commit-hygiene:
+    if: github.event_name == 'pull_request' || github.ref == 'refs/heads/main' || startsWith(github.ref, 'refs/heads/train/') || startsWith(github.ref, 'refs/heads/wip/')
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+      - name: Mask commit identity before validation
+        id: email-mask
+        env:
+          GITHUB_EVENT_NAME: ${{ github.event_name }}
+          GITHUB_SHA: ${{ github.sha }}
+          PR_HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          set -euo pipefail
+          python3 .github/scripts/check_commit_hygiene.py --mask-preflight
+          echo "ready=true" >> "$GITHUB_OUTPUT"
+      - name: Check commit metadata and tracked path hygiene
+        if: steps.email-mask.outputs.ready == 'true'
+        env:
+          EXPECTED_COMMIT_EMAIL: ${{ vars.COMMIT_EMAIL }}
+          GITHUB_EVENT_NAME: ${{ github.event_name }}
+          GITHUB_REF: ${{ github.ref }}
+          GITHUB_SHA: ${{ github.sha }}
+          PR_BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          PR_HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+          PUSH_BEFORE_SHA: ${{ github.event.before }}
+        run: |
+          python3 .github/scripts/test_commit_hygiene.py
+          python3 .github/scripts/check_commit_hygiene.py
+
+  source-tool-tests:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.14.4'
+      - name: Test staged source-only utilities
+        run: python3 -m unittest discover -s tools -p 'test_*.py'

@@ -1,0 +1,178 @@
+{
+  "package_id": "stdds-reference",
+  "title": "STARS/STDDS reference capture and comparison",
+  "label": "EXACT-SOURCE HISTORICAL",
+  "status": "source-covered; run unqualified unless all required input bindings are verified",
+  "source": {
+    "repository": "AvilaLabs/OpenATCA",
+    "commit": "64c44e714bc47bdeb956e671d7e15aa4f06edfde",
+    "contract_anchor": "tools/oa-stdds-ref/README.md",
+    "source_files": [
+      {
+        "path": "tools/oa-stdds-ref/capture_adsb_lol.py",
+        "source_sha256": "ffbacd4cc9f7dd508d514f84ce413c08017fc88a5feb7c0a3aae58c20cbe0d3b",
+        "bytes": 42124,
+        "disposition": "move"
+      },
+      {
+        "path": "tools/oa-stdds-ref/plan_run.py",
+        "source_sha256": "4ec841fe5eea506b07e6d45ca4efd106e46d253b97801387cd581ddf91bdadee",
+        "bytes": 11639,
+        "disposition": "move"
+      },
+      {
+        "path": "tools/oa-stdds-ref/src/main.rs",
+        "source_sha256": "461479bb5065334df977470cbbf2e9f0fa9052a09b7993c2d53c21268ba5c9f0",
+        "bytes": 16249,
+        "disposition": "move"
+      },
+      {
+        "path": "tools/test_plan_run.py",
+        "source_sha256": "b46df8502351754f2d9ddaa3268907d3b43a7563190e2db38d8cb69eaabce364",
+        "bytes": 5726,
+        "disposition": "move"
+      },
+      {
+        "path": "tools/oa-stdds-ref/Cargo.toml",
+        "source_sha256": "9e6444367fab3089cf4099ab8456e968db3932f0640d12e412ec7a86793df5bf",
+        "bytes": 1072,
+        "disposition": "companion"
+      },
+      {
+        "path": "tools/oa-stdds-ref/README.md",
+        "source_sha256": "806b003d07b4dfa2ee9a11dc9d4140531a3d190104585679e9f19a792ef43672",
+        "bytes": 8817,
+        "disposition": "companion"
+      },
+      {
+        "path": "tools/oa-stdds-ref/src/engine.rs",
+        "source_sha256": "1dc78e5abdb1f3c60aa4c41480915d396d220fda555559f54fd18e990f93c2f0",
+        "bytes": 20244,
+        "disposition": "companion"
+      },
+      {
+        "path": "tools/oa-stdds-ref/src/guard.rs",
+        "source_sha256": "2a41e10374520504a789b2dd150b06a243b4013b362f8f1adcd974daedf8b5a2",
+        "bytes": 9541,
+        "disposition": "companion"
+      },
+      {
+        "path": "tools/oa-stdds-ref/src/lib.rs",
+        "source_sha256": "fdc9c2abe7cd2c2ef841b04c8ee13172980b5d75746e0c2e44c5c56eec1c392c",
+        "bytes": 1389,
+        "disposition": "companion"
+      },
+      {
+        "path": "tools/oa-stdds-ref/src/load.rs",
+        "source_sha256": "a2ac1704f007248fc8584c64c20215600730e3cfc7c1ad2cbd0a466143a270f3",
+        "bytes": 14290,
+        "disposition": "companion"
+      },
+      {
+        "path": "tools/oa-stdds-ref/src/model.rs",
+        "source_sha256": "15da7424c137dbec2458c20ff0f8405c0f5280a49fa61ca9e35bf3c2389abaf7",
+        "bytes": 6920,
+        "disposition": "companion"
+      },
+      {
+        "path": "tools/oa-stdds-ref/src/publish.rs",
+        "source_sha256": "650c32225da652498104e5142c6f031ce0e5266f9b76bc17ab8678f0811dae9a",
+        "bytes": 12850,
+        "disposition": "companion"
+      },
+      {
+        "path": "tools/oa-stdds-ref/src/report.rs",
+        "source_sha256": "45f8ceebe82d06e26fd497fdb2667f343b6b9f99d84d85b6b6bf84182019060a",
+        "bytes": 23716,
+        "disposition": "companion"
+      },
+      {
+        "path": "tools/oa-stdds-ref/src/run.rs",
+        "source_sha256": "91f3a8583da5e7fa92a5880463dfb844d716778357073b6dbe9a55da05908e7f",
+        "bytes": 7129,
+        "disposition": "companion"
+      },
+      {
+        "path": "tools/oa-stdds-ref/src/selection.rs",
+        "source_sha256": "dcc496b90bc98a33a908f00989771f713a4beda34b4907a480f319bf7fb88b66",
+        "bytes": 5573,
+        "disposition": "companion"
+      },
+      {
+        "path": "tools/oa-stdds-ref/src/sources.rs",
+        "source_sha256": "04f44a957714d39c6d3b360fb55a2e5920c264083733b4f8d87e8f0f8c3c2991",
+        "bytes": 4977,
+        "disposition": "companion"
+      },
+      {
+        "path": "tools/oa-stdds-ref/tests/scoring.rs",
+        "source_sha256": "3f5a5653ab132d3c81ebdba915925dd842236cb3161a8bbe6d8a2eea9136b476",
+        "bytes": 49466,
+        "disposition": "companion"
+      }
+    ],
+    "mixed_file_ranges": [],
+    "mixed_source_context": [],
+    "manifest_path": "source/64c44e7/manifest.json",
+    "execution_source": "Original public checkout at the pinned commit; apply only separately hashed compatibility overlays listed on source file records to an isolated execution copy.",
+    "execution_mode": "exact-source"
+  },
+  "toolchain_and_recipe": {
+    "toolchain": "Rust 1.89.0 (rustup selected exact toolchain) and Python 3.14.4",
+    "run_command": [
+      "oa-stdds-ref",
+      "--adsb",
+      "<clip.oaf>",
+      "--out",
+      "<fresh-output>",
+      "--cohort-id",
+      "<id>",
+      "--from-ms",
+      "<inclusive>",
+      "--to-ms",
+      "<exclusive>",
+      "<STDDS-inputs...>"
+    ],
+    "required_bindings": [
+      "ADS-B and STDDS source inputs, source/config/binary hashes and run inventory"
+    ],
+    "output_contract": [
+      "stdds_ref.txt, stdds_ref.csv, stdds_ref.json then stdds_ref.complete with report/provenance hashes; complete marker gates the first three"
+    ],
+    "tests": [
+      "cargo +1.89.0 test --locked --offline -p oa-stdds-ref",
+      "python3 tools/test_plan_run.py",
+      "python3 tools/test_adsb_snapshot_capture.py"
+    ],
+    "scope_limit": "No source input hashes are present; no reference comparison result is claimed."
+  },
+  "input_bindings": [
+    {
+      "kind": "run-specific recorded/private inputs",
+      "sha256": "UNKNOWN",
+      "state": "not-qualified until an authorized input owner supplies a verifiable binding"
+    }
+  ],
+  "output_contract": [
+    "stdds_ref.txt, stdds_ref.csv, stdds_ref.json then stdds_ref.complete with report/provenance hashes; complete marker gates the first three"
+  ],
+  "tests": [
+    {
+      "command": "cargo +1.89.0 test --locked --offline -p oa-stdds-ref",
+      "result": "not-run; source test files are pinned below"
+    },
+    {
+      "command": "python3 tools/test_plan_run.py",
+      "result": "not-run; source test files are pinned below"
+    },
+    {
+      "command": "python3 tools/test_adsb_snapshot_capture.py",
+      "result": "not-run; source test files are pinned below"
+    }
+  ],
+  "scope_limit": "No source input hashes are present; no reference comparison result is claimed.",
+  "nonclaims": [
+    "No private or FAA-derived input/output was copied.",
+    "An UNKNOWN input hash blocks execution qualification; it is not replaced by a fabricated digest."
+  ]
+}

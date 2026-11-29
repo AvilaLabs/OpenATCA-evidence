@@ -1,0 +1,81 @@
+{
+  "package_id": "m9-hourly",
+  "title": "M9 national-hour and NAS diagnostic study",
+  "label": "EXACT-SOURCE HISTORICAL",
+  "status": "source-covered; run unqualified unless all required input bindings are verified",
+  "source": {
+    "repository": "AvilaLabs/OpenATCA",
+    "commit": "64c44e714bc47bdeb956e671d7e15aa4f06edfde",
+    "contract_anchor": "tools/oa-ca/README.md",
+    "source_files": [
+      {
+        "path": "tools/oa-ca/examples/nas_diag.rs",
+        "source_sha256": "7d27df10a929f531dfbbbd011f32f65348528c954b26a03684fdfa0479ed83dc",
+        "bytes": 33569,
+        "disposition": "move"
+      },
+      {
+        "path": "tools/oa-ca/examples/nas_hour.rs",
+        "source_sha256": "a01bfb46eed90fc224bb9f945e0a1d8e0cfdfd02e1e1e2ce170ce0a3d069f81e",
+        "bytes": 25644,
+        "disposition": "move"
+      },
+      {
+        "path": "tools/oa-ca/tests/nas_hour.rs",
+        "source_sha256": "84fc6ab9e55247ad1395838ccbf39bb0a0e7dedc10f24d03cd961c95a99140a1",
+        "bytes": 10469,
+        "disposition": "companion",
+        "compatibility_overlay": {
+          "path": "overlays/03-nas_hour-rs.json",
+          "sha256": "e949186d371746857fb477e7e1d7b68828f96b7259e148fe09836817a9452576",
+          "result_sha256": "b5f5d14948b1a72c50c237a5dcb26aa0ce96e40e9e0965e5df266bad610927e7"
+        }
+      }
+    ],
+    "mixed_file_ranges": [],
+    "mixed_source_context": [],
+    "manifest_path": "source/64c44e7/manifest.json",
+    "execution_source": "Original public checkout at the pinned commit; apply only separately hashed compatibility overlays listed on source file records to an isolated execution copy.",
+    "execution_mode": "compatibility-overlays-on-isolated-copy"
+  },
+  "toolchain_and_recipe": {
+    "toolchain": "Rust 1.89.0 (rustup selected exact toolchain)",
+    "run_command": [
+      "nas_hour",
+      "<census|track|ca>",
+      "<clip.oaf>",
+      "<study-flags>"
+    ],
+    "required_bindings": [
+      "exact ADS-B clip SHA-256 and study flag values"
+    ],
+    "output_contract": [
+      "diagnostic counts/metrics to stdout; no persisted run package result"
+    ],
+    "tests": [
+      "cargo +1.89.0 test --locked --offline -p oa-ca-run --example nas_hour"
+    ],
+    "scope_limit": "No exact ADS-B run input hash is available; no national-hour result is claimed."
+  },
+  "input_bindings": [
+    {
+      "kind": "run-specific recorded/private inputs",
+      "sha256": "UNKNOWN",
+      "state": "not-qualified until an authorized input owner supplies a verifiable binding"
+    }
+  ],
+  "output_contract": [
+    "diagnostic counts/metrics to stdout; no persisted run package result"
+  ],
+  "tests": [
+    {
+      "command": "cargo +1.89.0 test --locked --offline -p oa-ca-run --example nas_hour",
+      "result": "not-run; source test files are pinned below"
+    }
+  ],
+  "scope_limit": "No exact ADS-B run input hash is available; no national-hour result is claimed.",
+  "nonclaims": [
+    "No private or FAA-derived input/output was copied.",
+    "An UNKNOWN input hash blocks execution qualification; it is not replaced by a fabricated digest."
+  ]
+}

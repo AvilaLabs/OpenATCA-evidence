@@ -1,0 +1,209 @@
+{
+  "package_id": "f2-preview",
+  "title": "ORD F2 synthetic preview preparation and host",
+  "label": "EXACT-SOURCE HISTORICAL",
+  "status": "public input file hashes recorded; run unqualified pending route selection and artifact/result bindings",
+  "source": {
+    "repository": "AvilaLabs/OpenATCA",
+    "commit": "64c44e714bc47bdeb956e671d7e15aa4f06edfde",
+    "contract_anchor": "tools/oa-demo-scenario-prep/README.md",
+    "source_files": [
+      {
+        "path": "demo/site/host.js",
+        "source_sha256": "5abe01f1e74824698f3ea4ae38c983996db576c29be8a14e9393e99097433980",
+        "bytes": 25053,
+        "disposition": "move"
+      },
+      {
+        "path": "tools/oa-demo-scenario-prep/src/main.rs",
+        "source_sha256": "97565b18ecf9ac89ee1f2fd1f8fd45a03cba84c55ad7cd04f5bb9e1c889228a0",
+        "bytes": 133798,
+        "disposition": "move",
+        "compatibility_overlay": {
+          "path": "overlays/04-main-rs.json",
+          "sha256": "2dc8509743940ff66c78eccd32979ba2755043b67d3dcd10198911f3a87ea0d8",
+          "result_sha256": "df61c1b33ea5ce5f2e876cd8ea607e7eb2f1085ac61ad6c8f0905c0cca55e80b"
+        }
+      },
+      {
+        "path": "demo/site/README.md",
+        "source_sha256": "a893d6047c2a17356c1cfa8704e2802df0cdcde1feadeefc565fa55650101531",
+        "bytes": 6853,
+        "disposition": "companion"
+      },
+      {
+        "path": "demo/site/assets/openatca-mark.svg",
+        "source_sha256": "c678b64cc55685b451859d895fa7eb46ed2e727d5e703ace9bdd1249a1294c10",
+        "bytes": 762,
+        "disposition": "companion"
+      },
+      {
+        "path": "demo/site/fidelity.json",
+        "source_sha256": "289513d0e1bb0f861dd2c9485dd44540cd64dfa747a9d92ea5cc35e6c271cb5d",
+        "bytes": 116169,
+        "disposition": "companion"
+      },
+      {
+        "path": "demo/site/host.css",
+        "source_sha256": "ff9e2b37c4ca4dd2fd70202fa04545b75969f17377cb9eb20c6fbe1e7bccb8eb",
+        "bytes": 7474,
+        "disposition": "companion"
+      },
+      {
+        "path": "demo/site/index.html",
+        "source_sha256": "7f217b86a71d6bace2242ed0496e36dd40a1d3cf8c09b7a0b9346700171cebaf",
+        "bytes": 8800,
+        "disposition": "companion"
+      },
+      {
+        "path": "tools/oa-demo-scenario-prep/Cargo.toml",
+        "source_sha256": "a25c583b8aff81f9ab34f5be13f46d64cd18aad977118fc026b06c9a3eb6f349",
+        "bytes": 765,
+        "disposition": "companion"
+      },
+      {
+        "path": "tools/oa-demo-scenario-prep/README.md",
+        "source_sha256": "0308f251f5e87251ee1b21bfd76eb49564fbfa8620fa72d88658757bf050bb0a",
+        "bytes": 3357,
+        "disposition": "companion"
+      }
+    ],
+    "mixed_file_ranges": [],
+    "mixed_source_context": [],
+    "manifest_path": "source/64c44e7/manifest.json",
+    "execution_source": "Original public checkout at the pinned commit; apply only separately hashed compatibility overlays listed on source file records to an isolated execution copy.",
+    "execution_mode": "compatibility-overlays-on-isolated-copy"
+  },
+  "toolchain_and_recipe": {
+    "toolchain": "Rust 1.89.0 (rustup selected exact toolchain) and Node.js (version must be recorded)",
+    "run_command": [
+      "oa-demo-scenario-prep",
+      "--cifp",
+      "<pinned-CIFP>",
+      "--performance-spec",
+      "<pinned-PDF>",
+      "--performance-sha256",
+      "<pdf-sha256>",
+      "--airway",
+      "<IDENT>",
+      "<FROM>",
+      "<TO>",
+      "--star",
+      "<IDENT>",
+      "4",
+      "<TRANSITION>",
+      "--approach",
+      "<IDENT>",
+      "A",
+      "<TRANSITION>",
+      "--outputs",
+      "all|oasd",
+      "--out-root",
+      "<EVIDENCE_ROOT-subdirectory>"
+    ],
+    "preflight_commands": [
+      [
+        "oa-demo-scenario-prep",
+        "--list-route-chains",
+        "--cifp",
+        "<pinned-CIFP>"
+      ],
+      [
+        "oa-demo-scenario-prep",
+        "--first-route-chain",
+        "--cifp",
+        "<pinned-CIFP>"
+      ],
+      [
+        "oa-demo-scenario-prep",
+        "--diagnose-candidates",
+        "--cifp",
+        "<pinned-CIFP>"
+      ]
+    ],
+    "required_bindings": [
+      "CIFP_261029.zip whole-file SHA-256 matches frozen source pin; source-required FAACIFP18 member is not checked in this input-only handoff",
+      "JCAB TCDS No. 38 Rev. 12 PDF whole-file SHA-256 recorded; PDF content is not parsed in this handoff",
+      "selected airway/STAR/approach tuple (not selected; route preflight not run)",
+      "EVIDENCE_ROOT output root (private output destination only; exact subdirectory not selected)"
+    ],
+    "output_contract": [
+      "OASD-only mode: ord-normal-push-v1.oasd and provenance",
+      "all mode: OASD, ord-map.rs for four-stream case, ADS3 frame files, ord-normal-push-v1.cat048 and provenance"
+    ],
+    "tests": [
+      "cargo +1.89.0 test --locked --offline -p oa-demo-scenario-prep"
+    ],
+    "scope_limit": "The public CIFP file digest matches the frozen source pin. The expected archive member was not inspected. The public PDF basename matches the frozen recipe edition and its file digest is recorded, but the PDF content and official provenance were not independently inspected. No selected route tuple or generated result is bound."
+  },
+  "input_bindings": [
+    {
+      "kind": "public FAA CIFP archive CIFP_261029.zip; expected member FAACIFP18",
+      "sha256": "e3ff2b31a4f6ad3eda1342b83ada1ae399aae7bd8c1e67f3cacd5b288b5e141d",
+      "state": "approved public file SHA-256 observed and matches frozen source pin; archive member/content not inspected"
+    },
+    {
+      "kind": "public JCAB TCDS No. 38 Rev. 12 PDF JCAB_TCDS_No38_Rev12_20260924.pdf",
+      "sha256": "9abe421042d59f73ecca5f490de6d0793652e1493f9aec534a186e1df4de8c1e",
+      "state": "approved public file SHA-256 observed; basename edition aligns with frozen recipe, but PDF content/provenance not independently inspected"
+    },
+    {
+      "kind": "selected airway/STAR/approach tuple",
+      "sha256": "UNKNOWN",
+      "state": "not selected or bound; route-listing preflight was not run"
+    }
+  ],
+  "output_contract": [
+    "OASD-only mode: ord-normal-push-v1.oasd and provenance",
+    "all mode: OASD, ord-map.rs for four-stream case, ADS3 frame files, ord-normal-push-v1.cat048 and provenance"
+  ],
+  "tests": [
+    {
+      "command": "cargo +1.89.0 test --locked --offline -p oa-demo-scenario-prep",
+      "result": "not-run; source test files are pinned below"
+    }
+  ],
+  "scope_limit": "The public CIFP and PDF whole-file hashes are recorded. The expected CIFP archive member and PDF contents were not inspected. No route tuple was selected, the preparation producer was not run, and no generated output or browser-build artifact is bound.",
+  "nonclaims": [
+    "No private or FAA-derived input/output was copied.",
+    "The frozen preparation recipe names public CIFP and public TCDS inputs; EVIDENCE_ROOT is only the generated-output destination, not a recipe data input.",
+    "An UNKNOWN selected route or generated-artifact hash blocks execution qualification; it is not replaced by a fabricated digest."
+  ],
+  "generated_artifacts": [
+    {
+      "kind": "OASD v1 scenario output ord-normal-push-v1.oasd",
+      "sha256": "UNKNOWN",
+      "state": "producer not run in this input-only handoff; output binding unavailable"
+    },
+    {
+      "kind": "private scenario-preparation provenance record",
+      "sha256": "UNKNOWN",
+      "state": "producer not run in this input-only handoff; output binding unavailable"
+    },
+    {
+      "kind": "four-stream ord-map.rs output",
+      "sha256": "UNKNOWN",
+      "state": "all-mode producer not run; output binding unavailable"
+    },
+    {
+      "kind": "ADS3 frame files and ordered frame manifest",
+      "sha256": "UNKNOWN",
+      "state": "all-mode producer not run; output bindings unavailable"
+    },
+    {
+      "kind": "ord-normal-push-v1.cat048 output",
+      "sha256": "UNKNOWN",
+      "state": "all-mode producer not run; output binding unavailable"
+    },
+    {
+      "kind": "browser build manifest engine/build.json",
+      "sha256": "UNKNOWN",
+      "state": "browser build not run; artifact binding unavailable"
+    },
+    {
+      "kind": "browser engine engine/oa-f2-engine.wasm",
+      "sha256": "UNKNOWN",
+      "state": "browser build not run; artifact binding unavailable"
+    }
+  ]
+}

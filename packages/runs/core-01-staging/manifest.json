@@ -1,0 +1,89 @@
+{
+  "package_id": "core-01-staging",
+  "title": "CORE 0.1 source, coefficient and fixture staging",
+  "label": "EXACT-SOURCE HISTORICAL",
+  "status": "source-covered; run unqualified unless all required input bindings are verified",
+  "source": {
+    "repository": "AvilaLabs/OpenATCA",
+    "commit": "64c44e714bc47bdeb956e671d7e15aa4f06edfde",
+    "contract_anchor": "tools/oa-core-release-stage.py",
+    "source_files": [
+      {
+        "path": "crates/oa-geo/tools/gen_coef.py",
+        "source_sha256": "63f6193529f1fe21e3f270d97028bc25bd50bc038003e7cb785cdd4c9d03d879",
+        "bytes": 5110,
+        "disposition": "move"
+      },
+      {
+        "path": "tools/oa-core-release-stage.py",
+        "source_sha256": "97df0039ec1b2e94684b71ee60363e9f2943b086ddd904fd73bd1978480b5a60",
+        "bytes": 54589,
+        "disposition": "move"
+      },
+      {
+        "path": "tools/test_oa_core_release_stage.py",
+        "source_sha256": "747d921168aaf8f633680c6b0e237823aebf4c00fd6806b7c8e1d9961366c283",
+        "bytes": 15375,
+        "disposition": "move"
+      }
+    ],
+    "mixed_file_ranges": [],
+    "mixed_source_context": [],
+    "manifest_path": "source/64c44e7/manifest.json",
+    "execution_source": "Original public checkout at the pinned commit; apply only separately hashed compatibility overlays listed on source file records to an isolated execution copy.",
+    "execution_mode": "exact-source"
+  },
+  "toolchain_and_recipe": {
+    "toolchain": "Rust 1.89.0 (rustup selected exact toolchain) and Python 3.14.4",
+    "run_command": [
+      "python3",
+      "tools/oa-core-release-stage.py",
+      "--repo",
+      "<clean-checkout>",
+      "--commit",
+      "<full-source-commit>",
+      "--output",
+      "<new-private-dir>",
+      "--packages",
+      "<reviewed-roots>"
+    ],
+    "required_bindings": [
+      "clean public source checkout and full commit id",
+      "reviewed package selection"
+    ],
+    "output_contract": [
+      "source/test preview",
+      "release-manifest.json",
+      "no datasets or build outputs",
+      "no qualification or publication claim"
+    ],
+    "tests": [
+      "python3 tools/test_oa_core_release_stage.py"
+    ],
+    "scope_limit": "The staging recipe does not publish or qualify a release."
+  },
+  "input_bindings": [
+    {
+      "kind": "run-specific recorded/private inputs",
+      "sha256": "UNKNOWN",
+      "state": "not-qualified until an authorized input owner supplies a verifiable binding"
+    }
+  ],
+  "output_contract": [
+    "source/test preview",
+    "release-manifest.json",
+    "no datasets or build outputs",
+    "no qualification or publication claim"
+  ],
+  "tests": [
+    {
+      "command": "python3 tools/test_oa_core_release_stage.py",
+      "result": "not-run; source test files are pinned below"
+    }
+  ],
+  "scope_limit": "The staging recipe does not publish or qualify a release.",
+  "nonclaims": [
+    "No private or FAA-derived input/output was copied.",
+    "An UNKNOWN input hash blocks execution qualification; it is not replaced by a fabricated digest."
+  ]
+}

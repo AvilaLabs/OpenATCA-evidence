@@ -1,0 +1,25 @@
+{
+  "schema": "openatca.compatibility-overlay.v1",
+  "label": "compatibility overlay",
+  "source_commit": "64c44e714bc47bdeb956e671d7e15aa4f06edfde",
+  "source_path": "tools/oa-ca/tests/nas_hour.rs",
+  "original_sha256": "84fc6ab9e55247ad1395838ccbf39bb0a0e7dedc10f24d03cd961c95a99140a1",
+  "result_sha256": "b5f5d14948b1a72c50c237a5dcb26aa0ce96e40e9e0965e5df266bad610927e7",
+  "original_bytes": 10469,
+  "result_bytes": 10742,
+  "operations": [
+    {
+      "offset": 5487,
+      "remove_length": 0,
+      "original_slice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "replacement_utf8": "    // Derive a neutral temporary fixture from the compiled public day rules.\n    let sealed_day = oa_sealed::LIST\n        .lines()\n        .find_map(|line| line.strip_prefix(\"day \"))\n        .expect(\"compiled seal list has a sealed day\");\n    let synthetic_sealed = std::env::temp_dir()\n        .join(\"raw\")\n        .join(sealed_day)\n        .join(\"fixture.oaf\");\n"
+    },
+    {
+      "offset": 5523,
+      "remove_length": 146,
+      "original_slice_sha256": "b4bb6e21cc828f14d650e5edafaa7a414437f983d806be14962f7784732845a6",
+      "replacement_utf8": "        .arg(\"census\")\n        .arg(synthetic_sealed)\n"
+    }
+  ],
+  "change_scope": "Location-only portability patch; no parser, scoring or guard decision intended to change."
+}

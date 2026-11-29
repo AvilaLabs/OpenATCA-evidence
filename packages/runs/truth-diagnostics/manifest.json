@@ -1,0 +1,79 @@
+{
+  "package_id": "truth-diagnostics",
+  "title": "Historical truth coverage and seal diagnostics",
+  "label": "EXACT-SOURCE HISTORICAL",
+  "status": "source-covered; run unqualified unless all required input bindings are verified",
+  "source": {
+    "repository": "AvilaLabs/OpenATCA",
+    "commit": "64c44e714bc47bdeb956e671d7e15aa4f06edfde",
+    "contract_anchor": "crates/oa-truth/src/bin/oa-truth-check.rs",
+    "source_files": [
+      {
+        "path": "crates/oa-truth/src/bin/oa-truth-check.rs",
+        "source_sha256": "76632f5191a8631fdae4590ef5580c4438e44c520cda5b2e7c820a1d9085b03e",
+        "bytes": 5757,
+        "disposition": "move"
+      },
+      {
+        "path": "crates/oa-truth/tests/check_bin.rs",
+        "source_sha256": "67aaa8c74bd30a73e2b142b58b1f13b751afb4ce3fd50cd442d65332af70a602",
+        "bytes": 10444,
+        "disposition": "companion"
+      },
+      {
+        "path": "crates/oa-truth/tests/sealcheck_bin.rs",
+        "source_sha256": "09e663c94a8a3b67e1532f8cd6984c83b5ffdd04609f3e81706d1f8858012787",
+        "bytes": 2355,
+        "disposition": "companion"
+      }
+    ],
+    "mixed_file_ranges": [],
+    "mixed_source_context": [],
+    "manifest_path": "source/64c44e7/manifest.json",
+    "execution_source": "Original public checkout at the pinned commit; apply only separately hashed compatibility overlays listed on source file records to an isolated execution copy.",
+    "execution_mode": "exact-source"
+  },
+  "toolchain_and_recipe": {
+    "toolchain": "Rust 1.89.0 (rustup selected exact toolchain)",
+    "run_command": [
+      "oa-truth-check",
+      "<clip.oaf>",
+      "--accel-q",
+      "<value>",
+      "--sigma-scale",
+      "<value>",
+      "--no-loo"
+    ],
+    "required_bindings": [
+      "exact clip SHA-256 and diagnostic parameters"
+    ],
+    "output_contract": [
+      "stdout decode, calibration and coverage diagnostics"
+    ],
+    "tests": [
+      "cargo +1.89.0 test --locked --offline -p oa-truth --test check_bin"
+    ],
+    "scope_limit": "No clip hash or run-specific truth input is supplied; no diagnostic counts are claimed."
+  },
+  "input_bindings": [
+    {
+      "kind": "run-specific recorded/private inputs",
+      "sha256": "UNKNOWN",
+      "state": "not-qualified until an authorized input owner supplies a verifiable binding"
+    }
+  ],
+  "output_contract": [
+    "stdout decode, calibration and coverage diagnostics"
+  ],
+  "tests": [
+    {
+      "command": "cargo +1.89.0 test --locked --offline -p oa-truth --test check_bin",
+      "result": "not-run; source test files are pinned below"
+    }
+  ],
+  "scope_limit": "No clip hash or run-specific truth input is supplied; no diagnostic counts are claimed.",
+  "nonclaims": [
+    "No private or FAA-derived input/output was copied.",
+    "An UNKNOWN input hash blocks execution qualification; it is not replaced by a fabricated digest."
+  ]
+}

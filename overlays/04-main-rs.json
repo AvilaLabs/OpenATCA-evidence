@@ -1,0 +1,31 @@
+{
+  "schema": "openatca.compatibility-overlay.v1",
+  "label": "compatibility overlay",
+  "source_commit": "64c44e714bc47bdeb956e671d7e15aa4f06edfde",
+  "source_path": "tools/oa-demo-scenario-prep/src/main.rs",
+  "original_sha256": "97565b18ecf9ac89ee1f2fd1f8fd45a03cba84c55ad7cd04f5bb9e1c889228a0",
+  "result_sha256": "df61c1b33ea5ce5f2e876cd8ea607e7eb2f1085ac61ad6c8f0905c0cca55e80b",
+  "original_bytes": 133798,
+  "result_bytes": 134041,
+  "operations": [
+    {
+      "offset": 2355,
+      "remove_length": 100,
+      "original_slice_sha256": "697b4b8dc7ddfb54e53c5e20bd18bb2209266c24594c5729432b3709e4955a35",
+      "replacement_utf8": ""
+    },
+    {
+      "offset": 112077,
+      "remove_length": 88,
+      "original_slice_sha256": "22e8583278b9a3e882c117b280a222f7b994a18087c7209b6a639ce620e2ab97",
+      "replacement_utf8": "    let private_env = std::env::var_os(\"EVIDENCE_ROOT\")\n        .ok_or_else(|| \"EVIDENCE_ROOT must name the evidence output root\".to_string())?;\n    let evidence_root = PathBuf::from(private_env);\n    if !evidence_root.is_absolute() || evidence_root == Path::new(\"/\") {\n        return Err(\"EVIDENCE_ROOT must name a non-root absolute directory\".into());\n    }\n    let evidence_root = fs::canonicalize(evidence_root)\n        .map_err(|e| format!(\"evidence output root must exist: {e}\"))?;\n    let root = requested.map_or_else(|| evidence_root.join(\"demo-scenarios\"), Path::to_path_buf);\n"
+    },
+    {
+      "offset": 112478,
+      "remove_length": 268,
+      "original_slice_sha256": "b0347520edd3b870e44748d78fd6e3f1906fdb17f8a1454d11f1ca21e6ddcf57",
+      "replacement_utf8": "    if !resolved.starts_with(evidence_root) {\n        return Err(\"output path is outside EVIDENCE_ROOT\".into());\n"
+    }
+  ],
+  "change_scope": "Configuration portability overlay selects generated output beneath the caller-supplied EVIDENCE_ROOT. Canonicalization and containment checks remain; the configured trust anchor changes."
+}

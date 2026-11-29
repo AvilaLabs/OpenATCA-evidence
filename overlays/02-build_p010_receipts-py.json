@@ -1,0 +1,49 @@
+{
+  "schema": "openatca.compatibility-overlay.v1",
+  "label": "compatibility overlay",
+  "source_commit": "64c44e714bc47bdeb956e671d7e15aa4f06edfde",
+  "source_path": "tools/build_p010_receipts.py",
+  "original_sha256": "1f0ae31ded6401a48da6dcf362bb37df62889252f7e025a65f8dc30041d35c97",
+  "result_sha256": "c1affd07c866ada3787f26f162c72c8fbaf22f8a3576d62cc38443a8be16c496",
+  "original_bytes": 48085,
+  "result_bytes": 48152,
+  "operations": [
+    {
+      "offset": 1476,
+      "remove_length": 88,
+      "original_slice_sha256": "9bcde7179c2e5395fcf3ec5d573bcf6c69b6daf113fe5d435dc7410eed75964d",
+      "replacement_utf8": "\ndef _trusted_cargo() -> Path:\n    return p010.pinned_tool(\"cargo\")\n\n\ndef _trusted_rustc() -> Path:\n    return p010.pinned_tool(\"rustc\")\n"
+    },
+    {
+      "offset": 10008,
+      "remove_length": 83,
+      "original_slice_sha256": "6f5f2c32dfdd5fef38b5de067b39a2448326a2e43cb7cfa513f12b23ab0641c8",
+      "replacement_utf8": "             f'clean_env_prefix+=(\"PATH={APPROVED_PATH}\" \"RUSTC={_trusted_rustc()}\" '\n"
+    },
+    {
+      "offset": 14151,
+      "remove_length": 163,
+      "original_slice_sha256": "87c07c63186d35329f6138dec9b0d5c75bf130a3a0170f84d698b6f999ce901c",
+      "replacement_utf8": "    for name, executable, prefix in ((\"cargo\", _trusted_cargo(), b\"cargo 1.89.0 \"),\n                                     (\"rustc\", _trusted_rustc(), b\"rustc 1.89.0 \")):\n"
+    },
+    {
+      "offset": 31594,
+      "remove_length": 99,
+      "original_slice_sha256": "7400f7bed4635f94d25f42d928cab1531c9c19869a488895bf05cc9061eeecbb",
+      "replacement_utf8": "    meta_argv = [str(_trusted_cargo()), \"metadata\", \"--format-version\", \"1\", \"--locked\", \"--offline\",\n"
+    },
+    {
+      "offset": 36371,
+      "remove_length": 81,
+      "original_slice_sha256": "574d8cdf377f20fdc137d37bc2090cbcd1aec61878f24a6b5b076bc6aaf8588f",
+      "replacement_utf8": "    rustc_argv = [str(_trusted_rustc()), \"--edition=2021\", str(probe_source), \"-L\",\n"
+    },
+    {
+      "offset": 38947,
+      "remove_length": 92,
+      "original_slice_sha256": "c270298992e9b26cdd18835e23812b81000d9586ae5df12621a2cd7d009da0e1",
+      "replacement_utf8": "                                       \"PATH\": APPROVED_PATH, \"RUSTC\": str(_trusted_rustc())},\n"
+    }
+  ],
+  "change_scope": "P-010 receipt builder routes Cargo/rustc invocations, environment binding and receipt snapshots through the exact rustup-selected 1.89.0 executables, with rustup itself sourced from the approved build PATH; synthetic tool tests only, no P-010 reproduction."
+}

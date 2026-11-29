@@ -1,0 +1,271 @@
+{
+  "package_id": "p010-observer",
+  "title": "P-010 observer, capture and public-window build evidence",
+  "label": "EXACT-SOURCE HISTORICAL",
+  "status": "source-covered; run unqualified unless all required input bindings are verified",
+  "source": {
+    "repository": "AvilaLabs/OpenATCA",
+    "commit": "64c44e714bc47bdeb956e671d7e15aa4f06edfde",
+    "contract_anchor": "tools/oa-observer/README.md",
+    "source_files": [
+      {
+        "path": "tools/build_p010_receipts.py",
+        "source_sha256": "1f0ae31ded6401a48da6dcf362bb37df62889252f7e025a65f8dc30041d35c97",
+        "bytes": 48085,
+        "disposition": "move",
+        "compatibility_overlay": {
+          "path": "overlays/02-build_p010_receipts-py.json",
+          "sha256": "525ffbc49391ceb96d692dee2ba384da81404f0a037c1122b004f81eb3e92ceb",
+          "result_sha256": "c1affd07c866ada3787f26f162c72c8fbaf22f8a3576d62cc38443a8be16c496"
+        }
+      },
+      {
+        "path": "tools/oa-observer/check-disk.py",
+        "source_sha256": "43af876be10115bdd714cb1e8518bd2b4fa5792abd6ed80218c6f1fbcc8e9fd7",
+        "bytes": 3397,
+        "disposition": "move"
+      },
+      {
+        "path": "tools/oa-observer/collect-one.sh",
+        "source_sha256": "6fcb8e36bb2a4af131944af280bf285d72a736e711ae28bf18480c1eb0251889",
+        "bytes": 1363,
+        "disposition": "move"
+      },
+      {
+        "path": "tools/oa-observer/install-user.sh",
+        "source_sha256": "49b094e722d4afd4b766021622924f9fc422c4b64ee36b0b6e5ceb955bc1b194",
+        "bytes": 2709,
+        "disposition": "move"
+      },
+      {
+        "path": "tools/oa-observer/oaf_observer.py",
+        "source_sha256": "64807293577c60903e84ba190c9c69c33de3c097fec2d2c9be103d07d00086a7",
+        "bytes": 27673,
+        "disposition": "move"
+      },
+      {
+        "path": "tools/oa-observer/prepare-transfer-bundle.py",
+        "source_sha256": "7cf0cfc961517a9ea0b262ac4203fed678d5a7392f2d3af0a1824c923a20af10",
+        "bytes": 12700,
+        "disposition": "move"
+      },
+      {
+        "path": "tools/oa-observer/run-observer.sh",
+        "source_sha256": "ff6091a48689c1c071a8320fd122703a1e968b7b6d97309395b19b50e6e63196",
+        "bytes": 821,
+        "disposition": "move"
+      },
+      {
+        "path": "tools/oa-observer/systemd/user/openatca-collector@.service",
+        "source_sha256": "64f609bc0e2213427572231f5c9366af65b9a6824a191eba5400be8ad2d4fdb3",
+        "bytes": 1154,
+        "disposition": "move"
+      },
+      {
+        "path": "tools/oa-observer/systemd/user/openatca-observer.service",
+        "source_sha256": "12f23749f60b9e3f926f8667e56f799df79b64585dd3b816aebd4bc7012dd51b",
+        "bytes": 884,
+        "disposition": "move"
+      },
+      {
+        "path": "tools/oa-observer/tests/test_oaf_observer.py",
+        "source_sha256": "f659c19a3d8c9919552907cbe11c0f20d29c6e67d9a9c193e07caf1bb406da65",
+        "bytes": 11214,
+        "disposition": "move"
+      },
+      {
+        "path": "tools/oa-observer/tests/test_prepare_transfer_bundle.py",
+        "source_sha256": "dd8bb25784e6255d26f0a249d9e8d16626801a6cd3a36ba99e26d8a73955c28c",
+        "bytes": 5739,
+        "disposition": "move"
+      },
+      {
+        "path": "tools/replay_clean_env.sh",
+        "source_sha256": "3acd6a06d4a3dadb7b43e98c1c76878c440130078e272a1371eee4135b9dc6bd",
+        "bytes": 1114,
+        "disposition": "move"
+      },
+      {
+        "path": "tools/replay_compare.sh",
+        "source_sha256": "fb7f8af83c676ed504d8cf50316215b9e93d4b88c8f2cc60f8a29f039f5e013b",
+        "bytes": 16714,
+        "disposition": "move"
+      },
+      {
+        "path": "tools/replay_compare_overlay.patch",
+        "source_sha256": "dd1cefe4d1de36552c372cb61e742efa8172e2dfa5f2fc82a13f28f9888efa84",
+        "bytes": 32190,
+        "disposition": "move"
+      },
+      {
+        "path": "tools/replay_overlay_apply.sh",
+        "source_sha256": "9ee4a87981b33c3c41d9ac687f9c98ae1b6f6f719df712458e814ec3a70a0b8b",
+        "bytes": 4153,
+        "disposition": "move"
+      },
+      {
+        "path": "tools/reproduce_p010.py",
+        "source_sha256": "e776d16ae9bbe42c41c3f2495e543cdb188bf805b7f0871cdde9ff730824d924",
+        "bytes": 124453,
+        "disposition": "move",
+        "compatibility_overlay": {
+          "path": "overlays/07-reproduce_p010-py.json",
+          "sha256": "4c39423d4f18f15f5ec3ad8f7d53814b5de3e45aae169e13ecda38173dca65b4",
+          "result_sha256": "fcb1df6fe56b3a559fef3a7c1fea9f0c14c29218d368964c51ecba966bcd86b6"
+        }
+      },
+      {
+        "path": "tools/test_build_p010_receipts.py",
+        "source_sha256": "bc2228a0c585063b4e8a59aac47b75af2add3d6f265ce28c5a2413823320822f",
+        "bytes": 7108,
+        "disposition": "move",
+        "compatibility_overlay": {
+          "path": "overlays/08-test_build_p010_receipts-py.json",
+          "sha256": "999b00dee9da3ccd42bc9d5c274debeffc91b24ea8c66c38c14f35832bd94444",
+          "result_sha256": "85efe6524605f94a6d7a01f48f7a6a7f92b236404c5f5f8525d8d96d167823a4"
+        }
+      },
+      {
+        "path": "tools/test_replay_compare.py",
+        "source_sha256": "1b75471afa97fe58384c834a9f9b0420ed8b246fe3e1f15e3f11b85fa43b6d4a",
+        "bytes": 35675,
+        "disposition": "move"
+      },
+      {
+        "path": "tools/test_reproduce_p010.py",
+        "source_sha256": "b13284b4b2c59ce25ab1c23035207aa912b902b646aa54cf5c5957ba1752bf04",
+        "bytes": 33202,
+        "disposition": "move",
+        "compatibility_overlay": {
+          "path": "overlays/09-test_reproduce_p010-py.json",
+          "sha256": "d9bb3f4c1cc03abd5b62e441b6e17880ecb269d9161298520bb5651ef4f94612",
+          "result_sha256": "613057588e7a847a912a6b3ceeb8bee851c1525bc656ea3523ba9ba511dbda9a"
+        }
+      },
+      {
+        "path": "tools/oa-observer/README.md",
+        "source_sha256": "5c1254db330c2fad01df832484efff4de26fe20b20412809664f55fe71ac26fb",
+        "bytes": 8829,
+        "disposition": "companion"
+      },
+      {
+        "path": "tools/oa-observer/storage-budget.env.example",
+        "source_sha256": "c19de42da85ebb2296af35b1f95294051b69bbe0057c6da01b29873f1c4b8030",
+        "bytes": 256,
+        "disposition": "companion"
+      }
+    ],
+    "mixed_file_ranges": [
+      {
+        "path": "crates/oa-track-tools/src/main.rs",
+        "source_lines": "73\u2013207",
+        "line_count": 135,
+        "role": "P010 public-window CLI data, bounds and helpers",
+        "ci_test_disposition": "Only runtime caller is the P010 wrapper (tools/reproduce_p010.py:1570); move with public-window tests, keep ordinary replay and shared guard code."
+      },
+      {
+        "path": "crates/oa-track-tools/src/main.rs",
+        "source_lines": "1383\u20131650",
+        "line_count": 268,
+        "role": "P010 public-window metadata and scoped run",
+        "ci_test_disposition": "Move with pinned window recipe/receipts; generic workspace CI loses only the window-specific tests, not CLI or tracker tests."
+      },
+      {
+        "path": "crates/oa-track-tools/src/main.rs",
+        "source_lines": "1868\u20132055",
+        "line_count": 188,
+        "role": "P010 public-window test module",
+        "ci_test_disposition": "Move the suite as evidence regression; retain generic tracker, digest and CLI boundary tests."
+      },
+      {
+        "path": "tools/test_sealed_guard.py",
+        "source_lines": "326\u2013347",
+        "line_count": 22,
+        "role": "Evidence-wrapper refusal cases",
+        "ci_test_disposition": "Move replay_compare.sh and p002_build.sh subprocess cases; retained direct guard cases merge into active guard coverage."
+      }
+    ],
+    "mixed_source_context": [
+      {
+        "path": "crates/oa-track-tools/src/main.rs",
+        "source_sha256": "921aa215956397811af73f72a53f65c0c95a9b0438ce3af12eece20e06e9ff90",
+        "bytes": 81608,
+        "disposition": "mixed_source_context",
+        "compatibility_overlay": {
+          "path": "overlays/01-main-rs.json",
+          "sha256": "43272364fe44333f01622addb16ebceb4eba8bb2f2b1b87d93f6ff5da32b7e05",
+          "result_sha256": "20e42b25ebaeb05605e56c60843be82e269e924366062ae6b0656e14505066ed"
+        }
+      },
+      {
+        "path": "tools/test_sealed_guard.py",
+        "source_sha256": "aa7efe87e0160205ad7e25b7d2cb9252f9c9be51b115e3b6def3217437a8a4c7",
+        "bytes": 28082,
+        "disposition": "mixed_source_context",
+        "compatibility_overlay": {
+          "path": "overlays/11-test_sealed_guard-py.json",
+          "sha256": "67f846ce8f921f80be1d86f5d4eb847d57bbe2c76bcaa6e58a3b73d62a1fae2c",
+          "result_sha256": "6d0e04406bfe581fb2813dbd4aabaabc023b34d3b5fd1ab7f7439853095b187d"
+        }
+      }
+    ],
+    "manifest_path": "source/64c44e7/manifest.json",
+    "execution_source": "Original public checkout at the pinned commit; apply only separately hashed compatibility overlays listed on source file records to an isolated execution copy.",
+    "execution_mode": "compatibility-overlays-on-isolated-copy"
+  },
+  "toolchain_and_recipe": {
+    "toolchain": "Rust 1.89.0 (rustup selected exact toolchain) and Python 3.14.4",
+    "run_command": [
+      "./prepare-transfer-bundle.py",
+      "--oa-feed",
+      "<approved-binary>",
+      "--oa-feed-sha256",
+      "<reviewed-sha256>",
+      "--bridge-jar",
+      "<approved-jar>",
+      "--bridge-jar-sha256",
+      "<reviewed-sha256>",
+      "--output",
+      "<fresh-directory>"
+    ],
+    "operator_step": "./install-user.sh (operator-mediated; never invoked by this package generator)",
+    "required_bindings": [
+      "oa-feed executable and hash",
+      "bridge JAR and hash",
+      "subscription files",
+      "measured per-feed bytes/hour and local storage capacity"
+    ],
+    "output_contract": [
+      "transfer package contains code, unit templates and SHA256SUMS.json",
+      "observer capture writes rotating OAF segments, cursors, archive/capture-manifest.json and reports/observer.json",
+      "current plan state remains IN_PROGRESS until required operational inputs/capacity evidence are bound"
+    ],
+    "tests": [
+      "python3 -m unittest discover -s tools/oa-observer/tests"
+    ],
+    "scope_limit": "No runtime secrets, subscriptions or capture output included; transfer/capture completion is not asserted."
+  },
+  "input_bindings": [
+    {
+      "kind": "run-specific recorded/private inputs",
+      "sha256": "UNKNOWN",
+      "state": "not-qualified until an authorized input owner supplies a verifiable binding"
+    }
+  ],
+  "output_contract": [
+    "transfer package contains code, unit templates and SHA256SUMS.json",
+    "observer capture writes rotating OAF segments, cursors, archive/capture-manifest.json and reports/observer.json",
+    "current plan state remains IN_PROGRESS until required operational inputs/capacity evidence are bound"
+  ],
+  "tests": [
+    {
+      "command": "python3 -m unittest discover -s tools/oa-observer/tests",
+      "result": "not-run; source test files are pinned below"
+    }
+  ],
+  "scope_limit": "No runtime secrets, subscriptions or capture output included; transfer/capture completion is not asserted.",
+  "nonclaims": [
+    "No private or FAA-derived input/output was copied.",
+    "An UNKNOWN input hash blocks execution qualification; it is not replaced by a fabricated digest."
+  ]
+}

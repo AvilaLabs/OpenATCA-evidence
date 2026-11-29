@@ -1,0 +1,105 @@
+{
+  "package_id": "latency-study",
+  "title": "Pinned latency aggregate verification",
+  "label": "EXACT-SOURCE HISTORICAL",
+  "status": "source-covered; run unqualified unless all required input bindings are verified",
+  "source": {
+    "repository": "AvilaLabs/OpenATCA",
+    "commit": "64c44e714bc47bdeb956e671d7e15aa4f06edfde",
+    "contract_anchor": "tools/check_latency_validation.py",
+    "source_files": [
+      {
+        "path": "tools/check_latency_validation.py",
+        "source_sha256": "2839d375d57dede5380a3947247fa6151c838ad4545c36e330ab54d57b2b8f2c",
+        "bytes": 6916,
+        "disposition": "move"
+      },
+      {
+        "path": "tools/test_latency_validation.py",
+        "source_sha256": "2ddafac621f28514862be08e04ae6605e496bae075613ed8b13ad925cae2cba2",
+        "bytes": 4466,
+        "disposition": "move"
+      },
+      {
+        "path": "validation/latency-v1.json",
+        "source_sha256": "946a0c28740afbaf3a0e4a66e3b13d58a95637f31e2586db8181540891552eb8",
+        "bytes": 3017,
+        "disposition": "companion"
+      }
+    ],
+    "mixed_file_ranges": [],
+    "mixed_source_context": [],
+    "manifest_path": "source/64c44e7/manifest.json",
+    "execution_source": "Original public checkout at the pinned commit; apply only separately hashed compatibility overlays listed on source file records to an isolated execution copy.",
+    "execution_mode": "exact-source"
+  },
+  "toolchain_and_recipe": {
+    "toolchain": "Python 3.14.4",
+    "run_command": [
+      "python3",
+      "tools/check_latency_validation.py",
+      "validation/latency-v1.json"
+    ],
+    "required_bindings": [
+      "exact source-pinned validation/latency-v1.json aggregate"
+    ],
+    "output_contract": [
+      "stdout `latency-v1 report valid` only if the frozen aggregate meets the pinned schema and value checks"
+    ],
+    "tests": [
+      "python3 tools/test_latency_validation.py"
+    ],
+    "scope_limit": "This validates a frozen aggregate; it does not execute a fresh measurement."
+  },
+  "input_bindings": [
+    {
+      "kind": "public validator source: tools/check_latency_validation.py",
+      "sha256": "2839d375d57dede5380a3947247fa6151c838ad4545c36e330ab54d57b2b8f2c",
+      "state": "verified tracked source bytes at source commit 64c44e714bc47bdeb956e671d7e15aa4f06edfde; not executed"
+    },
+    {
+      "kind": "public validator test source: tools/test_latency_validation.py",
+      "sha256": "2ddafac621f28514862be08e04ae6605e496bae075613ed8b13ad925cae2cba2",
+      "state": "verified tracked source bytes at source commit 64c44e714bc47bdeb956e671d7e15aa4f06edfde; tests not run"
+    },
+    {
+      "kind": "public aggregate JSON consumed by the frozen validator: validation/latency-v1.json",
+      "sha256": "946a0c28740afbaf3a0e4a66e3b13d58a95637f31e2586db8181540891552eb8",
+      "state": "verified tracked fixture bytes at source commit 64c44e714bc47bdeb956e671d7e15aa4f06edfde; its embedded measurements remain historical metadata and were not rerun"
+    },
+    {
+      "kind": "underlying synthetic scenario/profile asset for alert and normal-push scenarios",
+      "sha256": "UNKNOWN",
+      "state": "UNKNOWN: the aggregate declares scenario_asset_sha256 487157be621d883bb381fc30e809e1e1a507cf92f98f3b01606831554f8a216f, but no public asset path or bytes are included in the pinned source files, so that asset cannot be independently bound. The declared scenarios are 100 identical synthetic converging-pair alert trials and one synthetic 60-minute normal-push case with 720 measured intervals from 5000 to 3600000 ms after warmup; this does not verify a fresh run."
+    },
+    {
+      "kind": "prepared OASD report rows consumed by the historical normal-push measurement",
+      "sha256": "UNKNOWN",
+      "state": "UNKNOWN: the aggregate scope states report ingestion uses prepared, hashed OASD rows, but it supplies no public repo-relative row-file path or source bytes/hash binding. Do not treat the aggregate declared digest as an independently verified input identity."
+    },
+    {
+      "kind": "predeclared latency-target input",
+      "sha256": "UNKNOWN",
+      "state": "UNKNOWN: the aggregate declares predeclared_targets_sha256 e05b4cf55ce865d3f0afe6a24c545d25a419cdeb7d27ecd95d28d9a5b0ebcbae, but the target-manifest bytes/path are not present in the pinned public source inputs. Display 100 ms and flight amendment/handoff 10 ms thresholds remain visible in the aggregate but are not independently source-bound here."
+    },
+    {
+      "kind": "synthetic direct flight-operation input sequence",
+      "sha256": "UNKNOWN",
+      "state": "UNKNOWN: the aggregate reports 10000 expected plan-change conflicts for amendment and handoff metrics, but the exact synthetic operation sequence or its source fixture bytes are not included in the pinned public input files."
+    }
+  ],
+  "output_contract": [
+    "stdout `latency-v1 report valid` only if the frozen aggregate meets the pinned schema and value checks"
+  ],
+  "tests": [
+    {
+      "command": "python3 tools/test_latency_validation.py",
+      "result": "not-run; source test files are pinned below"
+    }
+  ],
+  "scope_limit": "This validates a frozen aggregate; it does not execute a fresh measurement.",
+  "nonclaims": [
+    "No private or FAA-derived input/output was copied.",
+    "An UNKNOWN input hash blocks execution qualification; it is not replaced by a fabricated digest."
+  ]
+}

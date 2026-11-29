@@ -1,0 +1,152 @@
+{
+  "package_id": "a3-encounter",
+  "title": "A3 rate join and M5 encounter evaluation",
+  "label": "EXACT-SOURCE HISTORICAL",
+  "status": "source-covered; run unqualified unless all required input bindings are verified",
+  "source": {
+    "repository": "AvilaLabs/OpenATCA",
+    "commit": "64c44e714bc47bdeb956e671d7e15aa4f06edfde",
+    "contract_anchor": "tools/oa-encounter/README.md",
+    "source_files": [
+      {
+        "path": "tools/oa-encounter/a3_rate_join.py",
+        "source_sha256": "e7fbf52a85073e59d9571315fdd2117667803959cb317cb306513cdf430e0e96",
+        "bytes": 28218,
+        "disposition": "move"
+      },
+      {
+        "path": "tools/oa-encounter/src/main.rs",
+        "source_sha256": "5e68a2530af407f39402938a3859fbc39ebe27f6ae4ae6fe9a193c73be1c128b",
+        "bytes": 1619,
+        "disposition": "move"
+      },
+      {
+        "path": "tools/oa-encounter/tests/test_a3_rate_join.py",
+        "source_sha256": "1daa43c223dd98d405a7aefc2124c9326111db4f12ee8fc1b5b1130d6e48f919",
+        "bytes": 18373,
+        "disposition": "move"
+      },
+      {
+        "path": "tools/oa-encounter/tests/sealed.rs",
+        "source_sha256": "2d0ae770b974200382d9572a095a56487b51aa66651ca53e1386eb640d7b8319",
+        "bytes": 5241,
+        "disposition": "companion"
+      },
+      {
+        "path": "validation/a3-rates-20261119-v1.json",
+        "source_sha256": "10d5a9ec4c40b0673e8fe0e57cb9613ff465cfd5b8cb9f7e2f8a7da54d8f1fe3",
+        "bytes": 14473,
+        "disposition": "companion"
+      }
+    ],
+    "mixed_file_ranges": [
+      {
+        "path": "tools/oa-encounter/tests/shell.rs",
+        "source_lines": "82–114",
+        "line_count": 33,
+        "role": "Evidence CLI subprocess refusal",
+        "ci_test_disposition": "Move only CARGO_BIN_EXE_oa-encounter case; keep shared encounter parse/guard tests."
+      }
+    ],
+    "mixed_source_context": [
+      {
+        "path": "tools/oa-encounter/tests/shell.rs",
+        "source_sha256": "835e71588b176765fa76d90235514fe0ab194091042e6d75bdfcbfc169efa73f",
+        "bytes": 24265,
+        "disposition": "mixed_source_context"
+      }
+    ],
+    "manifest_path": "source/64c44e7/manifest.json",
+    "execution_source": "Original public checkout at the pinned commit; apply only separately hashed compatibility overlays listed on source file records to an isolated execution copy.",
+    "execution_mode": "exact-source"
+  },
+  "toolchain_and_recipe": {
+    "toolchain": "Python 3.14.4 and Rust 1.89.0 (rustup selected exact toolchain)",
+    "run_command": [
+      [
+        "cargo",
+        "+1.89.0",
+        "run",
+        "--locked",
+        "--offline",
+        "-p",
+        "oa-encounter-run",
+        "--bin",
+        "oa-encounter",
+        "--",
+        "--adsb",
+        "<clip.oaf>",
+        "--out",
+        "<fresh-private-output>",
+        "--nasr",
+        "<pinned-NASR>",
+        "--scorer-half",
+        "--from",
+        "<UTC>",
+        "--to",
+        "<UTC>",
+        "--sfdps",
+        "<SFDPS.csv>"
+      ],
+      [
+        "python3",
+        "tools/oa-encounter/a3_rate_join.py",
+        "--alerts",
+        "<alerts.csv>",
+        "--ca-summary",
+        "<ca-summary.json>",
+        "--encounters",
+        "<encounters.csv>",
+        "--encounter-summary",
+        "<encounter-summary.json>",
+        "--coverage-start-s",
+        "<unix-seconds>",
+        "--coverage-end-s",
+        "<unix-seconds>",
+        "--out",
+        "<fresh-private-output>"
+      ]
+    ],
+    "required_bindings": [
+      "ADS-B clip, NASR snapshot, SFDPS input, run window and each run manifest hash",
+      "A3 alert/CA/encounter CSVs and exact matching summary/profile hashes"
+    ],
+    "output_contract": [
+      "encounters.csv (identity-bearing; private)",
+      "summary.txt (counts/shortfalls)",
+      "hourly.json and hourly.csv (private; generated only from matching identity-bearing summaries)"
+    ],
+    "tests": [
+      "cargo +1.89.0 test --locked --offline -p oa-encounter-run",
+      "python3 -m unittest tools/oa-encounter/tests/test_a3_rate_join.py"
+    ],
+    "scope_limit": "No recorded identity-bearing rows or run hashes are included; the checked-in A3 count-only diagnostic is not a private linkage result."
+  },
+  "input_bindings": [
+    {
+      "kind": "run-specific recorded/private inputs",
+      "sha256": "UNKNOWN",
+      "state": "not-qualified until an authorized input owner supplies a verifiable binding"
+    }
+  ],
+  "output_contract": [
+    "encounters.csv (identity-bearing; private)",
+    "summary.txt (counts/shortfalls)",
+    "hourly.json and hourly.csv (private; generated only from matching identity-bearing summaries)"
+  ],
+  "tests": [
+    {
+      "command": "cargo +1.89.0 test --locked --offline -p oa-encounter-run",
+      "result": "not-run; source test files are pinned below"
+    },
+    {
+      "command": "python3 -m unittest tools/oa-encounter/tests/test_a3_rate_join.py",
+      "result": "not-run; source test files are pinned below"
+    }
+  ],
+  "scope_limit": "No recorded identity-bearing rows or run hashes are included; the checked-in A3 count-only diagnostic is not a private linkage result.",
+  "nonclaims": [
+    "No private or FAA-derived input/output was copied.",
+    "An UNKNOWN input hash blocks execution qualification; it is not replaced by a fabricated digest."
+  ]
+}

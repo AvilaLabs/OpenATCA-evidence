@@ -1,0 +1,71 @@
+{
+  "package_id": "sector-memory",
+  "title": "MSAW ZIP extraction memory measurement",
+  "label": "EXACT-SOURCE HISTORICAL",
+  "status": "source-covered; run unqualified unless all required input bindings are verified",
+  "source": {
+    "repository": "AvilaLabs/OpenATCA",
+    "commit": "64c44e714bc47bdeb956e671d7e15aa4f06edfde",
+    "contract_anchor": "crates/oa-msaw/examples/zip_extract_all.rs",
+    "source_files": [
+      {
+        "path": "tools/oa-msaw/examples/zip_extract_all.rs",
+        "source_sha256": "75977857a14e5222872d4e503d4bb82a16b79db747612103a4b29477e61b429f",
+        "bytes": 1616,
+        "disposition": "move"
+      }
+    ],
+    "mixed_file_ranges": [],
+    "mixed_source_context": [],
+    "manifest_path": "source/64c44e7/manifest.json",
+    "execution_source": "Original public checkout at the pinned commit; apply only separately hashed compatibility overlays listed on source file records to an isolated execution copy.",
+    "execution_mode": "exact-source"
+  },
+  "toolchain_and_recipe": {
+    "toolchain": "Rust 1.89.0 (rustup selected exact toolchain)",
+    "run_command": [
+      "cargo",
+      "+1.89.0",
+      "run",
+      "--release",
+      "--offline",
+      "-p",
+      "oa-msaw",
+      "--example",
+      "zip_extract_all",
+      "--",
+      "<archive.zip>"
+    ],
+    "required_bindings": [
+      "archive SHA-256 and tested resource envelope"
+    ],
+    "output_contract": [
+      "stdout memory/ZIP extraction measurement, not an alert function or operational performance qualification"
+    ],
+    "tests": [
+      "No dedicated behavior test for this measurement example was found."
+    ],
+    "scope_limit": "No archive or measurement was run."
+  },
+  "input_bindings": [
+    {
+      "kind": "run-specific recorded/private inputs",
+      "sha256": "UNKNOWN",
+      "state": "not-qualified until an authorized input owner supplies a verifiable binding"
+    }
+  ],
+  "output_contract": [
+    "stdout memory/ZIP extraction measurement, not an alert function or operational performance qualification"
+  ],
+  "tests": [
+    {
+      "command": "No dedicated behavior test for this measurement example was found.",
+      "result": "not-run; source test files are pinned below"
+    }
+  ],
+  "scope_limit": "No archive or measurement was run.",
+  "nonclaims": [
+    "No private or FAA-derived input/output was copied.",
+    "An UNKNOWN input hash blocks execution qualification; it is not replaced by a fabricated digest."
+  ]
+}

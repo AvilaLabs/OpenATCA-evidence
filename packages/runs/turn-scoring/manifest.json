@@ -1,0 +1,121 @@
+{
+  "package_id": "turn-scoring",
+  "title": "Turn, velocity and prediction trace evidence",
+  "label": "EXACT-SOURCE HISTORICAL",
+  "status": "source-covered; run unqualified unless all required input bindings are verified",
+  "source": {
+    "repository": "AvilaLabs/OpenATCA",
+    "commit": "64c44e714bc47bdeb956e671d7e15aa4f06edfde",
+    "contract_anchor": "docs/TURN_ONSET_PROTOCOL.md",
+    "source_files": [
+      {
+        "path": "crates/oa-track-tools/examples/prediction_trace.rs",
+        "source_sha256": "bf68c394a633d2d3f8d0799ae8e033701fa0fe183a3e1281ca1deb0406effc37",
+        "bytes": 27766,
+        "disposition": "move"
+      },
+      {
+        "path": "crates/oa-track-tools/examples/turn_diag.rs",
+        "source_sha256": "73ba322f8ee0016f64f282895e0a99b5971d3cd9e39954930d52b15dc2fdb62d",
+        "bytes": 84676,
+        "disposition": "move"
+      },
+      {
+        "path": "crates/oa-track-tools/examples/velocity_diag.rs",
+        "source_sha256": "e029ef85e6fa7af1b7123e5f9b7c05a74157ad7d618b0d0652d41fe96bd3e29a",
+        "bytes": 48799,
+        "disposition": "move"
+      },
+      {
+        "path": "crates/oa-track-tools/examples/vs_eram.rs",
+        "source_sha256": "24e1c4e0a275bbf05983547095734eaa57f73aae0ee1dcc7d73733c631c92b72",
+        "bytes": 57962,
+        "disposition": "move"
+      },
+      {
+        "path": "tools/test_turn_onset.py",
+        "source_sha256": "e03b18d077b7b3261ee6f2d4c4be234f889a6d6662dd2ea9a88631bfa036aa2f",
+        "bytes": 20760,
+        "disposition": "move"
+      },
+      {
+        "path": "tools/turn_onset.py",
+        "source_sha256": "87d2c4b1d178c263be4e524828c913fd34f8802a8f4c262c259ec814bb0efa0f",
+        "bytes": 32026,
+        "disposition": "move"
+      },
+      {
+        "path": "crates/oa-track-tools/examples/turn_trace.rs",
+        "source_sha256": "985670a1ae2025f4d72b9abd4ed5192c5d359d4ee9b87f23a6b3ccc7a7747fb1",
+        "bytes": 6043,
+        "disposition": "merge_evidence"
+      }
+    ],
+    "mixed_file_ranges": [],
+    "mixed_source_context": [],
+    "manifest_path": "source/64c44e7/manifest.json",
+    "execution_source": "Original public checkout at the pinned commit; apply only separately hashed compatibility overlays listed on source file records to an isolated execution copy.",
+    "execution_mode": "exact-source"
+  },
+  "toolchain_and_recipe": {
+    "toolchain": "Rust 1.89.0 (rustup selected exact toolchain) and Python 3.14.4",
+    "run_command": [
+      "cargo",
+      "+1.89.0",
+      "run",
+      "--locked",
+      "--offline",
+      "-p",
+      "oa-track-tools",
+      "--example",
+      "vs_eram",
+      "--",
+      "<recorded-inputs-and-scoring-options>"
+    ],
+    "additional_scoring": [
+      "python3 tools/turn_onset.py <protocol-bound-inputs>",
+      "python3 tools/track_set_score.py <verified-truth-and-output>"
+    ],
+    "required_bindings": [
+      "ERAM/ADS-B comparison inputs, scorer profiles, run window, truth/provenance hashes"
+    ],
+    "output_contract": [
+      "pinned turn/velocity/prediction diagnostics and turn-onset score outputs as specified by each exact protocol"
+    ],
+    "tests": [
+      "cargo +1.89.0 test --locked --offline -p oa-track-tools --example turn_diag",
+      "cargo +1.89.0 test --locked --offline -p oa-track-tools --example vs_eram",
+      "python3 tools/test_turn_onset.py"
+    ],
+    "scope_limit": "The run-specific truth and recording inputs are absent; no scoring result is claimed."
+  },
+  "input_bindings": [
+    {
+      "kind": "run-specific recorded/private inputs",
+      "sha256": "UNKNOWN",
+      "state": "not-qualified until an authorized input owner supplies a verifiable binding"
+    }
+  ],
+  "output_contract": [
+    "pinned turn/velocity/prediction diagnostics and turn-onset score outputs as specified by each exact protocol"
+  ],
+  "tests": [
+    {
+      "command": "cargo +1.89.0 test --locked --offline -p oa-track-tools --example turn_diag",
+      "result": "not-run; source test files are pinned below"
+    },
+    {
+      "command": "cargo +1.89.0 test --locked --offline -p oa-track-tools --example vs_eram",
+      "result": "not-run; source test files are pinned below"
+    },
+    {
+      "command": "python3 tools/test_turn_onset.py",
+      "result": "not-run; source test files are pinned below"
+    }
+  ],
+  "scope_limit": "The run-specific truth and recording inputs are absent; no scoring result is claimed.",
+  "nonclaims": [
+    "No private or FAA-derived input/output was copied.",
+    "An UNKNOWN input hash blocks execution qualification; it is not replaced by a fabricated digest."
+  ]
+}

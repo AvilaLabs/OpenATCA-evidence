@@ -1,0 +1,25 @@
+{
+  "schema": "openatca.compatibility-overlay.v1",
+  "label": "compatibility overlay",
+  "source_commit": "64c44e714bc47bdeb956e671d7e15aa4f06edfde",
+  "source_path": "tools/oa-stdds-census/README.md",
+  "original_sha256": "b294222945d93bc2139482df27f804658fc265883906d615d1411af61b36d5d6",
+  "result_sha256": "9b02f23682ef92b37b4fb6eb60e03aaede1796ea5d717e339dc9e05d0acf6941",
+  "original_bytes": 13773,
+  "result_bytes": 13491,
+  "operations": [
+    {
+      "offset": 3177,
+      "remove_length": 89,
+      "original_slice_sha256": "7b03c890d0985dae1a010acd103e261d8de7d271e17c9c335b2236728a22a8d1",
+      "replacement_utf8": "oa-stdds-census \"<immutable-snapshot>\" \\\n"
+    },
+    {
+      "offset": 5855,
+      "remove_length": 815,
+      "original_slice_sha256": "3269352f223e6afc19644ec5229e3f8b89f20b7bc08942509a9682911a9820c5",
+      "replacement_utf8": "env -u RUST_MIN_STACK systemd-run --scope --user -p MemoryMax=6G -p MemorySwapMax=0 --setenv=CARGO_BUILD_JOBS=2 --setenv=MALLOC_ARENA_MAX=1 cargo +1.89.0 run --offline -p oa-stdds-census -- \"$EVIDENCE_ROOT/scenarios/baseline\" --surface-only > \"$EVIDENCE_ROOT/reports/baseline-stdds.txt\"\nenv -u RUST_MIN_STACK systemd-run --scope --user -p MemoryMax=6G -p MemorySwapMax=0 --setenv=CARGO_BUILD_JOBS=2 --setenv=MALLOC_ARENA_MAX=1 cargo +1.89.0 run --offline -p oa-stdds-census -- \"$EVIDENCE_ROOT/scenarios/recovery-closed\" --surface-only > \"$EVIDENCE_ROOT/reports/recovery-stdds.txt\"\n"
+    }
+  ],
+  "change_scope": "Location-only portability patch; no parser, scoring or guard decision intended to change."
+}

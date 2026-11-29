@@ -1,0 +1,285 @@
+{
+  "package_id": "tla-experiments",
+  "title": "Bounded TLA recovery and rollout experiments",
+  "label": "EXACT-SOURCE HISTORICAL",
+  "status": "source-covered; run unqualified unless all required input bindings are verified",
+  "source": {
+    "repository": "AvilaLabs/OpenATCA",
+    "commit": "64c44e714bc47bdeb956e671d7e15aa4f06edfde",
+    "contract_anchor": "docs/tla/README.md",
+    "source_files": [
+      {
+        "path": "docs/tla/ApplyAckRecovery.tla",
+        "source_sha256": "0a891b4d4f7900454721c2bcab31b1205308c1c2a921aa0238c2b8e54be59636",
+        "bytes": 10774,
+        "disposition": "move"
+      },
+      {
+        "path": "docs/tla/RecoveryProtocol.tla",
+        "source_sha256": "d2d999a063e73854138a6a142cdfb1e44cbf67dd6c5df23ee4b3f4a47adabc68",
+        "bytes": 11188,
+        "disposition": "move"
+      },
+      {
+        "path": "docs/tla/ReplayClock.tla",
+        "source_sha256": "d0ab8de902d4008f17d50343181665ff95a9f7146f3e035ec85ef523ed7510b6",
+        "bytes": 13782,
+        "disposition": "move"
+      },
+      {
+        "path": "docs/tla/SinkCutoverFence.tla",
+        "source_sha256": "18c13a03b054535fabfde51578702aaaac77c14a160ea1c0cca5d8c29fddfe9d",
+        "bytes": 10485,
+        "disposition": "move"
+      },
+      {
+        "path": "docs/tla/StagedRollout.tla",
+        "source_sha256": "917a9fa43c8364d842c43ecf1a3d24e59f723fe74e1ca577239c6da35a407815",
+        "bytes": 5391,
+        "disposition": "move"
+      },
+      {
+        "path": "docs/tla/ApplyAckRecovery.cfg",
+        "source_sha256": "62c1ff5c31f8f9f7d0a42ed03477f2f0e1ee658e29f5ea5413ccde9f5a2c095e",
+        "bytes": 211,
+        "disposition": "companion"
+      },
+      {
+        "path": "docs/tla/ApplyAckRecovery_WeakCommit.cfg",
+        "source_sha256": "e859267469d17d875317d999ff72d4f398db228507bd6f6e5b73125f585292e9",
+        "bytes": 130,
+        "disposition": "companion"
+      },
+      {
+        "path": "docs/tla/README.md",
+        "source_sha256": "f9d0278b0b8ae4f964c771c56f39e701a39d86ec391226b5aaac9458b48a307d",
+        "bytes": 19895,
+        "disposition": "companion"
+      },
+      {
+        "path": "docs/tla/RecoveryProtocol.cfg",
+        "source_sha256": "58b35eb184cdbc976bd927138b629f04fc5dffec94381a3d3cb9c506f00e4155",
+        "bytes": 259,
+        "disposition": "companion"
+      },
+      {
+        "path": "docs/tla/RecoveryProtocol_WeakFence.cfg",
+        "source_sha256": "d458058b6e7c2970d798efdb7fd36f2d29dd5aba35cb0557951067617554e03b",
+        "bytes": 184,
+        "disposition": "companion"
+      },
+      {
+        "path": "docs/tla/ReplayClock.cfg",
+        "source_sha256": "d80a81da56fc1ba2fd39a8b4eed4b8dadbf908bb699de25a2ccd68c545df9e99",
+        "bytes": 343,
+        "disposition": "companion"
+      },
+      {
+        "path": "docs/tla/ReplayClock3.cfg",
+        "source_sha256": "551bc0ecf40f888eefc74dd014d177ea7d09e9c85bcb93494c7e4ef66e87d689",
+        "bytes": 343,
+        "disposition": "companion"
+      },
+      {
+        "path": "docs/tla/ReplayClockNone.cfg",
+        "source_sha256": "eee3b4b8e2e9783feef1bd48b77d1e5f9c59dcefa1589cc7941db13d2ca32dec",
+        "bytes": 330,
+        "disposition": "companion"
+      },
+      {
+        "path": "docs/tla/ReplayClockScenario.cfg",
+        "source_sha256": "71025d36cb41edd1c62c02607492fd2e4176d370260bd3509b7718850fd304bb",
+        "bytes": 350,
+        "disposition": "companion"
+      },
+      {
+        "path": "docs/tla/ReplayClock_B_Behind.cfg",
+        "source_sha256": "b73f0ab2843cad9d7a95ad709694ea7248898763042996ebab65fc98784ed1e6",
+        "bytes": 307,
+        "disposition": "companion"
+      },
+      {
+        "path": "docs/tla/ReplayClock_B_NoFreeze.cfg",
+        "source_sha256": "a11c59f14d1aad54a40ef031aa4bff3b41178c53e620cb00af7b33ae327aedfd",
+        "bytes": 309,
+        "disposition": "companion"
+      },
+      {
+        "path": "docs/tla/ReplayClock_B_NoPingPong.cfg",
+        "source_sha256": "622dedec64270820e65aa9fb2e5fa1e754fa8404c93bc03a86bf13c5d182ff38",
+        "bytes": 311,
+        "disposition": "companion"
+      },
+      {
+        "path": "docs/tla/ReplayClock_B_NoPingPongMerged.cfg",
+        "source_sha256": "578ca2a78f8a83c7734845e57488fae9f2d6a578bb306e2034d92add2e51fb56",
+        "bytes": 317,
+        "disposition": "companion"
+      },
+      {
+        "path": "docs/tla/ReplayClock_NoPingPong.cfg",
+        "source_sha256": "8bbc06ae612b8fe22d7dc376eabf10541eb059c9462a2f3ad707ec3e3d860e8f",
+        "bytes": 309,
+        "disposition": "companion"
+      },
+      {
+        "path": "docs/tla/ReplayClock_NoPingPong2.cfg",
+        "source_sha256": "40086adf1a35ff99a2bf25762a8cd78599d90d8e184055fc83ea8f53a1276ae9",
+        "bytes": 310,
+        "disposition": "companion"
+      },
+      {
+        "path": "docs/tla/ReplayClock_NoPingPongMerged.cfg",
+        "source_sha256": "55478983626f2e770fadbc60162018a21ceb7366ddf99a6935b24baf5abd4fdb",
+        "bytes": 315,
+        "disposition": "companion"
+      },
+      {
+        "path": "docs/tla/SinkCutoverFence.cfg",
+        "source_sha256": "3e506d108d4d0ca1e0a32aa3b3f26025db50c108049dda45c21f42476bfb5ffc",
+        "bytes": 131,
+        "disposition": "companion"
+      },
+      {
+        "path": "docs/tla/SinkCutoverFence_WeakGrant.cfg",
+        "source_sha256": "e96d055ce2cfde6ddf17533e4fa6ad5fd9efc20482a167f39a6dc31bf0aee6b0",
+        "bytes": 89,
+        "disposition": "companion"
+      },
+      {
+        "path": "docs/tla/StagedRollout.cfg",
+        "source_sha256": "fb87370cb7132ead2601e43c86abddbab53dab13c64356724c6f55bf2c7ee39b",
+        "bytes": 301,
+        "disposition": "companion"
+      },
+      {
+        "path": "docs/tla/StagedRollout_WeakPromotion.cfg",
+        "source_sha256": "d6de68d2c8a551666f39a76438680f04b32cfdd69db9cd47ee06f947d512527f",
+        "bytes": 300,
+        "disposition": "companion"
+      }
+    ],
+    "mixed_file_ranges": [],
+    "mixed_source_context": [],
+    "manifest_path": "source/64c44e7/manifest.json",
+    "execution_source": "Original public checkout at the pinned commit; apply only separately hashed compatibility overlays listed on source file records to an isolated execution copy.",
+    "execution_mode": "exact-source"
+  },
+  "toolchain_and_recipe": {
+    "toolchain": "Java 21; TLA+ tools v1.7.4 / TLC 2.19",
+    "run_command": [
+      "java",
+      "-Xmx3g",
+      "-XX:+UseParallelGC",
+      "-cp",
+      "<verified-tla2tools.jar>",
+      "tlc2.TLC",
+      "-workers",
+      "2",
+      "-config",
+      "<config.cfg>",
+      "<model.tla>"
+    ],
+    "required_bindings": [
+      "TLA+ tools v1.7.4 / TLC 2.19 jar SHA-256 936a262061c914694dfd669a543be24573c45d5aa0ff20a8b96b23d01e050e88",
+      "Java 21 runtime identity"
+    ],
+    "output_contract": [
+      "Strong configurations must satisfy their recorded invariants/properties",
+      "Weak-control configurations must produce the named counterexample; a nonzero TLC exit is expected for those controls",
+      "ReplayClock_B_NoPingPongMerged is recorded as meaningless in B and must not be reported as positive evidence"
+    ],
+    "expected_config_outcomes": {
+      "ReplayClock.cfg": "all declared properties hold",
+      "ReplayClock3.cfg": "all declared properties hold",
+      "ReplayClockScenario.cfg": "all declared properties hold",
+      "ReplayClockNone.cfg": "TypeInv holds",
+      "ReplayClock_NoPingPongMerged.cfg": "holds in model A",
+      "ReplayClock_NoPingPong.cfg": "expected counterexample",
+      "ReplayClock_NoPingPong2.cfg": "expected counterexample",
+      "ReplayClock_B_Behind.cfg": "expected counterexample",
+      "ReplayClock_B_NoFreeze.cfg": "expected counterexample",
+      "ReplayClock_B_NoPingPong.cfg": "expected counterexample",
+      "ReplayClock_B_NoPingPongMerged.cfg": "holds but is meaningless in model B; not positive evidence",
+      "RecoveryProtocol.cfg": "all invariants and NoRegression hold",
+      "RecoveryProtocol_WeakFence.cfg": "expected NoUnverifiedServing counterexample",
+      "StagedRollout.cfg": "all invariants hold",
+      "StagedRollout_WeakPromotion.cfg": "expected NoUnqualifiedCandidateServing counterexample",
+      "SinkCutoverFence.cfg": "all invariants hold",
+      "SinkCutoverFence_WeakGrant.cfg": "expected NoStaleOutput counterexample",
+      "ApplyAckRecovery.cfg": "invariants and fair AcceptedRetryPath hold",
+      "ApplyAckRecovery_WeakCommit.cfg": "expected AtMostOnce counterexample"
+    },
+    "tests": [
+      "One TLC command per config above with model/config pairing from docs/tla/README.md; no TLC execution performed."
+    ],
+    "scope_limit": "The exact jar is not copied or fetched in this task; require the length/SHA-pinned release asset before TLC execution."
+  },
+  "input_bindings": [
+    {
+      "kind": "TLA model and configuration sources",
+      "source_commit": "64c44e714bc47bdeb956e671d7e15aa4f06edfde",
+      "files": [
+        "docs/tla/ApplyAckRecovery.tla",
+        "docs/tla/ApplyAckRecovery.cfg",
+        "docs/tla/ApplyAckRecovery_WeakCommit.cfg",
+        "docs/tla/RecoveryProtocol.tla",
+        "docs/tla/RecoveryProtocol.cfg",
+        "docs/tla/RecoveryProtocol_WeakFence.cfg",
+        "docs/tla/ReplayClock.tla",
+        "docs/tla/ReplayClock.cfg",
+        "docs/tla/ReplayClock3.cfg",
+        "docs/tla/ReplayClockNone.cfg",
+        "docs/tla/ReplayClockScenario.cfg",
+        "docs/tla/ReplayClock_B_Behind.cfg",
+        "docs/tla/ReplayClock_B_NoFreeze.cfg",
+        "docs/tla/ReplayClock_B_NoPingPong.cfg",
+        "docs/tla/ReplayClock_B_NoPingPongMerged.cfg",
+        "docs/tla/ReplayClock_NoPingPong.cfg",
+        "docs/tla/ReplayClock_NoPingPong2.cfg",
+        "docs/tla/ReplayClock_NoPingPongMerged.cfg",
+        "docs/tla/SinkCutoverFence.tla",
+        "docs/tla/SinkCutoverFence.cfg",
+        "docs/tla/SinkCutoverFence_WeakGrant.cfg",
+        "docs/tla/StagedRollout.tla",
+        "docs/tla/StagedRollout.cfg",
+        "docs/tla/StagedRollout_WeakPromotion.cfg"
+      ],
+      "state": "verified against the exact source commit and matching packaged SHA-256 values in source.source_files"
+    },
+    {
+      "kind": "TLA+ tools v1.7.4 / TLC 2.19 jar",
+      "sha256": "UNKNOWN",
+      "reason": "The package contains no jar bytes or verified artifact receipt; the recorded expected digest is not a byte verification.",
+      "state": "not executed; provide and verify the pinned release artifact before TLC execution"
+    },
+    {
+      "kind": "Java 21 runtime identity",
+      "sha256": "UNKNOWN",
+      "reason": "The named source pin records Java 21.0.13+9 at a local binary path but provides no portable runtime artifact digest.",
+      "state": "not verified"
+    },
+    {
+      "kind": "TLC result receipt",
+      "sha256": "UNKNOWN",
+      "reason": "No model execution or output receipt is included in this package.",
+      "state": "not-run"
+    }
+  ],
+  "output_contract": [
+    "Strong configurations must satisfy their recorded invariants/properties",
+    "Weak-control configurations must produce the named counterexample; a nonzero TLC exit is expected for those controls",
+    "ReplayClock_B_NoPingPongMerged is recorded as meaningless in B and must not be reported as positive evidence"
+  ],
+  "tests": [
+    {
+      "command": "One TLC command per config above with model/config pairing from docs/tla/README.md; no TLC execution performed.",
+      "result": "not-run; source test files are pinned below"
+    }
+  ],
+  "scope_limit": "The exact jar is not copied, fetched, or byte-verified in this task; require the pinned release asset and verify its length/SHA before TLC execution.",
+  "nonclaims": [
+    "No private or FAA-derived input/output was copied.",
+    "UNKNOWN runtime and output bindings block execution qualification; they are not replaced by fabricated digests."
+  ]
+}

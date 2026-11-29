@@ -1,0 +1,202 @@
+{
+  "package_id": "shadow-comparison",
+  "title": "Offline ERAM and tracker comparison",
+  "label": "EXACT-SOURCE HISTORICAL",
+  "status": "source-covered; run unqualified unless all required input bindings are verified",
+  "source": {
+    "repository": "AvilaLabs/OpenATCA",
+    "commit": "64c44e714bc47bdeb956e671d7e15aa4f06edfde",
+    "contract_anchor": "tools/oa-shadow/README.md",
+    "source_files": [
+      {
+        "path": "tools/oa-shadow/src/main.rs",
+        "source_sha256": "39a4aa1464dbe1d3b3bc271e6f5256ddd50aa7cde8eafe49363bba02011bb40c",
+        "bytes": 1544,
+        "disposition": "move"
+      },
+      {
+        "path": "tools/oa-shadow/Cargo.toml",
+        "source_sha256": "a8671ca5d8c74621dd83e229024e5dea6c1f00f77a9cce5b0b8a23c2536b0642",
+        "bytes": 1040,
+        "disposition": "companion"
+      },
+      {
+        "path": "tools/oa-shadow/README.md",
+        "source_sha256": "a1362dc96dc1505d7190b99cd4686f68087918576a3a9030538bcedab1713569",
+        "bytes": 5217,
+        "disposition": "companion"
+      },
+      {
+        "path": "tools/oa-shadow/src/args.rs",
+        "source_sha256": "db29225c9d3ff2f19e8a0ab856ac6eb3061ec87ed9f2e2bc691f5128ec635f96",
+        "bytes": 1586,
+        "disposition": "companion"
+      },
+      {
+        "path": "tools/oa-shadow/src/compare.rs",
+        "source_sha256": "956b60f88781efc955fa2ba60a9158836ccc17777e5f631cf99e77c1dec69db3",
+        "bytes": 30865,
+        "disposition": "companion"
+      },
+      {
+        "path": "tools/oa-shadow/src/geo.rs",
+        "source_sha256": "d7d9f84c66b4d2d0e0b73743b1ab666fd76d7e5f6ea8402f858be73eb6a63385",
+        "bytes": 5747,
+        "disposition": "companion"
+      },
+      {
+        "path": "tools/oa-shadow/src/guard.rs",
+        "source_sha256": "fd06a960b30de0d72f7026bc52fb04da3f82b5a066e4677090013eee515f2c9c",
+        "bytes": 349,
+        "disposition": "companion"
+      },
+      {
+        "path": "tools/oa-shadow/src/lib.rs",
+        "source_sha256": "3615e58b6e96590f0f7571bd115f2f76267acd44a64373893f683c7a62e1f32a",
+        "bytes": 2021,
+        "disposition": "companion"
+      },
+      {
+        "path": "tools/oa-shadow/src/model.rs",
+        "source_sha256": "5bae9de9f67847ea77b7aba71a17dd8bcfe358bb0a5df13ea5a57499e2a0fe3e",
+        "bytes": 3733,
+        "disposition": "companion"
+      },
+      {
+        "path": "tools/oa-shadow/src/pairing.rs",
+        "source_sha256": "58aa81c03fbc25cc77afd19ee8f5a626809701cfb335109359af0ee1a457ed87",
+        "bytes": 6599,
+        "disposition": "companion"
+      },
+      {
+        "path": "tools/oa-shadow/src/report.rs",
+        "source_sha256": "9ccd6ff9ac9f72e9bf650b4fee37d1b6b8c1fd742830ebc8e0d7c95087c798bc",
+        "bytes": 11807,
+        "disposition": "companion"
+      },
+      {
+        "path": "tools/oa-shadow/src/run.rs",
+        "source_sha256": "4fb078c06ddcbdc31667e4c218b6ca31af21ca3ad2e629f0ab27782be3b13208",
+        "bytes": 26846,
+        "disposition": "companion"
+      },
+      {
+        "path": "tools/oa-shadow/src/screen.rs",
+        "source_sha256": "61572759eb1869215da12369766a1f8024f6b69ae8beb208f7bea8cd73c97ea6",
+        "bytes": 50391,
+        "disposition": "companion"
+      },
+      {
+        "path": "tools/oa-shadow/src/thresholds.rs",
+        "source_sha256": "ce3824508773f629144460f3bf033e4cce1f0232c072e2dd7e1e9148c7d4eec3",
+        "bytes": 5628,
+        "disposition": "companion"
+      },
+      {
+        "path": "tools/oa-shadow/src/window.rs",
+        "source_sha256": "080753d073ce7755b73e775d23efa56e7541016016190f5543ccb33106c96e95",
+        "bytes": 2837,
+        "disposition": "companion"
+      },
+      {
+        "path": "tools/oa-shadow/tests/common/mod.rs",
+        "source_sha256": "2f729d8a4be811842d8c1cec14de9cc8eb6da9aa830600d283ed0f80d50e090c",
+        "bytes": 3659,
+        "disposition": "companion"
+      },
+      {
+        "path": "tools/oa-shadow/tests/pairing.rs",
+        "source_sha256": "60e6c69586ddd4d0b42d5d7cd724e29648e71056e28a1a3ffc676ce3ced3753d",
+        "bytes": 27678,
+        "disposition": "companion"
+      },
+      {
+        "path": "tools/oa-shadow/tests/position.rs",
+        "source_sha256": "c030be311fda1d2b6cd573eb02c9ec219f4ada2879e5f2864ac5fed8c6fa7499",
+        "bytes": 9899,
+        "disposition": "companion"
+      },
+      {
+        "path": "tools/oa-shadow/tests/report.rs",
+        "source_sha256": "3a0a1e54a4d51b7a6712c0646a2eab7a15f3b03132b34e08374576f29c29753a",
+        "bytes": 15956,
+        "disposition": "companion"
+      },
+      {
+        "path": "tools/oa-shadow/tests/screen.rs",
+        "source_sha256": "287a854adc7d60f5223d037827a7a8b6154745a6ad425ad9deeea1ff8d3037b3",
+        "bytes": 24581,
+        "disposition": "companion"
+      },
+      {
+        "path": "tools/oa-shadow/tests/sealed.rs",
+        "source_sha256": "2c39a07228593f2b4df007a9c181ea7954a60294f9293a56c3ecc83a1ac530ab",
+        "bytes": 10263,
+        "disposition": "companion"
+      }
+    ],
+    "mixed_file_ranges": [],
+    "mixed_source_context": [],
+    "manifest_path": "source/64c44e7/manifest.json",
+    "execution_source": "Original public checkout at the pinned commit; apply only separately hashed compatibility overlays listed on source file records to an isolated execution copy.",
+    "execution_mode": "exact-source"
+  },
+  "toolchain_and_recipe": {
+    "toolchain": "Rust 1.89.0 (rustup selected exact toolchain)",
+    "run_commands": [
+      [
+        "oa-shadow",
+        "--adsb",
+        "<clip.oaf>",
+        "--sfdps-dir",
+        "<SFDPS_DIR>",
+        "--out",
+        "<fresh-output>"
+      ],
+      [
+        "oa-shadow",
+        "screen",
+        "--adsb",
+        "<clip.oaf>",
+        "--sfdps-dir",
+        "<SFDPS_DIR>",
+        "--out",
+        "<fresh-output>"
+      ]
+    ],
+    "required_bindings": [
+      "ADS-B clip, SFDPS directory inventory and each source file hash",
+      "cohort/run window and tool source/binary bindings"
+    ],
+    "output_contract": [
+      "Comparison mode: events.csv, flights.csv, summary.txt",
+      "screen mode: identity-bearing aircraft.csv and summary.txt; aircraft.csv is private and not for publication"
+    ],
+    "tests": [
+      "cargo +1.89.0 test --locked --offline -p oa-shadow"
+    ],
+    "scope_limit": "Comparison is output-to-output without truth; no source data or comparison result is included."
+  },
+  "input_bindings": [
+    {
+      "kind": "run-specific recorded/private inputs",
+      "sha256": "UNKNOWN",
+      "state": "not-qualified until an authorized input owner supplies a verifiable binding"
+    }
+  ],
+  "output_contract": [
+    "Comparison mode: events.csv, flights.csv, summary.txt",
+    "screen mode: identity-bearing aircraft.csv and summary.txt; aircraft.csv is private and not for publication"
+  ],
+  "tests": [
+    {
+      "command": "cargo +1.89.0 test --locked --offline -p oa-shadow",
+      "result": "not-run; source test files are pinned below"
+    }
+  ],
+  "scope_limit": "Comparison is output-to-output without truth; no source data or comparison result is included.",
+  "nonclaims": [
+    "No private or FAA-derived input/output was copied.",
+    "An UNKNOWN input hash blocks execution qualification; it is not replaced by a fabricated digest."
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "package_id": "zau-snapshot",
+  "title": "Private ZAU snapshot-to-OAF adapter",
+  "label": "EXACT-SOURCE HISTORICAL",
+  "status": "source-covered; run unqualified unless all required input bindings are verified",
+  "source": {
+    "repository": "AvilaLabs/OpenATCA",
+    "commit": "64c44e714bc47bdeb956e671d7e15aa4f06edfde",
+    "contract_anchor": "crates/oa-adsb/src/snapshot_main.rs",
+    "source_files": [
+      {
+        "path": "crates/oa-adsb/src/snapshot_main.rs",
+        "source_sha256": "656e739ddc55947fe45f5875b433280d4a0c55e1db22d10b8e3fecef33a6c8f3",
+        "bytes": 6408,
+        "disposition": "move"
+      },
+      {
+        "path": "tools/test_adsb_snapshot_capture.py",
+        "source_sha256": "b69e8e79b5ec7f3abc7f3063b48472e9ade550c767de3856859039ea4e841787",
+        "bytes": 20642,
+        "disposition": "move"
+      }
+    ],
+    "mixed_file_ranges": [],
+    "mixed_source_context": [],
+    "manifest_path": "source/64c44e7/manifest.json",
+    "execution_source": "Original public checkout at the pinned commit; apply only separately hashed compatibility overlays listed on source file records to an isolated execution copy.",
+    "execution_mode": "exact-source"
+  },
+  "toolchain_and_recipe": {
+    "toolchain": "Rust 1.89.0 (rustup selected exact toolchain)",
+    "run_command": [
+      "oa-adsb-snapshot",
+      "--received-unix-ms",
+      "<receipt-time-ms>",
+      "--received-mono-ns",
+      "<monotonic-ns>",
+      "--seq",
+      "<sequence>",
+      "--max-age-ms",
+      "15000",
+      "<",
+      "<bounded-adsblol-v2-json-body>"
+    ],
+    "required_bindings": [
+      "bounded V2 JSON body and receipt metadata; private capture wrapper inventory/hash for any stored snapshot"
+    ],
+    "output_contract": [
+      "one OAF2 MESSAGE frame containing an ADS3 payload; this process performs no network or filesystem I/O"
+    ],
+    "tests": [
+      "cargo +1.89.0 test --locked --offline -p oa-adsb --test snapshot",
+      "python3 tools/test_adsb_snapshot_capture.py"
+    ],
+    "scope_limit": "No live snapshot body or capture result is included; no capture completeness or data-quality claim is made."
+  },
+  "input_bindings": [
+    {
+      "kind": "run-specific recorded/private inputs",
+      "sha256": "UNKNOWN",
+      "state": "not-qualified until an authorized input owner supplies a verifiable binding"
+    }
+  ],
+  "output_contract": [
+    "one OAF2 MESSAGE frame containing an ADS3 payload; this process performs no network or filesystem I/O"
+  ],
+  "tests": [
+    {
+      "command": "cargo +1.89.0 test --locked --offline -p oa-adsb --test snapshot",
+      "result": "not-run; source test files are pinned below"
+    },
+    {
+      "command": "python3 tools/test_adsb_snapshot_capture.py",
+      "result": "not-run; source test files are pinned below"
+    }
+  ],
+  "scope_limit": "No live snapshot body or capture result is included; no capture completeness or data-quality claim is made.",
+  "nonclaims": [
+    "No private or FAA-derived input/output was copied.",
+    "An UNKNOWN input hash blocks execution qualification; it is not replaced by a fabricated digest."
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "package_id": "stdds-census",
+  "title": "Dated STDDS and surface census",
+  "label": "EXACT-SOURCE HISTORICAL",
+  "status": "source-covered; run unqualified unless all required input bindings are verified",
+  "source": {
+    "repository": "AvilaLabs/OpenATCA",
+    "commit": "64c44e714bc47bdeb956e671d7e15aa4f06edfde",
+    "contract_anchor": "tools/oa-stdds-census/README.md",
+    "source_files": [
+      {
+        "path": "crates/oa-adsb/examples/surface_counts.rs",
+        "source_sha256": "30991b4d86befda3a4a2af1fd3098eb1ca9ce4d446cf72fa59152bff3b5aa820",
+        "bytes": 53588,
+        "disposition": "move"
+      },
+      {
+        "path": "crates/oa-stdds/examples/stdds_summary.rs",
+        "source_sha256": "46cee9aea336d5104b1f1f1ee6ddf8739e79e5aedc447365423de45b15acd55e",
+        "bytes": 11485,
+        "disposition": "move"
+      },
+      {
+        "path": "tools/oa-stdds-census/src/main.rs",
+        "source_sha256": "659459158ae0c72904afa83eb0568527d60ea456f183beeac12912b93ed9446c",
+        "bytes": 10347,
+        "disposition": "move"
+      },
+      {
+        "path": "crates/oa-stdds/tests/summary_seal.rs",
+        "source_sha256": "85df031b2f812d820c71cae3934b89a6ee65caac4bc3f7b6549dd207c189eb49",
+        "bytes": 6478,
+        "disposition": "companion"
+      },
+      {
+        "path": "tools/oa-stdds-census/Cargo.toml",
+        "source_sha256": "123e4c26585d754cce5f3bc3846a872b790b75f9370c2ed0863bf4b4066f9f38",
+        "bytes": 826,
+        "disposition": "companion"
+      },
+      {
+        "path": "tools/oa-stdds-census/README.md",
+        "source_sha256": "b294222945d93bc2139482df27f804658fc265883906d615d1411af61b36d5d6",
+        "bytes": 13773,
+        "disposition": "companion",
+        "compatibility_overlay": {
+          "path": "overlays/05-README-md.json",
+          "sha256": "8cc27f9d8e1e3f1a7857d2c51b1961f9a308a42992d0bc962a08e737baf5b9ae",
+          "result_sha256": "9b02f23682ef92b37b4fb6eb60e03aaede1796ea5d717e339dc9e05d0acf6941"
+        }
+      },
+      {
+        "path": "tools/oa-stdds-census/src/census.rs",
+        "source_sha256": "e8faea5d46629247a83b503573df5cbdd325a1b462d1004ca90c3ced0a7d5b82",
+        "bytes": 94203,
+        "disposition": "companion"
+      },
+      {
+        "path": "tools/oa-stdds-census/src/dist.rs",
+        "source_sha256": "e1b511fc3272eed6282e2cd42c01cad0eaf49d8af62fdbb806fb4884751d936d",
+        "bytes": 3368,
+        "disposition": "companion"
+      },
+      {
+        "path": "tools/oa-stdds-census/src/guard.rs",
+        "source_sha256": "20389b7d970c59cb2e78a8194542689fd6b4ba241366c7a6593b2c84819e90de",
+        "bytes": 6742,
+        "disposition": "companion"
+      },
+      {
+        "path": "tools/oa-stdds-census/src/hist.rs",
+        "source_sha256": "d7789878a4f50bd1300a91d67e25683ca4bbeacb2d37806f80a7010d1865e36d",
+        "bytes": 3455,
+        "disposition": "companion"
+      },
+      {
+        "path": "tools/oa-stdds-census/src/lib.rs",
+        "source_sha256": "2b852a2821a8babecef8ce6ed0de55881c39dc747793eb10b82533409b72b858",
+        "bytes": 719,
+        "disposition": "companion"
+      },
+      {
+        "path": "tools/oa-stdds-census/src/read.rs",
+        "source_sha256": "f919a53a78ec4e8cf3e1db132c0b740206e581cd2c2f71454a528c91e327a69e",
+        "bytes": 40682,
+        "disposition": "companion"
+      },
+      {
+        "path": "tools/oa-stdds-census/src/report.rs",
+        "source_sha256": "df9b246d485cda2de3d8834bcd85ac27115d80e2062b62f2bae92e54e2ed7645",
+        "bytes": 34027,
+        "disposition": "companion"
+      },
+      {
+        "path": "tools/oa-stdds-census/src/xcheck.rs",
+        "source_sha256": "1527686961830c0b9496dd252eeeb68862a3001d999412e452feaa1e5354b264",
+        "bytes": 48044,
+        "disposition": "companion"
+      },
+      {
+        "path": "tools/oa-stdds-census/src/xcres.rs",
+        "source_sha256": "4e8ea955f28aeccd614eba0042081a5468e44d78c6423a05b1d1d3d4fa5bf3ff",
+        "bytes": 15500,
+        "disposition": "companion"
+      },
+      {
+        "path": "tools/oa-stdds-census/tests/guard_exit.rs",
+        "source_sha256": "96a96527ec6f6b41545ee169f29f6ba828ca9d4997fc08b27518f9b87545e601",
+        "bytes": 2609,
+        "disposition": "companion"
+      },
+      {
+        "path": "tools/oa-stdds-census/tests/wiring.rs",
+        "source_sha256": "490bf0f1b156e27a639fe633fe91915acc24253ebb70ebfc86376deaac1daffc",
+        "bytes": 7580,
+        "disposition": "companion"
+      }
+    ],
+    "mixed_file_ranges": [],
+    "mixed_source_context": [],
+    "manifest_path": "source/64c44e7/manifest.json",
+    "execution_source": "Original public checkout at the pinned commit; apply only separately hashed compatibility overlays listed on source file records to an isolated execution copy.",
+    "execution_mode": "compatibility-overlays-on-isolated-copy"
+  },
+  "toolchain_and_recipe": {
+    "toolchain": "Rust 1.89.0 (rustup selected exact toolchain)",
+    "run_command": [
+      "cargo",
+      "+1.89.0",
+      "run",
+      "--offline",
+      "-p",
+      "oa-stdds-census",
+      "--",
+      "<immutable-snapshot>",
+      "--surface-only"
+    ],
+    "required_bindings": [
+      "immutable input snapshot membership and sizes",
+      "ADS-B clip hash when supplied",
+      "exact time window"
+    ],
+    "output_contract": [
+      "counts and distributions only",
+      "COMPLETE only for nonempty input with no refusal, unknown-airport, untimed/unretained, sealed, frame/gzip/truncation/stall/budget event"
+    ],
+    "tests": [
+      "cargo +1.89.0 test --locked --offline -p oa-stdds-census"
+    ],
+    "scope_limit": "No input snapshot or ADS-B clip hash is present; no COMPLETE verdict is claimed."
+  },
+  "input_bindings": [
+    {
+      "kind": "run-specific recorded/private inputs",
+      "sha256": "UNKNOWN",
+      "state": "not-qualified until an authorized input owner supplies a verifiable binding"
+    }
+  ],
+  "output_contract": [
+    "counts and distributions only",
+    "COMPLETE only for nonempty input with no refusal, unknown-airport, untimed/unretained, sealed, frame/gzip/truncation/stall/budget event"
+  ],
+  "tests": [
+    {
+      "command": "cargo +1.89.0 test --locked --offline -p oa-stdds-census",
+      "result": "not-run; source test files are pinned below"
+    }
+  ],
+  "scope_limit": "No input snapshot or ADS-B clip hash is present; no COMPLETE verdict is claimed.",
+  "nonclaims": [
+    "No private or FAA-derived input/output was copied.",
+    "An UNKNOWN input hash blocks execution qualification; it is not replaced by a fabricated digest."
+  ]
+}

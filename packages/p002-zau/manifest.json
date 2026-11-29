@@ -1,0 +1,46 @@
+{
+  "schema": "openatca.evidence-package.v1",
+  "package_id": "p002-zau-historical-accreditation-reference",
+  "status": "source-record-only; reproduction not qualified",
+  "classification": "public-engineering-document",
+  "source": {
+    "repository": "openatca",
+    "commit": "64c44e714bc47bdeb956e671d7e15aa4f06edfde",
+    "path": "docs/assurance/accreditation/p002-scorer.md",
+    "bytes": 4964,
+    "sha256": "c5e6ca92564001e3c9962cfef3b4c855cf9489eebe7fae01b962f6b034579830",
+    "manifest_path": "source/64c44e7/manifest.json"
+  },
+  "label": "EXACT-SOURCE HISTORICAL",
+  "execution": {
+    "status": "not-run",
+    "reason": "The full private input identity/hash and accepted run-specific recipe bindings are not present in the public source inventory; no private inputs or outputs are included.",
+    "private_input_hashes": "unavailable; must be supplied and verified by an authorized private-data owner before any reproduction"
+  },
+  "artifacts": [
+    {
+      "path": "packages/p002-zau/accreditation/p002-scorer.md",
+      "role": "supplemental scorer/accreditation reference",
+      "source_path": "docs/assurance/accreditation/p002-scorer.md",
+      "source_sha256": "c5e6ca92564001e3c9962cfef3b4c855cf9489eebe7fae01b962f6b034579830",
+      "packaged_sha256": "b088cb9e463efaae2cd281973f4dd03149f46ac71cadbfd4f9fe2fe8dc7fd7d7",
+      "bytes": 4988,
+      "transformation": "Removed an internal run-request identifier and added the required exact-source historical result label."
+    },
+    {
+      "path": "crates/oa-track-tools/examples/p002.rs",
+      "role": "pinned public source context; not a reproduction result"
+    }
+  ],
+  "limits": [
+    "No private or FAA-derived input, hash, or output is copied into this package.",
+    "The record is a historical source reference, not a current-product accreditation claim.",
+    "No reproduction, score, acceptance outcome, or validated output is asserted."
+  ],
+  "source_execution": "Original public checkout at the pinned commit; separately hashed overlays are listed under compatibility_overlays and are applied only to an isolated execution copy.",
+  "compatibility_overlays": {
+    "index_path": "overlays/index.json",
+    "index_sha256": "340aaaf0ce47e706c83fadd9d4537316b993d4b0b950170e978911176cb2484c",
+    "count": 11
+  }
+}

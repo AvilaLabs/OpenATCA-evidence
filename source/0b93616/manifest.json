@@ -1,0 +1,16 @@
+{
+  "format": "openatca-source-manifest-v1",
+  "commit": "0b93616488b3925817ddb11c849f606029b2445a",
+  "files": [
+    {
+      "path": "tools/e10_kani_diagnostic.py",
+      "blob": "f9e5f60d83b567131b33c6ac916d6636a9f003e3",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/test_e10_kani_diagnostic.py",
+      "blob": "d28dde2dd9cb7cc73667fd89719820b58cc9c88a",
+      "mode": "100644"
+    }
+  ]
+}

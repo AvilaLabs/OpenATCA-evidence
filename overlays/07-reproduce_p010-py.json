@@ -1,0 +1,85 @@
+{
+  "schema": "openatca.compatibility-overlay.v1",
+  "label": "compatibility overlay",
+  "source_commit": "64c44e714bc47bdeb956e671d7e15aa4f06edfde",
+  "source_path": "tools/reproduce_p010.py",
+  "original_sha256": "e776d16ae9bbe42c41c3f2495e543cdb188bf805b7f0871cdde9ff730824d924",
+  "result_sha256": "fcb1df6fe56b3a559fef3a7c1fea9f0c14c29218d368964c51ecba966bcd86b6",
+  "original_bytes": 124453,
+  "result_bytes": 126396,
+  "operations": [
+    {
+      "offset": 626,
+      "remove_length": 0,
+      "original_slice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "replacement_utf8": "import tempfile\n"
+    },
+    {
+      "offset": 2490,
+      "remove_length": 957,
+      "original_slice_sha256": "a0ebc495e31aff439212fc71f76f50d8e64415323832d1f28544f48362d821e8",
+      "replacement_utf8": "    \"clipper\": [\"build\", \"--release\", \"--locked\", \"--offline\", \"-p\", \"oa-adsb\", \"--bin\", \"oa-adsb-clip\", \"--message-format=json-render-diagnostics\"],\n    \"candidate\": [\"build\", \"--release\", \"--locked\", \"--offline\", \"-p\", \"oa-track-tools\", \"--bin\", \"oa-track-run\", \"--message-format=json-render-diagnostics\"],\n    \"candidate_scorer\": [\"build\", \"--release\", \"--locked\", \"--offline\", \"-p\", \"oa-track-tools\", \"--example\", \"p002\", \"--message-format=json-render-diagnostics\"],\n    \"replication_scorer\": [\"build\", \"--release\", \"--locked\", \"--offline\", \"-p\", \"oa-track\", \"--example\", \"p002\", \"--message-format=json-render-diagnostics\"],\n"
+    },
+    {
+      "offset": 3449,
+      "remove_length": 206,
+      "original_slice_sha256": "d653fa4cc7290864fd75f4d896e8c7d8c140ef8fbd72ce7497c514c0a541d14d",
+      "replacement_utf8": "TOOLCHAIN = \"1.89.0\"\n_TOOL_CACHE: dict[str, Path] = {}\n"
+    },
+    {
+      "offset": 3715,
+      "remove_length": 158,
+      "original_slice_sha256": "5c1f5bb2b3dfb9f863cd007f073584e8ace6d965de11367b57e77853789c953c",
+      "replacement_utf8": "    \"Rust 1.89.0 cargo and rustc resolved by rustup beneath the selected toolchain sysroot; \"\n    \"receipt hashes and version probes bind executable files during the run, not secure-boot or host attestation\"\n"
+    },
+    {
+      "offset": 5584,
+      "remove_length": 152,
+      "original_slice_sha256": "9da2aa5c28c118e16ee15a2b90298ecb75a33a2ddf377a618d56c420159fe563",
+      "replacement_utf8": "    let temp = std::env::temp_dir();\n    let allowed = temp.join(\"p010-guard-probe-2026-11-30/absent-row\");\n    let refused = temp.join(\"p010-guard-probe-2026-11-20/absent-row\");\n"
+    },
+    {
+      "offset": 5778,
+      "remove_length": 169,
+      "original_slice_sha256": "a8bddb7a03a33812db3c3d07b367bd489de6b4c6387767b556ef2e6135dcc222",
+      "replacement_utf8": "        require(guard.check(&allowed).is_ok(), \"synthetic unsealed path refused\");\n        require(guard.check(&refused).is_err(), \"synthetic sealed date path admitted\");\n"
+    },
+    {
+      "offset": 6171,
+      "remove_length": 54,
+      "original_slice_sha256": "3b9c90561b2f39a5764ca83a4180007ff6fbd68424028e25a39c2e42afaaf4e5",
+      "replacement_utf8": "    let open_error = match oa_sealed::open(&refused) {\n"
+    },
+    {
+      "offset": 9580,
+      "remove_length": 96,
+      "original_slice_sha256": "f81551fce97f310de3efed889d78572f93925aedff936ca6113ada2bacf12857",
+      "replacement_utf8": "    return [str(pinned_tool(\"cargo\")), *base[:-1], \"--target-dir\", str(target_dir), \"--config\", \"build.incremental=false\",\n"
+    },
+    {
+      "offset": 9784,
+      "remove_length": 0,
+      "original_slice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "replacement_utf8": "\n\ndef pinned_tool(command: str) -> Path:\n    \"\"\"Resolve cargo/rustc through the named rustup toolchain and require canonical sysroot paths.\"\"\"\n    if command in _TOOL_CACHE:\n        return _TOOL_CACHE[command]\n    if command not in {\"cargo\", \"rustc\"}:\n        raise Refused(\"requested executable is outside the pinned Rust toolchain\")\n    rustup_name = shutil.which(\"rustup\", path=BUILD_PATH)\n    if not rustup_name:\n        raise Refused(\"rustup is unavailable; pinned compiler resolution cannot be verified\")\n    rustup = Path(rustup_name).resolve(strict=True)\n    if not rustup.is_file() or not os.access(rustup, os.X_OK):\n        raise Refused(\"rustup is not a regular executable\")\n    env = {\"PATH\": BUILD_PATH, **{key: os.environ[key] for key in (\"HOME\", \"RUSTUP_HOME\") if key in os.environ}}\n\n    def query(args: list[str], prefix: str | None = None) -> str:\n        try:\n            result = subprocess.run([str(rustup), *args], capture_output=True, timeout=10,\n                                    check=False, env=env)\n        except (OSError, subprocess.TimeoutExpired) as exc:\n            raise Refused(\"pinned rustup query failed\") from exc\n        if result.returncode != 0 or result.stderr or len(result.stdout) > 4096:\n            raise Refused(\"pinned rustup query was not clean and bounded\")\n        value = result.stdout.decode(\"utf-8\", \"strict\").strip()\n        if prefix is not None and not value.startswith(prefix):\n            raise Refused(\"installed Rust tool version differs from 1.89.0\")\n        return value\n\n    paths = {name: Path(query([\"which\", \"--toolchain\", TOOLCHAIN, name])).resolve(strict=True)\n             for name in (\"cargo\", \"rustc\")}\n    sysroot = Path(query([\"run\", TOOLCHAIN, \"rustc\", \"--print\", \"sysroot\"])).resolve(strict=True)\n    if any(path == sysroot or sysroot not in path.parents for path in paths.values()):\n        raise Refused(\"rustup tool path escapes the selected toolchain sysroot\")\n    for name, prefix in ((\"cargo\", \"cargo 1.89.0 \"), (\"rustc\", \"rustc 1.89.0 \")):\n        tool = paths[name]\n        if not tool.is_file() or not os.access(tool, os.X_OK):\n            raise Refused(f\"selected {name} is not a regular executable\")\n        query([\"run\", TOOLCHAIN, name, \"--version\"], prefix)\n    _TOOL_CACHE.update(paths)\n    return paths[command]\n"
+    },
+    {
+      "offset": 33987,
+      "remove_length": 43,
+      "original_slice_sha256": "be5cc99015087eaba7050fa90e3732c2302ef46298f6bff2f54c0e9bdb56a129",
+      "replacement_utf8": "                \"RUSTC\": str(pinned_tool(\"rustc\")),\n"
+    },
+    {
+      "offset": 34634,
+      "remove_length": 172,
+      "original_slice_sha256": "3b5f5a06acb91b501a663acf507c961fd4c869d844fcbaca21096eaca38519cf",
+      "replacement_utf8": "    for tool_name, expected_prefix in ((\"cargo\", \"cargo 1.89.0 \"), (\"rustc\", \"rustc 1.89.0 \")):\n        expected_path = str(pinned_tool(tool_name))\n"
+    },
+    {
+      "offset": 47881,
+      "remove_length": 83,
+      "original_slice_sha256": "8cf57321c5e4230e62504a5deaf6b698ae7420d4b8b8b98be23575496932ed95",
+      "replacement_utf8": "    expected_rustc = [str(pinned_tool(\"rustc\")), \"--edition=2021\", str(probe_source), \"-L\",\n"
+    }
+  ],
+  "change_scope": "Pinned rustup tool resolution: cargo and rustc are obtained through rustup resolved from the approved build PATH, required beneath the selected 1.89.0 sysroot, checked for exact version, and hashed in receipts. Synthetic tests reject PATH-only shims and compiler paths outside that sysroot; no P-010 reproduction was run."
+}

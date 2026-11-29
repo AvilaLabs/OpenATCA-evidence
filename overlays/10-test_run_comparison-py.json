@@ -1,0 +1,19 @@
+{
+  "schema": "openatca.compatibility-overlay.v1",
+  "label": "compatibility overlay",
+  "source_commit": "64c44e714bc47bdeb956e671d7e15aa4f06edfde",
+  "source_path": "tools/test_run_comparison.py",
+  "original_sha256": "89f68a5da587be06647114a4f006f29cfe76e8f235081cdcecaeeb0259a71fe1",
+  "result_sha256": "1f1b71ed81bf2b5e6421efc6cbae1f02f8e1565359b6c8cb5582e4e3970fdd22",
+  "original_bytes": 20409,
+  "result_bytes": 20488,
+  "operations": [
+    {
+      "offset": 14295,
+      "remove_length": 85,
+      "original_slice_sha256": "e86faf1ff8e48cbdb1c973eb6df964a4983b81096e3d8dec2b1c4f638d43cbfd",
+      "replacement_utf8": "        with tempfile.TemporaryDirectory() as directory:\n            args = wrapper.build_parser().parse_args([\"--out\", str(Path(directory) / \"fresh-comparison\")])\n"
+    }
+  ],
+  "change_scope": "Location-only portability patch; no parser, scoring or guard decision intended to change."
+}

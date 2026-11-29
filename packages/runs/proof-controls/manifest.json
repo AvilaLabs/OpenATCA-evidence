@@ -1,0 +1,173 @@
+{
+  "package_id": "proof-controls",
+  "title": "Rust proof negative-control provisioning and historical status",
+  "label": "EXACT-SOURCE HISTORICAL",
+  "status": "source-covered; run unqualified unless all required input bindings are verified",
+  "source": {
+    "repository": "AvilaLabs/OpenATCA",
+    "commit": "64c44e714bc47bdeb956e671d7e15aa4f06edfde",
+    "contract_anchor": "tools/prepare_rust_proof_controls.py",
+    "source_files": [
+      {
+        "path": "tools/prepare_rust_proof_controls.py",
+        "source_sha256": "3f5e98eff24c285c3ad42490a4e71466a80169f18bff90a144b5fe7d77bc80b5",
+        "bytes": 14534,
+        "disposition": "move",
+        "compatibility_overlay": {
+          "path": "overlays/06-prepare_rust_proof_controls-py.json",
+          "sha256": "817d2e88efffa22d654c37e978178947f9d730038c653b0497462e4964b44705",
+          "result_sha256": "268b53f3e01952b4fde320575d5f0bd1049c40a43db017075bbd773e1aa043da"
+        }
+      },
+      {
+        "path": "tools/test_prepare_rust_proof_controls.py",
+        "source_sha256": "95de71656c6a83e306ef3d9e4d8f8c40f09c87a0d702f40d540be0e462edf775",
+        "bytes": 10819,
+        "disposition": "move"
+      },
+      {
+        "path": "validation/oa-creusot-check/Cargo.toml",
+        "source_sha256": "6e5d198694a29e0fbc690a3661d7dc192986d1e9856e3ba8fdc0a00a84ea77fb",
+        "bytes": 655,
+        "disposition": "move"
+      },
+      {
+        "path": "validation/oa-creusot-check/src/lib.rs",
+        "source_sha256": "8147ab76f6d6ad7e0ce3242e1b92e3562bd9181b5c6752655849a7723cb6b6ee",
+        "bytes": 211,
+        "disposition": "move"
+      },
+      {
+        "path": "validation/oa-creusot-check/.gitignore",
+        "source_sha256": "36cd04668bd0fc88c2bf044fe9add609762e05d424861ae0701f6a52619f04ef",
+        "bytes": 20,
+        "disposition": "companion"
+      },
+      {
+        "path": "validation/oa-creusot-check/Cargo.lock",
+        "source_sha256": "30ce4b4065a6a4d1a728556e7cf1709e3c22429f6cd27cc694a7bfaa9001a3aa",
+        "bytes": 6011,
+        "disposition": "companion"
+      },
+      {
+        "path": "validation/oa-creusot-check/README.md",
+        "source_sha256": "8cef6cc81b5576bededf3db5f1c3c3ca39bedde662e39f6af7ab68e02852eb90",
+        "bytes": 2628,
+        "disposition": "companion"
+      },
+      {
+        "path": "validation/oa-creusot-check/rust-toolchain.toml",
+        "source_sha256": "d56c2035dd97be56f70a1277415578de41a8e7fdb8f8d8c003041d2742bfe680",
+        "bytes": 293,
+        "disposition": "companion"
+      },
+      {
+        "path": "validation/oa-creusot-check/why3find.json",
+        "source_sha256": "240784178936fa69b4fd8c80d835d80e17058e7b869da24a9cd97b18a98da0cd",
+        "bytes": 484,
+        "disposition": "companion"
+      },
+      {
+        "path": "validation/rust-proof-status.json",
+        "source_sha256": "dc75b1712788b93f6cc4eea1b5c38909db02052486398612e8c54dd1f802c351",
+        "bytes": 132600,
+        "disposition": "companion"
+      }
+    ],
+    "mixed_file_ranges": [],
+    "mixed_source_context": [],
+    "manifest_path": "source/64c44e7/manifest.json",
+    "execution_source": "Original public checkout at the pinned commit; apply only separately hashed compatibility overlays listed on source file records to an isolated execution copy.",
+    "execution_mode": "compatibility-overlays-on-isolated-copy"
+  },
+  "toolchain_and_recipe": {
+    "toolchain": "Python 3.14.4",
+    "run_command": [
+      "python3",
+      "tools/prepare_rust_proof_controls.py",
+      "--source",
+      "<clean-checkout>",
+      "--out",
+      "<empty-output>"
+    ],
+    "required_bindings": [
+      "clean source overlay and exact source commit"
+    ],
+    "output_contract": [
+      "baseline and negative-control checkout overlays plus manifests",
+      "executes no Cargo or Kani"
+    ],
+    "tests": [
+      "python3 tools/test_prepare_rust_proof_controls.py"
+    ],
+    "scope_limit": "This provisions controls; it does not produce proof results."
+  },
+  "input_bindings": [
+    {
+      "kind": "public historical proof-status registry",
+      "path": "validation/rust-proof-status.json",
+      "sha256": "dc75b1712788b93f6cc4eea1b5c38909db02052486398612e8c54dd1f802c351",
+      "state": "pinned public source input; historical status only, not a current proof execution"
+    },
+    {
+      "kind": "public proof project manifest",
+      "path": "validation/oa-creusot-check/Cargo.toml",
+      "sha256": "6e5d198694a29e0fbc690a3661d7dc192986d1e9856e3ba8fdc0a00a84ea77fb",
+      "state": "pinned public source configuration; no proof is represented"
+    },
+    {
+      "kind": "public proof dependency lockfile",
+      "path": "validation/oa-creusot-check/Cargo.lock",
+      "sha256": "30ce4b4065a6a4d1a728556e7cf1709e3c22429f6cd27cc694a7bfaa9001a3aa",
+      "state": "pinned public source configuration; no dependency resolution or proof is represented"
+    },
+    {
+      "kind": "public proof toolchain configuration",
+      "path": "validation/oa-creusot-check/rust-toolchain.toml",
+      "sha256": "d56c2035dd97be56f70a1277415578de41a8e7fdb8f8d8c003041d2742bfe680",
+      "state": "pinned public source configuration; no toolchain execution is represented"
+    },
+    {
+      "kind": "public Why3 configuration",
+      "path": "validation/oa-creusot-check/why3find.json",
+      "sha256": "240784178936fa69b4fd8c80d835d80e17058e7b869da24a9cd97b18a98da0cd",
+      "state": "pinned public source configuration; no Why3 execution is represented"
+    },
+    {
+      "kind": "referenced Rust proof-suite registry",
+      "path": "tools/rust_proofs.json",
+      "sha256": "UNKNOWN",
+      "state": "referenced by historical status records but absent from this pinned source package; no active registry binding is available"
+    },
+    {
+      "kind": "current Kani executable and build binding",
+      "sha256": "UNKNOWN",
+      "state": "not run or included; this source-only provisioner executes no Cargo or Kani"
+    },
+    {
+      "kind": "current Kani proof result",
+      "sha256": "UNKNOWN",
+      "state": "not produced; historical status is not a current proof result"
+    },
+    {
+      "kind": "current Kani resource bounds and peak measurements",
+      "sha256": "UNKNOWN",
+      "state": "not produced; no bounds or peak measurements are claimed for a current run"
+    }
+  ],
+  "output_contract": [
+    "baseline and negative-control checkout overlays plus manifests",
+    "executes no Cargo or Kani"
+  ],
+  "tests": [
+    {
+      "command": "python3 tools/test_prepare_rust_proof_controls.py",
+      "result": "not-run; source test files are pinned below"
+    }
+  ],
+  "scope_limit": "This provisions controls; it does not produce proof results.",
+  "nonclaims": [
+    "The provisioning recipe has no private or FAA-derived inputs; it consumes public source plus run-specific source overlays, none of which are represented as an executed run here.",
+    "Historical status data is not current proof evidence; missing registry, executable, and result bindings remain UNKNOWN."
+  ]
+}

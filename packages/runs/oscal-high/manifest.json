@@ -1,0 +1,118 @@
+{
+  "package_id": "oscal-high",
+  "title": "Pinned NIST HIGH control inventory",
+  "label": "EXACT-SOURCE HISTORICAL",
+  "status": "source-covered; run unqualified unless all required input bindings are verified",
+  "source": {
+    "repository": "AvilaLabs/OpenATCA",
+    "commit": "64c44e714bc47bdeb956e671d7e15aa4f06edfde",
+    "contract_anchor": "packages/oscal-high/manifest.json",
+    "source_files": [
+      {
+        "path": "tools/generate_oscal_control_map.py",
+        "source_sha256": "c0fd20768fc9240a889b85be4c2951cba9e5443f48c1277f859722c99b62f709",
+        "bytes": 13443,
+        "disposition": "move"
+      },
+      {
+        "path": "tools/test_generate_oscal_control_map.py",
+        "source_sha256": "3f1e82152353ea17d6185c14db24d3d17e37201ec6975f96331b2f45a9d98104",
+        "bytes": 5478,
+        "disposition": "move"
+      },
+      {
+        "path": "docs/security/generated/control-status.csv",
+        "source_sha256": "5acb44a4d6056f93b2c1fb8143e39954c1a769e40f6b7a88db8425bc7b174450",
+        "bytes": 338,
+        "disposition": "companion"
+      },
+      {
+        "path": "docs/security/generated/control-status.md",
+        "source_sha256": "6e1c1ae6bedbb69ce170724628de85bc906099e6650036c38199f6d0aa363137",
+        "bytes": 1135,
+        "disposition": "companion"
+      }
+    ],
+    "mixed_file_ranges": [],
+    "mixed_source_context": [],
+    "manifest_path": "source/64c44e7/manifest.json",
+    "execution_source": "Original public checkout at the pinned commit; apply only separately hashed compatibility overlays listed on source file records to an isolated execution copy.",
+    "execution_mode": "exact-source"
+  },
+  "toolchain_and_recipe": {
+    "toolchain": "Python 3.14.4",
+    "run_commands": [
+      [
+        "python3",
+        "tools/fetch_oscal_catalog.py"
+      ],
+      [
+        "python3",
+        "tools/run_oscal_package.py",
+        "--offline",
+        "--source-checkout",
+        "$PUBLIC_SOURCE_CHECKOUT"
+      ]
+    ],
+    "required_bindings": [
+      "pinned NIST catalog exact URL/length/SHA-256",
+      "pinned control-map byte length/SHA-256",
+      "generator and source-test hashes"
+    ],
+    "output_contract": [
+      "Verify the pinned control-status.md and control-status.csv in the exact source checkout using the generator --check mode; this package does not generate new Markdown or CSV files.",
+      "Engineering status inventory only; not a compliance finding, authorization, or current-product qualification"
+    ],
+    "tests": [
+      "python3 -m unittest discover -s tools -p 'test_fetch_oscal_catalog.py'",
+      "python3 -m unittest discover -s tools -p 'test_run_oscal_package.py'",
+      "source generator test executed only by the hash-verifying package runner"
+    ],
+    "scope_limit": "The exact public catalog cache is unavailable in this package draft; no generated outputs or compliance conclusions are claimed."
+  },
+  "input_bindings": [
+    {
+      "kind": "checked-in-public-control-map",
+      "repository": "AvilaLabs/OpenATCA",
+      "commit": "64c44e714bc47bdeb956e671d7e15aa4f06edfde",
+      "source_path": "docs/security/control-map.json",
+      "bytes": 181154,
+      "source_sha256": "d4dff0a3c660671a9060f5bfc535a53c2addd4ec9202055e7128bc755c954ac3",
+      "state": "public source file is hash-pinned at the exact source commit and read from the supplied checkout; it is not packaged separately and the recipe has not been executed"
+    },
+    {
+      "kind": "pinned-public-upstream-catalog",
+      "path": "nist.gov/SP800-53/rev5/json/NIST_SP-800-53_rev5_HIGH-baseline-resolved-profile_catalog.json",
+      "repository": "usnistgov/oscal-content",
+      "commit": "78650f02ad9321bb7b817846f8fbd4f2bcd620de",
+      "url": "https://raw.githubusercontent.com/usnistgov/oscal-content/78650f02ad9321bb7b817846f8fbd4f2bcd620de/nist.gov/SP800-53/rev5/json/NIST_SP-800-53_rev5_HIGH-baseline-resolved-profile_catalog.json",
+      "bytes": 4637935,
+      "sha256": "e2c1a3dbc1d003ce2aea7e70f64527b17fea3a032b972a5fcb8645d1a75f9ed0",
+      "state": "exact public identity pinned; catalog not acquired or verified in this package worktree"
+    }
+  ],
+  "output_contract": [
+    "Verify the pinned control-status.md and control-status.csv in the exact source checkout using the generator --check mode; this package does not generate new Markdown or CSV files.",
+    "Engineering status inventory only; not a compliance finding, authorization, or current-product qualification"
+  ],
+  "tests": [
+    {
+      "command": "python3 -m unittest discover -s tools -p 'test_fetch_oscal_catalog.py'",
+      "result": "not-run; source test files are pinned below"
+    },
+    {
+      "command": "python3 -m unittest discover -s tools -p 'test_run_oscal_package.py'",
+      "result": "not-run; source test files are pinned below"
+    },
+    {
+      "command": "source generator test executed only by the hash-verifying package runner",
+      "result": "not-run; source test files are pinned below"
+    }
+  ],
+  "scope_limit": "The exact public catalog cache is unavailable in this package draft; no generated outputs or compliance conclusions are claimed.",
+  "nonclaims": [
+    "No private or FAA-derived input/output was copied.",
+    "The recipe inputs are the public checked-in control map and the pinned public NIST catalog; no private input is required.",
+    "The catalog bytes have not been acquired or verified in this package worktree; no generated result or test success is claimed."
+  ]
+}

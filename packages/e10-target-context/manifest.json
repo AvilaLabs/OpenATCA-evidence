@@ -1,0 +1,139 @@
+{
+  "schema": "openatca.historical-diagnostic-package.v1",
+  "package_id": "e10-target-context-historical-diagnostic",
+  "classification": "historical engineering diagnostic; not a product or release gate",
+  "controller": {
+    "repository": "AvilaLabs/OpenATCA",
+    "commit": "0b93616488b3925817ddb11c849f606029b2445a",
+    "commit_url": "https://github.com/AvilaLabs/OpenATCA/commit/0b93616488b3925817ddb11c849f606029b2445a",
+    "path": "tools/e10_kani_diagnostic.py",
+    "git_blob": "f9e5f60d83b567131b33c6ac916d6636a9f003e3",
+    "sha256": "d0d69a0d143ce95095efccc157c2c9d54a2d074bf9722baa0a50828ad52fc94e",
+    "source_manifest_path": "source/0b93616/manifest.json"
+  },
+  "controller_test": {
+    "path": "tools/test_e10_kani_diagnostic.py",
+    "git_blob": "d28dde2dd9cb7cc73667fd89719820b58cc9c88a",
+    "sha256": "91ed5ad9d3dbc438e8ee95ed92917b95ede181851b9b45390aace58d9e456512"
+  },
+  "compared_source": {
+    "repository": "AvilaLabs/OpenATCA",
+    "commit": "82009cde336ab3f2cf5db3bd8897df90b2c2bdcb",
+    "commit_url": "https://github.com/AvilaLabs/OpenATCA/commit/82009cde336ab3f2cf5db3bd8897df90b2c2bdcb",
+    "proof_registry_sha256": "6463add26059e74ad8e84fe5e5ce6152f8bfbeae1e55f02cbbdb0a7d7cb0922d",
+    "public_checkout_contract": "Exact public checkout at the compared commit; no source tree copied."
+  },
+  "historical_workflow_runs": [
+    {
+      "role": "E10 target-context diagnostic controller run",
+      "url": "https://github.com/AvilaLabs/OpenATCA/actions/runs/46054664185",
+      "workflow": "Rust assurance",
+      "run_number": 230,
+      "conclusion": "historical, at 0b93616488b3925817ddb11c849f606029b2445a, not a check on current code; recorded workflow conclusion: failure",
+      "artifacts": [
+        {
+          "name": "kani-proof-evidence-0",
+          "artifact_id": 15227291724,
+          "sha256": "9eeef4d83c35817814ba73a92d8f016e4331d738c7b3fa5bd902d91a57ffbd4d",
+          "size_bytes": 3391706,
+          "expires_utc": "2026-12-11T19:31:32Z",
+          "contains": "shared context-manifest metadata"
+        },
+        {
+          "name": "kani-proof-evidence-1",
+          "artifact_id": 15226413515,
+          "sha256": "d66d411d61de502bf673895f68262aa3a6b10fc919928fe376f58a40d6831b1e",
+          "size_bytes": 3977074,
+          "expires_utc": "2026-12-11T19:27:08Z",
+          "contains": "fresh context-manifest metadata"
+        }
+      ],
+      "artifact_contents": "not downloaded; only the two permitted context-manifest.json files were read",
+      "source_commit": "0b93616488b3925817ddb11c849f606029b2445a",
+      "historical_label": "historical, at 0b93616488b3925817ddb11c849f606029b2445a, not a check on current code"
+    },
+    {
+      "role": "compared source commit workflow run",
+      "url": "https://github.com/AvilaLabs/OpenATCA/actions/runs/46044298910",
+      "workflow": "Rust assurance",
+      "run_number": 228,
+      "conclusion": "historical, at 82009cde336ab3f2cf5db3bd8897df90b2c2bdcb, not a check on current code; recorded workflow conclusion: success",
+      "note": "This run binds to the compared source revision; its overall outcome does not replace the target-context per-case matrix.",
+      "source_commit": "82009cde336ab3f2cf5db3bd8897df90b2c2bdcb",
+      "historical_label": "historical, at 82009cde336ab3f2cf5db3bd8897df90b2c2bdcb, not a check on current code"
+    }
+  ],
+  "matrix": {
+    "path": "data/e10-target-context/matrix.json",
+    "schema": "openatca.e10-target-context-historical-matrix.v1",
+    "sha256": "4cdf685676dfada1058227a5fe36ad03b722e23109166b8bc88962b96044b5fa",
+    "context_count": 2,
+    "proof_rows": 10,
+    "configured_per_case_memory_and_time_limits": "Copied from the exact compared-source proof registry and recorded per row."
+  },
+  "toolchain": {
+    "python": "python3; the historical workflow did not pin or record a Python minor or patch version",
+    "cargo": "cargo 1.89.0 (c24e10642 2025-06-23)",
+    "rustc": "rustc 1.89.0 (29483883e 2025-08-04)",
+    "kani": "Kani Rust Verifier 0.68.0; CBMC 6.11.0",
+    "kani_installer_rust_toolchain": "nightly-2026-08-21"
+  },
+  "input_bindings": [
+    {
+      "kind": "shared context manifest",
+      "sha256": "db8542b1a97ffa6ba3897b0dd0e260ecb73ddfc9befdc87300dbd3de65238381",
+      "state": "hash recorded by the path-free matrix; source manifest is not included",
+      "historical_artifact": "shared context-manifest.json (not included)"
+    },
+    {
+      "kind": "fresh context manifest",
+      "sha256": "a3f7286512c2d8978573e2541f47ff1b5e2872f668fde122dddbff08ea6dbbfc",
+      "state": "hash recorded by the path-free matrix; source manifest is not included",
+      "historical_artifact": "fresh context-manifest.json (not included)"
+    }
+  ],
+  "recipe": {
+    "diagnostic_reproduction": [
+      "python3 tools/e10_kani_diagnostic.py --repo $PUBLIC_SOURCE_CHECKOUT --target-context shared --source-revision 82009cde336ab3f2cf5db3bd8897df90b2c2bdcb --out $RUNNER_TEMP/e10-shared",
+      "python3 tools/e10_kani_diagnostic.py --repo $PUBLIC_SOURCE_CHECKOUT --target-context fresh --source-revision 82009cde336ab3f2cf5db3bd8897df90b2c2bdcb --out $RUNNER_TEMP/e10-fresh"
+    ],
+    "diagnostic_run_state": "not run by this package; the checked-in matrix is frozen historical evidence and is not regenerated by the diagnostic commands",
+    "historical_test_results": [
+      {
+        "name": "metadata-import test result",
+        "result": "UNKNOWN",
+        "source_checkout": "UNKNOWN",
+        "reason": "The exact source commit that produced the recorded result is not bound; the import tool and test are withdrawn from this package."
+      }
+    ],
+    "completed_tests": [
+      {
+        "command": "python3 -m unittest discover -s tools -p 'test_e10_kani_diagnostic.py'",
+        "source_checkout": "0b93616488b3925817ddb11c849f606029b2445a",
+        "result": "historical, at 0b93616488b3925817ddb11c849f606029b2445a, not a check on current code; 10 source unit tests passed; no Kani execution",
+        "historical_label": "historical, at 0b93616488b3925817ddb11c849f606029b2445a, not a check on current code"
+      }
+    ]
+  },
+  "output_contract": {
+    "metadata_matrix": {
+      "path": "data/e10-target-context/matrix.json",
+      "schema": "openatca.e10-target-context-historical-matrix.v1",
+      "sha256": "4cdf685676dfada1058227a5fe36ad03b722e23109166b8bc88962b96044b5fa",
+      "contexts": 2,
+      "proof_rows": 10,
+      "content": "normalized proof status, exit, elapsed time, limits, resource observations and completeness flags; excludes local paths and runner commands"
+    },
+    "diagnostic_run": "Each invocation must write to a new RUNNER_TEMP child and emits context-manifest.json, pinned registry subsets, suite-runs, per-proof stdout/stderr logs and resource-samples.tsv. These raw outputs are not included in this package."
+  },
+  "claims_and_limits": {
+    "shared_context": "historical, at 82009cde336ab3f2cf5db3bd8897df90b2c2bdcb, not a check on current code; two proof rows PASS; three proof rows FAIL; all five resource summaries incomplete; overall diagnostic exit code 1",
+    "fresh_context": "historical, at 82009cde336ab3f2cf5db3bd8897df90b2c2bdcb, not a check on current code; five proof rows PASS; all five resource summaries incomplete; overall diagnostic exit code 1",
+    "terminal_sample_race": "The controller can observe a live runner, sleep, then sample after it exits. Process-tree /proc values may then be unavailable. Both manifests mark every resource summary incomplete.",
+    "resource_claim": "Sampled high-water and process values are not complete peak-memory bounds.",
+    "scope": "Historical target-directory comparison for the pinned 82009 source revision only. It does not prove current product code or qualify a release."
+  },
+  "private_data": "No FAA rows or operational inputs are included. The two input manifests are formal-proof metadata only.",
+  "publication": "No new public repository write or push performed.",
+  "historical_results_policy": "Every retained result is pinned to the named controller or compared source commit and labelled as historical; unbound test result remains UNKNOWN."
+}

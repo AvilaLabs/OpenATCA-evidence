@@ -1,0 +1,62 @@
+{
+  "package_id": "weather-census",
+  "title": "Offline weather archive census",
+  "label": "EXACT-SOURCE HISTORICAL",
+  "status": "source-covered; run unqualified unless all required input bindings are verified",
+  "source": {
+    "repository": "AvilaLabs/OpenATCA",
+    "commit": "64c44e714bc47bdeb956e671d7e15aa4f06edfde",
+    "contract_anchor": "crates/oa-awc/src/main.rs",
+    "source_files": [
+      {
+        "path": "crates/oa-awc/src/main.rs",
+        "source_sha256": "ce00fdbd2a7429eab6858b5f989fb2902cd4b08a288f7525747c04fa90d305e9",
+        "bytes": 1205,
+        "disposition": "move"
+      }
+    ],
+    "mixed_file_ranges": [],
+    "mixed_source_context": [],
+    "manifest_path": "source/64c44e7/manifest.json",
+    "execution_source": "Original public checkout at the pinned commit; apply only separately hashed compatibility overlays listed on source file records to an isolated execution copy.",
+    "execution_mode": "exact-source"
+  },
+  "toolchain_and_recipe": {
+    "toolchain": "Rust 1.89.0 (rustup selected exact toolchain)",
+    "run_command": [
+      "oa-awc-summary",
+      "<caller-supplied-weather-archive-directory>"
+    ],
+    "required_bindings": [
+      "weather archive source file inventory and exact hashes"
+    ],
+    "output_contract": [
+      "offline archive census as defined by the pinned CLI"
+    ],
+    "tests": [
+      "No dedicated evidence CLI test was found; parser/library regressions remain in product tests."
+    ],
+    "scope_limit": "No weather archive inputs or run result are included."
+  },
+  "input_bindings": [
+    {
+      "kind": "run-specific recorded/private inputs",
+      "sha256": "UNKNOWN",
+      "state": "not-qualified until an authorized input owner supplies a verifiable binding"
+    }
+  ],
+  "output_contract": [
+    "offline archive census as defined by the pinned CLI"
+  ],
+  "tests": [
+    {
+      "command": "No dedicated evidence CLI test was found; parser/library regressions remain in product tests.",
+      "result": "not-run; source test files are pinned below"
+    }
+  ],
+  "scope_limit": "No weather archive inputs or run result are included.",
+  "nonclaims": [
+    "No private or FAA-derived input/output was copied.",
+    "An UNKNOWN input hash blocks execution qualification; it is not replaced by a fabricated digest."
+  ]
+}

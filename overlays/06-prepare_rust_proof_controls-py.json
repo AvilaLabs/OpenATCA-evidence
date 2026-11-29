@@ -1,0 +1,37 @@
+{
+  "schema": "openatca.compatibility-overlay.v1",
+  "label": "compatibility overlay",
+  "source_commit": "64c44e714bc47bdeb956e671d7e15aa4f06edfde",
+  "source_path": "tools/prepare_rust_proof_controls.py",
+  "original_sha256": "3f5e98eff24c285c3ad42490a4e71466a80169f18bff90a144b5fe7d77bc80b5",
+  "result_sha256": "268b53f3e01952b4fde320575d5f0bd1049c40a43db017075bbd773e1aa043da",
+  "original_bytes": 14534,
+  "result_bytes": 14618,
+  "operations": [
+    {
+      "offset": 245,
+      "remove_length": 0,
+      "original_slice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "replacement_utf8": "import tempfile\n"
+    },
+    {
+      "offset": 355,
+      "remove_length": 69,
+      "original_slice_sha256": "1b78e74497d587bd8c73f0ac2cc8dd8c5455951e74cf0f17aedcc2f405f45d81",
+      "replacement_utf8": "DEFAULT_OUT = Path(tempfile.gettempdir()) / \"evidence-rust-assurance/negative-controls\"\n"
+    },
+    {
+      "offset": 5306,
+      "remove_length": 97,
+      "original_slice_sha256": "d002a2f69a24fa09223b893457261bb86978af2ea08a067592b7206df1a7dddf",
+      "replacement_utf8": "    target_dir = Path(tempfile.gettempdir()) / \"evidence-rust-assurance/build-cache/checkouts\" / checkout_namespace\n"
+    },
+    {
+      "offset": 13743,
+      "remove_length": 114,
+      "original_slice_sha256": "4de9b84c26f20f6c4e36b2dc155a0e69773dd04e3635d3e3e3be79940fcdc2fd",
+      "replacement_utf8": "        \"target_cache_rule\": str(Path(tempfile.gettempdir()) / \"evidence-rust-assurance/build-cache/checkouts/SHA256(resolved_checkout_path)\"),\n"
+    }
+  ],
+  "change_scope": "Location-only portability patch; no parser, scoring or guard decision intended to change."
+}

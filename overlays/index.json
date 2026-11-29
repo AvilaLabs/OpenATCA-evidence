@@ -1,0 +1,104 @@
+{
+  "schema": "openatca.compatibility-overlay-index.v1",
+  "overlays": [
+    {
+      "overlay_id": "01-main-rs",
+      "path": "overlays/01-main-rs.json",
+      "sha256": "43272364fe44333f01622addb16ebceb4eba8bb2f2b1b87d93f6ff5da32b7e05",
+      "source_path": "crates/oa-track-tools/src/main.rs",
+      "source_commit": "64c44e714bc47bdeb956e671d7e15aa4f06edfde",
+      "original_sha256": "921aa215956397811af73f72a53f65c0c95a9b0438ce3af12eece20e06e9ff90",
+      "result_sha256": "20e42b25ebaeb05605e56c60843be82e269e924366062ae6b0656e14505066ed"
+    },
+    {
+      "overlay_id": "02-build_p010_receipts-py",
+      "path": "overlays/02-build_p010_receipts-py.json",
+      "sha256": "525ffbc49391ceb96d692dee2ba384da81404f0a037c1122b004f81eb3e92ceb",
+      "source_path": "tools/build_p010_receipts.py",
+      "source_commit": "64c44e714bc47bdeb956e671d7e15aa4f06edfde",
+      "original_sha256": "1f0ae31ded6401a48da6dcf362bb37df62889252f7e025a65f8dc30041d35c97",
+      "result_sha256": "c1affd07c866ada3787f26f162c72c8fbaf22f8a3576d62cc38443a8be16c496"
+    },
+    {
+      "overlay_id": "03-nas_hour-rs",
+      "path": "overlays/03-nas_hour-rs.json",
+      "sha256": "e949186d371746857fb477e7e1d7b68828f96b7259e148fe09836817a9452576",
+      "source_path": "tools/oa-ca/tests/nas_hour.rs",
+      "source_commit": "64c44e714bc47bdeb956e671d7e15aa4f06edfde",
+      "original_sha256": "84fc6ab9e55247ad1395838ccbf39bb0a0e7dedc10f24d03cd961c95a99140a1",
+      "result_sha256": "b5f5d14948b1a72c50c237a5dcb26aa0ce96e40e9e0965e5df266bad610927e7"
+    },
+    {
+      "overlay_id": "04-main-rs",
+      "path": "overlays/04-main-rs.json",
+      "sha256": "2dc8509743940ff66c78eccd32979ba2755043b67d3dcd10198911f3a87ea0d8",
+      "source_path": "tools/oa-demo-scenario-prep/src/main.rs",
+      "source_commit": "64c44e714bc47bdeb956e671d7e15aa4f06edfde",
+      "original_sha256": "97565b18ecf9ac89ee1f2fd1f8fd45a03cba84c55ad7cd04f5bb9e1c889228a0",
+      "result_sha256": "df61c1b33ea5ce5f2e876cd8ea607e7eb2f1085ac61ad6c8f0905c0cca55e80b"
+    },
+    {
+      "overlay_id": "05-README-md",
+      "path": "overlays/05-README-md.json",
+      "sha256": "8cc27f9d8e1e3f1a7857d2c51b1961f9a308a42992d0bc962a08e737baf5b9ae",
+      "source_path": "tools/oa-stdds-census/README.md",
+      "source_commit": "64c44e714bc47bdeb956e671d7e15aa4f06edfde",
+      "original_sha256": "b294222945d93bc2139482df27f804658fc265883906d615d1411af61b36d5d6",
+      "result_sha256": "9b02f23682ef92b37b4fb6eb60e03aaede1796ea5d717e339dc9e05d0acf6941"
+    },
+    {
+      "overlay_id": "06-prepare_rust_proof_controls-py",
+      "path": "overlays/06-prepare_rust_proof_controls-py.json",
+      "sha256": "817d2e88efffa22d654c37e978178947f9d730038c653b0497462e4964b44705",
+      "source_path": "tools/prepare_rust_proof_controls.py",
+      "source_commit": "64c44e714bc47bdeb956e671d7e15aa4f06edfde",
+      "original_sha256": "3f5e98eff24c285c3ad42490a4e71466a80169f18bff90a144b5fe7d77bc80b5",
+      "result_sha256": "268b53f3e01952b4fde320575d5f0bd1049c40a43db017075bbd773e1aa043da"
+    },
+    {
+      "overlay_id": "07-reproduce_p010-py",
+      "path": "overlays/07-reproduce_p010-py.json",
+      "sha256": "4c39423d4f18f15f5ec3ad8f7d53814b5de3e45aae169e13ecda38173dca65b4",
+      "source_path": "tools/reproduce_p010.py",
+      "source_commit": "64c44e714bc47bdeb956e671d7e15aa4f06edfde",
+      "original_sha256": "e776d16ae9bbe42c41c3f2495e543cdb188bf805b7f0871cdde9ff730824d924",
+      "result_sha256": "fcb1df6fe56b3a559fef3a7c1fea9f0c14c29218d368964c51ecba966bcd86b6"
+    },
+    {
+      "overlay_id": "08-test_build_p010_receipts-py",
+      "path": "overlays/08-test_build_p010_receipts-py.json",
+      "sha256": "999b00dee9da3ccd42bc9d5c274debeffc91b24ea8c66c38c14f35832bd94444",
+      "source_path": "tools/test_build_p010_receipts.py",
+      "source_commit": "64c44e714bc47bdeb956e671d7e15aa4f06edfde",
+      "original_sha256": "bc2228a0c585063b4e8a59aac47b75af2add3d6f265ce28c5a2413823320822f",
+      "result_sha256": "85efe6524605f94a6d7a01f48f7a6a7f92b236404c5f5f8525d8d96d167823a4"
+    },
+    {
+      "overlay_id": "09-test_reproduce_p010-py",
+      "path": "overlays/09-test_reproduce_p010-py.json",
+      "sha256": "d9bb3f4c1cc03abd5b62e441b6e17880ecb269d9161298520bb5651ef4f94612",
+      "source_path": "tools/test_reproduce_p010.py",
+      "source_commit": "64c44e714bc47bdeb956e671d7e15aa4f06edfde",
+      "original_sha256": "b13284b4b2c59ce25ab1c23035207aa912b902b646aa54cf5c5957ba1752bf04",
+      "result_sha256": "613057588e7a847a912a6b3ceeb8bee851c1525bc656ea3523ba9ba511dbda9a"
+    },
+    {
+      "overlay_id": "10-test_run_comparison-py",
+      "path": "overlays/10-test_run_comparison-py.json",
+      "sha256": "868f97df26716b896208d54e4e16a1fce99b82951839aee40db004f025b3287a",
+      "source_path": "tools/test_run_comparison.py",
+      "source_commit": "64c44e714bc47bdeb956e671d7e15aa4f06edfde",
+      "original_sha256": "89f68a5da587be06647114a4f006f29cfe76e8f235081cdcecaeeb0259a71fe1",
+      "result_sha256": "1f1b71ed81bf2b5e6421efc6cbae1f02f8e1565359b6c8cb5582e4e3970fdd22"
+    },
+    {
+      "overlay_id": "11-test_sealed_guard-py",
+      "path": "overlays/11-test_sealed_guard-py.json",
+      "sha256": "67f846ce8f921f80be1d86f5d4eb847d57bbe2c76bcaa6e58a3b73d62a1fae2c",
+      "source_path": "tools/test_sealed_guard.py",
+      "source_commit": "64c44e714bc47bdeb956e671d7e15aa4f06edfde",
+      "original_sha256": "aa7efe87e0160205ad7e25b7d2cb9252f9c9be51b115e3b6def3217437a8a4c7",
+      "result_sha256": "6d0e04406bfe581fb2813dbd4aabaabc023b34d3b5fd1ab7f7439853095b187d"
+    }
+  ]
+}

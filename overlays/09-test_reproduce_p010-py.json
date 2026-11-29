@@ -1,0 +1,25 @@
+{
+  "schema": "openatca.compatibility-overlay.v1",
+  "label": "compatibility overlay",
+  "source_commit": "64c44e714bc47bdeb956e671d7e15aa4f06edfde",
+  "source_path": "tools/test_reproduce_p010.py",
+  "original_sha256": "b13284b4b2c59ce25ab1c23035207aa912b902b646aa54cf5c5957ba1752bf04",
+  "result_sha256": "613057588e7a847a912a6b3ceeb8bee851c1525bc656ea3523ba9ba511dbda9a",
+  "original_bytes": 33202,
+  "result_bytes": 33510,
+  "operations": [
+    {
+      "offset": 6398,
+      "remove_length": 820,
+      "original_slice_sha256": "6f6197c20ce74fe9a53a9d3ad5ca8080833a95dda55b36ee42cf39f21d5daaaf",
+      "replacement_utf8": "            \"candidate\": {\"tree\": str(self.root / \"candidate\"), \"commit\": candidate},\n            \"replication\": {\"tree\": str(self.root / \"replication\"), \"commit\": p010.REPLICATION_TRACKER_COMMIT},\n            \"replication_scorer\": {\"tree\": str(self.root / \"replication-scorer\"), \"commit\": replication_scorer},\n            \"replication_scorer_relation\": {\"base_commit\": p010.REPLICATION_TRACKER_COMMIT, \"scorer_commit\": replication_scorer, \"changed_paths\": list(p010.SCORER_PATCH_PATHS), \"delta_sha256\": \"b\" * 64, \"review_artifact\": str(self.root / \"c-scorer-review.md\"), \"review_sha256\": \"b\" * 64},\n            \"builds\": {role: {\"metadata\": str(self.root / f\"{role}.json\"), \"metadata_sha256\": \"d\" * 64, \"binary\": str(self.root / role), \"binary_sha256\": \"e\" * 64, \"artifact_name\": p010.ARTIFACT_NAMES[role], \"target_dir\": str(self.root / f\"p010-build-target-{role}\")} for role in p010.BUILD_ROLES},\n"
+    },
+    {
+      "offset": 21001,
+      "remove_length": 115,
+      "original_slice_sha256": "d2f85c8df1118581c2667a1028ed5420c50d6557955377dbce7a06594ee46aa1",
+      "replacement_utf8": "        target = self.root / \"p010-exclusive-target-candidate\"\n        with mock.patch.object(p010, \"pinned_tool\", return_value=Path(\"/trusted/toolchain/bin/cargo\")) as tool:\n            argv = p010._build_argv(\"candidate\", target)\n        tool.assert_called_once_with(\"cargo\")\n        self.assertEqual(argv[0], \"/trusted/toolchain/bin/cargo\")\n"
+    }
+  ],
+  "change_scope": "Synthetic build-argv test confirms the P-010 builder consumes the pinned_tool resolution; no build or reproduction is run."
+}

@@ -1,0 +1,58 @@
+{
+  "schema": "openatca.evidence-inventory.v1",
+  "accepted_source_commit": "64c44e714bc47bdeb956e671d7e15aa4f06edfde",
+  "package_count": 37,
+  "packages": [
+    {
+      "package_id": "oscal-high-inventory",
+      "path": "packages/oscal-high/manifest.json",
+      "package_status": "source-pinned; generated outputs unavailable until the exact public catalog is fetched",
+      "data_classification": "public engineering inventory",
+      "private_input_hashes": "not-applicable"
+    },
+    {
+      "package_id": "p002-zau-historical-accreditation-reference",
+      "path": "packages/p002-zau/manifest.json",
+      "package_status": "source record only; reproduction not qualified",
+      "data_classification": "public engineering document",
+      "private_input_hashes": "unavailable; no private input or output included"
+    },
+    {
+      "package_id": "e10-target-context-historical-diagnostic",
+      "path": "packages/e10-target-context/manifest.json",
+      "package_status": "historical diagnostic metadata; not a current-code proof or product/release gate",
+      "data_classification": "public formal-proof metadata and aggregate resource observations",
+      "private_input_hashes": "not-applicable; only named non-sensitive context manifests were used"
+    }
+  ],
+  "disposition_ledger": {
+    "path": "packages/source-ledger.json",
+    "sha256": "45cd60e396ec784f23bd765d986887eff65998d1a6b0d485ea1c1ad702950a86",
+    "scope_counts": {
+      "selected_source_paths": 236,
+      "mixed_file_ranges": 7,
+      "mixed_context_files": 5
+    },
+    "source_manifest_count": 2,
+    "source_manifest_entries": 243,
+    "vendored_source_bytes": 0,
+    "compatibility_overlay_count": 11,
+    "note": "Reproducibility source selection only; full disposition detail is held outside the public package."
+  },
+  "run_catalog": {
+    "path": "packages/runs/index.json",
+    "package_count": 34,
+    "covered_path_count": 236,
+    "coverage_definition": "236 package source references; seven partial ranges and five context files are recorded separately.",
+    "readme": "packages/runs/README.md",
+    "manifest_index": "packages/runs/index.json",
+    "qualification": "The index points to separately hashed manifests and explicit compatibility overlays. UNKNOWN bindings block historical run qualification."
+  },
+  "source_manifest_inventory": {
+    "accepted_source_commit": "64c44e714bc47bdeb956e671d7e15aa4f06edfde",
+    "source_manifest_count": 2,
+    "source_manifest_entries": 243,
+    "compatibility_overlay_files": 11,
+    "vendored_source_bytes": 0
+  }
+}

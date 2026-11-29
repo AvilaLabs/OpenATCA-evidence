@@ -1,0 +1,25 @@
+{
+  "schema": "openatca.compatibility-overlay.v1",
+  "label": "compatibility overlay",
+  "source_commit": "64c44e714bc47bdeb956e671d7e15aa4f06edfde",
+  "source_path": "tools/test_build_p010_receipts.py",
+  "original_sha256": "bc2228a0c585063b4e8a59aac47b75af2add3d6f265ce28c5a2413823320822f",
+  "result_sha256": "85efe6524605f94a6d7a01f48f7a6a7f92b236404c5f5f8525d8d96d167823a4",
+  "original_bytes": 7108,
+  "result_bytes": 8497,
+  "operations": [
+    {
+      "offset": 6775,
+      "remove_length": 238,
+      "original_slice_sha256": "b8a3eeaedbc732e3ecfd45ff9405bf928f29b07bed9afd6728aaaeebc1933223",
+      "replacement_utf8": "                with self.assertRaises(producer.p010.Refused):\n                    producer.p010._build_argv(\"candidate\", Path(directory) / \"target\")\n"
+    },
+    {
+      "offset": 7059,
+      "remove_length": 0,
+      "original_slice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "replacement_utf8": "\n    def test_rustup_tool_resolution_refuses_compiler_outside_selected_sysroot(self) -> None:\n        with tempfile.TemporaryDirectory() as directory:\n            root = Path(directory)\n            rustup = root / \"rustup\"\n            rustup.write_text(\"synthetic rustup\", encoding=\"ascii\")\n            rustup.chmod(0o700)\n            sysroot = root / \"sysroot\"\n            sysroot.mkdir()\n            rogue = root / \"rogue\"\n            rogue.mkdir()\n            cargo = rogue / \"cargo\"\n            rustc = rogue / \"rustc\"\n            cargo.write_text(\"synthetic cargo\", encoding=\"ascii\")\n            rustc.write_text(\"synthetic rustc\", encoding=\"ascii\")\n            p010 = producer.p010\n            p010._TOOL_CACHE.clear()\n            answers = [\n                mock.Mock(returncode=0, stdout=(str(cargo) + \"\\n\").encode(), stderr=b\"\"),\n                mock.Mock(returncode=0, stdout=(str(rustc) + \"\\n\").encode(), stderr=b\"\"),\n                mock.Mock(returncode=0, stdout=(str(sysroot) + \"\\n\").encode(), stderr=b\"\"),\n            ]\n            with mock.patch.object(p010.shutil, \"which\", return_value=str(rustup)) as which, \\\n                 mock.patch.object(p010.subprocess, \"run\", side_effect=answers) as run:\n                with self.assertRaises(p010.Refused):\n                    p010.pinned_tool(\"cargo\")\n            which.assert_called_once_with(\"rustup\", path=p010.BUILD_PATH)\n            self.assertEqual(run.call_count, 3)\n            p010._TOOL_CACHE.clear()\n"
+    }
+  ],
+  "change_scope": "Synthetic regressions reject PATH-only cargo/rustc shims without trusted rustup and reject a compiler outside the rustc-reported toolchain sysroot. This kills bare-command resolution and untrusted compiler-path acceptance."
+}

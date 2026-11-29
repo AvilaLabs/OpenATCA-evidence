@@ -1,0 +1,97 @@
+{
+  "package_id": "legacy-trajectory",
+  "title": "Legacy arrival trajectory study",
+  "label": "EXACT-SOURCE HISTORICAL",
+  "status": "source-covered; run unqualified unless all required input bindings are verified",
+  "source": {
+    "repository": "AvilaLabs/OpenATCA",
+    "commit": "64c44e714bc47bdeb956e671d7e15aa4f06edfde",
+    "contract_anchor": "tools/oa-legacy-traj/README.md",
+    "source_files": [
+      {
+        "path": "tools/oa-legacy-traj/examples/arrival_slice.rs",
+        "source_sha256": "d8917f9e1aec57249e946241e92ebf4507ee09cb4b080a824f9b8174eaa449ae",
+        "bytes": 4306,
+        "disposition": "move"
+      },
+      {
+        "path": "tools/oa-legacy-traj/src/main.rs",
+        "source_sha256": "e146e89df42dd45f92fb18da0ef9c9fa3c313dc4718b5d858967fa79d48858bd",
+        "bytes": 1669,
+        "disposition": "move"
+      }
+    ],
+    "mixed_file_ranges": [
+      {
+        "path": "tools/oa-legacy-traj/tests/shell.rs",
+        "source_lines": "165–244",
+        "line_count": 80,
+        "role": "Evidence trajectory CLI subprocess refusal",
+        "ci_test_disposition": "Move the oa-legacy-traj executable case; keep shared trajectory and reusable library shell assertions."
+      }
+    ],
+    "mixed_source_context": [
+      {
+        "path": "tools/oa-legacy-traj/tests/shell.rs",
+        "source_sha256": "d67d70785e2ccf908897c6563f8e1e7c005e8e1843daaed113ce3a80ace8e45d",
+        "bytes": 10304,
+        "disposition": "mixed_source_context"
+      }
+    ],
+    "manifest_path": "source/64c44e7/manifest.json",
+    "execution_source": "Original public checkout at the pinned commit; apply only separately hashed compatibility overlays listed on source file records to an isolated execution copy.",
+    "execution_mode": "exact-source"
+  },
+  "toolchain_and_recipe": {
+    "toolchain": "Rust 1.89.0 (rustup selected exact toolchain)",
+    "run_command": [
+      "oa-legacy-traj",
+      "--sfdps",
+      "<SFDPS_DIR>",
+      "--tbfm",
+      "<TBFM_DIR>",
+      "--tfms",
+      "<TFMS_DIR>",
+      "--adsb",
+      "<clip.oaf>",
+      "--out",
+      "<fresh-output>",
+      "--nasr",
+      "<NASR.zip>",
+      "--places",
+      "<places.csv>"
+    ],
+    "required_bindings": [
+      "private SFDPS, TBFM, TFMS and ADS-B input inventories/hashes",
+      "optional NASR/place snapshot hashes"
+    ],
+    "output_contract": [
+      "stdout diagnostic report and private output directory defined by the exact CLI"
+    ],
+    "tests": [
+      "cargo +1.89.0 test --locked --offline -p oa-legacy-traj --test shell"
+    ],
+    "scope_limit": "No prediction/truth feed input hashes are available; no trajectory result is claimed."
+  },
+  "input_bindings": [
+    {
+      "kind": "run-specific recorded/private inputs",
+      "sha256": "UNKNOWN",
+      "state": "not-qualified until an authorized input owner supplies a verifiable binding"
+    }
+  ],
+  "output_contract": [
+    "stdout diagnostic report and private output directory defined by the exact CLI"
+  ],
+  "tests": [
+    {
+      "command": "cargo +1.89.0 test --locked --offline -p oa-legacy-traj --test shell",
+      "result": "not-run; source test files are pinned below"
+    }
+  ],
+  "scope_limit": "No prediction/truth feed input hashes are available; no trajectory result is claimed.",
+  "nonclaims": [
+    "No private or FAA-derived input/output was copied.",
+    "An UNKNOWN input hash blocks execution qualification; it is not replaced by a fabricated digest."
+  ]
+}

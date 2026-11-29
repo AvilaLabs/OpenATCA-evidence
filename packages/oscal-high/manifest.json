@@ -1,0 +1,71 @@
+{
+  "schema": "openatca.evidence-package.v1",
+  "package_id": "oscal-high-inventory",
+  "classification": "public-engineering-inventory",
+  "source": {
+    "repository": "openatca",
+    "commit": "64c44e714bc47bdeb956e671d7e15aa4f06edfde",
+    "generator_path": "tools/generate_oscal_control_map.py",
+    "generator_sha256": "c0fd20768fc9240a889b85be4c2951cba9e5443f48c1277f859722c99b62f709",
+    "generator_test_path": "tools/test_generate_oscal_control_map.py",
+    "generator_test_sha256": "3f1e82152353ea17d6185c14db24d3d17e37201ec6975f96331b2f45a9d98104",
+    "manifest_path": "source/64c44e7/manifest.json"
+  },
+  "toolchain": {
+    "python": "3.14.4",
+    "third_party_runtime_dependencies": []
+  },
+  "inputs": [
+    {
+      "path": "docs/security/control-map.json",
+      "origin": "public-product-file-at-source-commit",
+      "source_sha256": "d4dff0a3c660671a9060f5bfc535a53c2addd4ec9202055e7128bc755c954ac3",
+      "bytes": 181154
+    },
+    {
+      "path": "nist.gov/SP800-53/rev5/json/NIST_SP-800-53_rev5_HIGH-baseline-resolved-profile_catalog.json",
+      "origin": "pinned-public-upstream-input-fetched-by-tools/fetch_oscal_catalog.py",
+      "repository": "usnistgov/oscal-content",
+      "commit": "78650f02ad9321bb7b817846f8fbd4f2bcd620de",
+      "url": "https://raw.githubusercontent.com/usnistgov/oscal-content/78650f02ad9321bb7b817846f8fbd4f2bcd620de/nist.gov/SP800-53/rev5/json/NIST_SP-800-53_rev5_HIGH-baseline-resolved-profile_catalog.json",
+      "bytes": 4637935,
+      "sha256": "e2c1a3dbc1d003ce2aea7e70f64527b17fea3a032b972a5fcb8645d1a75f9ed0",
+      "acquisition": "exact-URL, byte-length and SHA-256 verification; cache is ignored and excluded from the source archive"
+    }
+  ],
+  "recipe": [
+    "python3 tools/fetch_oscal_catalog.py",
+    "python3 tools/run_oscal_package.py --offline --source-checkout \"$PUBLIC_SOURCE_CHECKOUT\""
+  ],
+  "output_contract": {
+    "paths": [
+      "docs/security/generated/control-status.md",
+      "docs/security/generated/control-status.csv"
+    ],
+    "semantics": "Deterministic engineering evidence inventory counts from the exact pinned resolved OSCAL catalog and source control map. It is not a compliance finding, authorization, or current-product qualification.",
+    "result_state": "not-generated-in-this-package-worktree"
+  },
+  "tests": [
+    {
+      "path": "tools/test_generate_oscal_control_map.py",
+      "command": "python3 tools/run_oscal_package.py --offline --source-checkout \"$PUBLIC_SOURCE_CHECKOUT\"",
+      "status": "not-run; verified catalog cache is not present",
+      "source_checkout": "the exact public source checkout pinned in `source.manifest_path`"
+    },
+    {
+      "path": "tools/test_fetch_oscal_catalog.py",
+      "command": "python3 -m unittest discover -s tools -p 'test_*.py'",
+      "scope": "synthetic exact-byte, digest, URL, offline-cache and symlink refusal cases"
+    },
+    {
+      "path": "tools/test_run_oscal_package.py",
+      "command": "python3 -m unittest discover -s tools -p 'test_*.py'",
+      "scope": "synthetic staging, input-pin, preservation, cleanup and symlink refusal cases"
+    }
+  ],
+  "historical_label": "EXACT-SOURCE HISTORICAL",
+  "source_snapshot_status": "Original public source checkout is verified from its manifest. Compatibility overlays are separate and are not applied by this package.",
+  "private_input_hashes": "not-applicable; no private data inputs are included",
+  "source_execution": "Original public checkout at the pinned commit; separately hashed overlays are listed under compatibility_overlays and are applied only to an isolated execution copy.",
+  "execution_mode": "exact-source; the source checkout remains unmodified after the temporary pinned catalog input is removed"
+}

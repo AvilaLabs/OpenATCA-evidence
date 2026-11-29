@@ -1,0 +1,345 @@
+{
+  "classification": "historical, at 82009cde336ab3f2cf5db3bd8897df90b2c2bdcb, not a check on current code",
+  "compared_source_commit": "82009cde336ab3f2cf5db3bd8897df90b2c2bdcb",
+  "contexts": [
+    {
+      "context": "shared",
+      "exit_code": 1,
+      "finished_utc": "2026-11-27T19:31:31.863756+00:00",
+      "manifest_sha256": "db8542b1a97ffa6ba3897b0dd0e260ecb73ddfc9befdc87300dbd3de65238381",
+      "proof_runs": [
+        {
+          "elapsed_seconds": 106.583619195,
+          "limits": {
+            "ci_seconds": 136,
+            "external_timeout_seconds": 1500,
+            "harness_timeout_seconds": 1200,
+            "memory_mib": 16384
+          },
+          "proof_entry_sha256": "35563458d41e3a124082c4dacbde2d8e7c6e326d5f45a52f7347a7cbdbf8aea1",
+          "proof_id": "large-move-decision-rejected-current-filter-horizontal",
+          "resource_summary": {
+            "cgroup_peak_highwater_first_sample_bytes": 3579322368,
+            "cgroup_peak_highwater_last_sample_bytes": 9145192448,
+            "complete": false,
+            "max_sampled_cgroup_current_bytes": 8871256064,
+            "max_sampled_process_vmpeak_kib": 4528540,
+            "max_sampled_process_vmrss_kib": 3334372,
+            "sample_count": 107
+          },
+          "runner_exit_code": 0,
+          "status": "PASS",
+          "suite_status": "PASS",
+          "source_commit": "82009cde336ab3f2cf5db3bd8897df90b2c2bdcb",
+          "historical_label": "historical, at 82009cde336ab3f2cf5db3bd8897df90b2c2bdcb, not a check on current code"
+        },
+        {
+          "elapsed_seconds": 158.81658540899997,
+          "limits": {
+            "ci_seconds": 130,
+            "external_timeout_seconds": 720,
+            "harness_timeout_seconds": 600,
+            "memory_mib": 12288
+          },
+          "proof_entry_sha256": "567a1db19ccb6a3d86745668835ff44a92cdea21281227ac1117956e55dd6698",
+          "proof_id": "late-append-output-projection",
+          "resource_summary": {
+            "cgroup_peak_highwater_first_sample_bytes": 9145192448,
+            "cgroup_peak_highwater_last_sample_bytes": 14259363840,
+            "complete": false,
+            "max_sampled_cgroup_current_bytes": 14156247040,
+            "max_sampled_process_vmpeak_kib": 11228856,
+            "max_sampled_process_vmrss_kib": 10391984,
+            "sample_count": 159
+          },
+          "runner_exit_code": 0,
+          "status": "PASS",
+          "suite_status": "PASS",
+          "source_commit": "82009cde336ab3f2cf5db3bd8897df90b2c2bdcb",
+          "historical_label": "historical, at 82009cde336ab3f2cf5db3bd8897df90b2c2bdcb, not a check on current code"
+        },
+        {
+          "elapsed_seconds": 338.45550534600005,
+          "limits": {
+            "ci_seconds": 243,
+            "external_timeout_seconds": 1500,
+            "harness_timeout_seconds": 1200,
+            "memory_mib": 16384
+          },
+          "proof_entry_sha256": "4a23863425dbdb12e24b5c785562d32af07a956f2e083270cd4af8cc9e9ccbec",
+          "proof_id": "large-move-decision-rejected-current-filter-snapshot",
+          "resource_summary": {
+            "cgroup_peak_highwater_first_sample_bytes": 14259363840,
+            "cgroup_peak_highwater_last_sample_bytes": 15445721088,
+            "complete": false,
+            "max_sampled_cgroup_current_bytes": 15371354112,
+            "max_sampled_process_vmpeak_kib": 16777216,
+            "max_sampled_process_vmrss_kib": 12930196,
+            "sample_count": 338
+          },
+          "runner_exit_code": 1,
+          "status": "FAIL",
+          "suite_status": "FAIL",
+          "source_commit": "82009cde336ab3f2cf5db3bd8897df90b2c2bdcb",
+          "historical_label": "historical, at 82009cde336ab3f2cf5db3bd8897df90b2c2bdcb, not a check on current code"
+        },
+        {
+          "elapsed_seconds": 336.4852426829999,
+          "limits": {
+            "ci_seconds": 307,
+            "external_timeout_seconds": 1500,
+            "harness_timeout_seconds": 1200,
+            "memory_mib": 16384
+          },
+          "proof_entry_sha256": "0dce24e6f043d2eee18d912a61d310abe878113d091ac070e98e305a1fbd66b8",
+          "proof_id": "large-move-decision-rejected-anchor-filter-snapshot",
+          "resource_summary": {
+            "cgroup_peak_highwater_first_sample_bytes": 15445721088,
+            "cgroup_peak_highwater_last_sample_bytes": 15445721088,
+            "complete": false,
+            "max_sampled_cgroup_current_bytes": 14499753984,
+            "max_sampled_process_vmpeak_kib": 16777216,
+            "max_sampled_process_vmrss_kib": 12926168,
+            "sample_count": 336
+          },
+          "runner_exit_code": 1,
+          "status": "FAIL",
+          "suite_status": "FAIL",
+          "source_commit": "82009cde336ab3f2cf5db3bd8897df90b2c2bdcb",
+          "historical_label": "historical, at 82009cde336ab3f2cf5db3bd8897df90b2c2bdcb, not a check on current code"
+        },
+        {
+          "elapsed_seconds": 343.5113959,
+          "limits": {
+            "ci_seconds": 226,
+            "external_timeout_seconds": 1500,
+            "harness_timeout_seconds": 1200,
+            "memory_mib": 16384
+          },
+          "proof_entry_sha256": "30cdd8c748c3c5baa9a415b5a43044cf56286617eb4c1a7d28a717fefc2d9571",
+          "proof_id": "large-move-decision-rejected-last-time-and-updates",
+          "resource_summary": {
+            "cgroup_peak_highwater_first_sample_bytes": 15445721088,
+            "cgroup_peak_highwater_last_sample_bytes": 15445721088,
+            "complete": false,
+            "max_sampled_cgroup_current_bytes": 14282235904,
+            "max_sampled_process_vmpeak_kib": 16777216,
+            "max_sampled_process_vmrss_kib": 12693724,
+            "sample_count": 343
+          },
+          "runner_exit_code": 1,
+          "status": "FAIL",
+          "suite_status": "FAIL",
+          "source_commit": "82009cde336ab3f2cf5db3bd8897df90b2c2bdcb",
+          "historical_label": "historical, at 82009cde336ab3f2cf5db3bd8897df90b2c2bdcb, not a check on current code"
+        }
+      ],
+      "started_utc": "2026-11-27T19:10:08.007823+00:00",
+      "source_commit": "82009cde336ab3f2cf5db3bd8897df90b2c2bdcb",
+      "historical_label": "historical, at 82009cde336ab3f2cf5db3bd8897df90b2c2bdcb, not a check on current code"
+    },
+    {
+      "context": "fresh",
+      "exit_code": 1,
+      "finished_utc": "2026-11-27T19:27:08.562457+00:00",
+      "manifest_sha256": "a3f7286512c2d8978573e2541f47ff1b5e2872f668fde122dddbff08ea6dbbfc",
+      "proof_runs": [
+        {
+          "elapsed_seconds": 114.51976533799998,
+          "limits": {
+            "ci_seconds": 136,
+            "external_timeout_seconds": 1500,
+            "harness_timeout_seconds": 1200,
+            "memory_mib": 16384
+          },
+          "proof_entry_sha256": "35563458d41e3a124082c4dacbde2d8e7c6e326d5f45a52f7347a7cbdbf8aea1",
+          "proof_id": "large-move-decision-rejected-current-filter-horizontal",
+          "resource_summary": {
+            "cgroup_peak_highwater_first_sample_bytes": 3583012864,
+            "cgroup_peak_highwater_last_sample_bytes": 9141506048,
+            "complete": false,
+            "max_sampled_cgroup_current_bytes": 8914759680,
+            "max_sampled_process_vmpeak_kib": 4425356,
+            "max_sampled_process_vmrss_kib": 3379640,
+            "sample_count": 115
+          },
+          "runner_exit_code": 0,
+          "status": "PASS",
+          "suite_status": "PASS",
+          "source_commit": "82009cde336ab3f2cf5db3bd8897df90b2c2bdcb",
+          "historical_label": "historical, at 82009cde336ab3f2cf5db3bd8897df90b2c2bdcb, not a check on current code"
+        },
+        {
+          "elapsed_seconds": 162.79736889,
+          "limits": {
+            "ci_seconds": 130,
+            "external_timeout_seconds": 720,
+            "harness_timeout_seconds": 600,
+            "memory_mib": 12288
+          },
+          "proof_entry_sha256": "567a1db19ccb6a3d86745668835ff44a92cdea21281227ac1117956e55dd6698",
+          "proof_id": "late-append-output-projection",
+          "resource_summary": {
+            "cgroup_peak_highwater_first_sample_bytes": 9141506048,
+            "cgroup_peak_highwater_last_sample_bytes": 14273466368,
+            "complete": false,
+            "max_sampled_cgroup_current_bytes": 14182105088,
+            "max_sampled_process_vmpeak_kib": 11466424,
+            "max_sampled_process_vmrss_kib": 10402852,
+            "sample_count": 163
+          },
+          "runner_exit_code": 0,
+          "status": "PASS",
+          "suite_status": "PASS",
+          "source_commit": "82009cde336ab3f2cf5db3bd8897df90b2c2bdcb",
+          "historical_label": "historical, at 82009cde336ab3f2cf5db3bd8897df90b2c2bdcb, not a check on current code"
+        },
+        {
+          "elapsed_seconds": 244.05350227099996,
+          "limits": {
+            "ci_seconds": 243,
+            "external_timeout_seconds": 1500,
+            "harness_timeout_seconds": 1200,
+            "memory_mib": 16384
+          },
+          "proof_entry_sha256": "4a23863425dbdb12e24b5c785562d32af07a956f2e083270cd4af8cc9e9ccbec",
+          "proof_id": "large-move-decision-rejected-current-filter-snapshot",
+          "resource_summary": {
+            "cgroup_peak_highwater_first_sample_bytes": 14273466368,
+            "cgroup_peak_highwater_last_sample_bytes": 15553597440,
+            "complete": false,
+            "max_sampled_cgroup_current_bytes": 15532224512,
+            "max_sampled_process_vmpeak_kib": 13766268,
+            "max_sampled_process_vmrss_kib": 12986460,
+            "sample_count": 244
+          },
+          "runner_exit_code": 0,
+          "status": "PASS",
+          "suite_status": "PASS",
+          "source_commit": "82009cde336ab3f2cf5db3bd8897df90b2c2bdcb",
+          "historical_label": "historical, at 82009cde336ab3f2cf5db3bd8897df90b2c2bdcb, not a check on current code"
+        },
+        {
+          "elapsed_seconds": 250.049569196,
+          "limits": {
+            "ci_seconds": 307,
+            "external_timeout_seconds": 1500,
+            "harness_timeout_seconds": 1200,
+            "memory_mib": 16384
+          },
+          "proof_entry_sha256": "0dce24e6f043d2eee18d912a61d310abe878113d091ac070e98e305a1fbd66b8",
+          "proof_id": "large-move-decision-rejected-anchor-filter-snapshot",
+          "resource_summary": {
+            "cgroup_peak_highwater_first_sample_bytes": 15553597440,
+            "cgroup_peak_highwater_last_sample_bytes": 15553597440,
+            "complete": false,
+            "max_sampled_cgroup_current_bytes": 15430721536,
+            "max_sampled_process_vmpeak_kib": 13759320,
+            "max_sampled_process_vmrss_kib": 12999076,
+            "sample_count": 250
+          },
+          "runner_exit_code": 0,
+          "status": "PASS",
+          "suite_status": "PASS",
+          "source_commit": "82009cde336ab3f2cf5db3bd8897df90b2c2bdcb",
+          "historical_label": "historical, at 82009cde336ab3f2cf5db3bd8897df90b2c2bdcb, not a check on current code"
+        },
+        {
+          "elapsed_seconds": 246.03082947300004,
+          "limits": {
+            "ci_seconds": 226,
+            "external_timeout_seconds": 1500,
+            "harness_timeout_seconds": 1200,
+            "memory_mib": 16384
+          },
+          "proof_entry_sha256": "30cdd8c748c3c5baa9a415b5a43044cf56286617eb4c1a7d28a717fefc2d9571",
+          "proof_id": "large-move-decision-rejected-last-time-and-updates",
+          "resource_summary": {
+            "cgroup_peak_highwater_first_sample_bytes": 15553597440,
+            "cgroup_peak_highwater_last_sample_bytes": 15553597440,
+            "complete": false,
+            "max_sampled_cgroup_current_bytes": 15343841280,
+            "max_sampled_process_vmpeak_kib": 13811332,
+            "max_sampled_process_vmrss_kib": 12881256,
+            "sample_count": 246
+          },
+          "runner_exit_code": 0,
+          "status": "PASS",
+          "suite_status": "PASS",
+          "source_commit": "82009cde336ab3f2cf5db3bd8897df90b2c2bdcb",
+          "historical_label": "historical, at 82009cde336ab3f2cf5db3bd8897df90b2c2bdcb, not a check on current code"
+        }
+      ],
+      "started_utc": "2026-11-27T19:10:11.107859+00:00",
+      "source_commit": "82009cde336ab3f2cf5db3bd8897df90b2c2bdcb",
+      "historical_label": "historical, at 82009cde336ab3f2cf5db3bd8897df90b2c2bdcb, not a check on current code"
+    }
+  ],
+  "controller_commit": "0b93616488b3925817ddb11c849f606029b2445a",
+  "controller_source_sha256": "d0d69a0d143ce95095efccc157c2c9d54a2d074bf9722baa0a50828ad52fc94e",
+  "controller_test_sha256": "91ed5ad9d3dbc438e8ee95ed92917b95ede181851b9b45390aace58d9e456512",
+  "limitations": [
+    "The controller samples process-tree telemetry after a one-second sleep while the runner is still polled as live; the process can terminate before the terminal sample. That race can leave final /proc metrics unavailable. Both stored context manifests mark every proof resource summary incomplete.",
+    "Reported memory values are sampled observations and high-water snapshots, not complete peak-memory bounds.",
+    "historical, at 82009cde336ab3f2cf5db3bd8897df90b2c2bdcb, not a check on current code; historical, at 82009cde336ab3f2cf5db3bd8897df90b2c2bdcb, not a check on current code; The shared run has failed proof rows; the fresh run has passing proof rows but its overall exit remains nonzero because resource summaries are incomplete.",
+    "historical, at 82009cde336ab3f2cf5db3bd8897df90b2c2bdcb, not a check on current code; This compares proof target-directory contexts for the pinned 82009 source revision. It does not prove the current product revision or independently qualify a release.",
+    "The GitHub run's overall failure is reported as recorded; row-level outcomes are not reinterpreted as expected-control results."
+  ],
+  "pipeline_source_hashes": {
+    "tools/kani_validation.py": "1914868906ff98957945796627676faf8d360b938780a6ffcce25e4e2a56d8cf",
+    "tools/rust_proof_suite.py": "c599d6f90acdcedd7155af9f78ccc0f90c6908b9feaf1b5bfa9a5802059d6e94",
+    "tools/rust_proofs.json": "6463add26059e74ad8e84fe5e5ce6152f8bfbeae1e55f02cbbdb0a7d7cb0922d"
+  },
+  "runtime_versions": {
+    "cargo": "cargo 1.89.0 (c24e10642 2025-06-23)",
+    "kani": "Kani Rust Verifier 0.68.0; CBMC 6.11.0",
+    "rustc": "rustc 1.89.0 (29483883e 2025-08-04)"
+  },
+  "schema": "openatca.e10-target-context-historical-matrix.v1",
+  "source_registry_sha256": "6463add26059e74ad8e84fe5e5ce6152f8bfbeae1e55f02cbbdb0a7d7cb0922d",
+  "source_review_manifest_files": [
+    {
+      "name": "contexts/shared/context-manifest.json",
+      "sha256": "db8542b1a97ffa6ba3897b0dd0e260ecb73ddfc9befdc87300dbd3de65238381"
+    },
+    {
+      "name": "contexts/fresh/context-manifest.json",
+      "sha256": "a3f7286512c2d8978573e2541f47ff1b5e2872f668fde122dddbff08ea6dbbfc"
+    }
+  ],
+  "workflow_and_run_bindings": {
+    "compared_source_ci": {
+      "conclusion": "historical, at 82009cde336ab3f2cf5db3bd8897df90b2c2bdcb, not a check on current code; recorded workflow conclusion: success",
+      "note": "This run is linked to the compared source commit; its outcome is not substituted for the per-case target-context matrix.",
+      "run_number": 228,
+      "url": "https://github.com/AvilaLabs/OpenATCA/actions/runs/46044298910",
+      "workflow": "Rust assurance",
+      "source_commit": "82009cde336ab3f2cf5db3bd8897df90b2c2bdcb",
+      "historical_label": "historical, at 82009cde336ab3f2cf5db3bd8897df90b2c2bdcb, not a check on current code"
+    },
+    "controller": {
+      "artifact_bindings": [
+        {
+          "artifact_id": 15227291724,
+          "name": "kani-proof-evidence-0",
+          "sha256": "9eeef4d83c35817814ba73a92d8f016e4331d738c7b3fa5bd902d91a57ffbd4d",
+          "size_bytes": 3391706
+        },
+        {
+          "artifact_id": 15226413515,
+          "name": "kani-proof-evidence-1",
+          "sha256": "d66d411d61de502bf673895f68262aa3a6b10fc919928fe376f58a40d6831b1e",
+          "size_bytes": 3977074
+        }
+      ],
+      "artifact_note": "Only the two named context-manifest.json files were read. Artifact ZIP contents were not downloaded or copied.",
+      "conclusion": "historical, at 0b93616488b3925817ddb11c849f606029b2445a, not a check on current code; recorded workflow conclusion: failure",
+      "run_number": 230,
+      "url": "https://github.com/AvilaLabs/OpenATCA/actions/runs/46054664185",
+      "workflow": "Rust assurance",
+      "source_commit": "0b93616488b3925817ddb11c849f606029b2445a",
+      "historical_label": "historical, at 0b93616488b3925817ddb11c849f606029b2445a, not a check on current code"
+    }
+  },
+  "workflow_source_sha256": "02fe556fe442d901d32241da0a5161e249b91b3f6318c79525e4f6ab2c166c5f"
+}

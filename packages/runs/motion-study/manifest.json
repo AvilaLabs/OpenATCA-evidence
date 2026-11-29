@@ -1,0 +1,108 @@
+{
+  "package_id": "motion-study",
+  "title": "Frozen motion study",
+  "label": "EXACT-SOURCE HISTORICAL",
+  "status": "source-covered; run unqualified unless all required input bindings are verified",
+  "source": {
+    "repository": "AvilaLabs/OpenATCA",
+    "commit": "64c44e714bc47bdeb956e671d7e15aa4f06edfde",
+    "contract_anchor": "tools/motion_study.py",
+    "source_files": [
+      {
+        "path": "tools/motion_study.py",
+        "source_sha256": "71f1481e2790e6ea493bf997b855de087925b9156be4e7b44966e24373cac110",
+        "bytes": 63750,
+        "disposition": "move"
+      },
+      {
+        "path": "tools/test_motion_study.py",
+        "source_sha256": "05017f6e92a35628914fb33a2201a344a9ce784ccc0d9c8fb8f02fe00ea2ec3a",
+        "bytes": 30671,
+        "disposition": "move"
+      },
+      {
+        "path": "validation/motion-study-v1.json",
+        "source_sha256": "bd33609f2ddf189a0ea8377522f20b8d2ac7706d8e45ba90285b0c1d27a93989",
+        "bytes": 8986,
+        "disposition": "companion"
+      }
+    ],
+    "mixed_file_ranges": [],
+    "mixed_source_context": [],
+    "manifest_path": "source/64c44e7/manifest.json",
+    "execution_source": "Original public checkout at the pinned commit; apply only separately hashed compatibility overlays listed on source file records to an isolated execution copy.",
+    "execution_mode": "exact-source"
+  },
+  "toolchain_and_recipe": {
+    "toolchain": "Python 3.14.4",
+    "run_commands": [
+      [
+        "python3",
+        "tools/motion_study.py",
+        "score",
+        "--candidate-dir",
+        "<candidate>",
+        "--candidate-build",
+        "<binding>",
+        "--default-dir",
+        "<default>",
+        "--default-build",
+        "<binding>",
+        "--out",
+        "<scores>"
+      ],
+      [
+        "python3",
+        "tools/motion_study.py",
+        "select",
+        "--scores",
+        "<scores>",
+        "--out",
+        "<selection>"
+      ],
+      [
+        "python3",
+        "tools/motion_study.py",
+        "check",
+        "--selection",
+        "<selection>",
+        "--scores",
+        "<scores>",
+        "--out",
+        "<check>"
+      ]
+    ],
+    "required_bindings": [
+      "protocol JSON SHA-256",
+      "candidate/default run outputs and build-binding hashes"
+    ],
+    "output_contract": [
+      "JSON score, selection and check artifacts exactly bound to the pinned study protocol"
+    ],
+    "tests": [
+      "python3 tools/test_motion_study.py"
+    ],
+    "scope_limit": "No candidate/default run outputs are included; no study result is claimed."
+  },
+  "input_bindings": [
+    {
+      "kind": "run-specific recorded/private inputs",
+      "sha256": "UNKNOWN",
+      "state": "not-qualified until an authorized input owner supplies a verifiable binding"
+    }
+  ],
+  "output_contract": [
+    "JSON score, selection and check artifacts exactly bound to the pinned study protocol"
+  ],
+  "tests": [
+    {
+      "command": "python3 tools/test_motion_study.py",
+      "result": "not-run; source test files are pinned below"
+    }
+  ],
+  "scope_limit": "No candidate/default run outputs are included; no study result is claimed.",
+  "nonclaims": [
+    "No private or FAA-derived input/output was copied.",
+    "An UNKNOWN input hash blocks execution qualification; it is not replaced by a fabricated digest."
+  ]
+}

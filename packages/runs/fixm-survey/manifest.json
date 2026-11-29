@@ -1,0 +1,89 @@
+{
+  "package_id": "fixm-survey",
+  "title": "Historical FIXM survey and truth diagnostics",
+  "label": "EXACT-SOURCE HISTORICAL",
+  "status": "source-covered; run unqualified unless all required input bindings are verified",
+  "source": {
+    "repository": "AvilaLabs/OpenATCA",
+    "commit": "64c44e714bc47bdeb956e671d7e15aa4f06edfde",
+    "contract_anchor": "crates/oa-replay/examples/fixm_survey.rs",
+    "source_files": [
+      {
+        "path": "crates/oa-replay/examples/fixm_survey.rs",
+        "source_sha256": "c9ec793e71ebed143d3166b4c41f44f89e18cb98d68e15410fb15ed7e72fb371",
+        "bytes": 6366,
+        "disposition": "move"
+      },
+      {
+        "path": "crates/oa-truth/src/bin/oa-clip-sealcheck.rs",
+        "source_sha256": "040ad91c4b6400063e81c1a00fe6c584eb6ed4e562d184e00353b65d1fb5bc35",
+        "bytes": 2056,
+        "disposition": "move"
+      },
+      {
+        "path": "crates/oa-replay/tests/fixm_survey_seal.rs",
+        "source_sha256": "93ba16ff9fc17465488d9ff5a12b3f6c006e5f41d46debed2bc01e38136313c0",
+        "bytes": 2244,
+        "disposition": "companion"
+      },
+      {
+        "path": "crates/oa-replay/src/bin/fixm_survey.rs",
+        "source_sha256": "a5e978e89f2dd477cb1340e83c5d58beee9a907fd00d3d4c116da0472712ef08",
+        "bytes": 318,
+        "disposition": "merge_evidence"
+      }
+    ],
+    "mixed_file_ranges": [],
+    "mixed_source_context": [],
+    "manifest_path": "source/64c44e7/manifest.json",
+    "execution_source": "Original public checkout at the pinned commit; apply only separately hashed compatibility overlays listed on source file records to an isolated execution copy.",
+    "execution_mode": "exact-source"
+  },
+  "toolchain_and_recipe": {
+    "toolchain": "Rust 1.89.0 (rustup selected exact toolchain)",
+    "run_command": [
+      "cargo",
+      "+1.89.0",
+      "run",
+      "--locked",
+      "--offline",
+      "-p",
+      "oa-replay",
+      "--example",
+      "fixm_survey",
+      "--",
+      "<FIXM-input>"
+    ],
+    "required_bindings": [
+      "FIXM input source inventory/hash and survey parameters"
+    ],
+    "output_contract": [
+      "historical SFDPS structural survey report from the exact pinned example"
+    ],
+    "tests": [
+      "cargo +1.89.0 test --locked --offline -p oa-replay --example fixm_survey"
+    ],
+    "scope_limit": "No FIXM input or survey output is included; no structural count is claimed."
+  },
+  "input_bindings": [
+    {
+      "kind": "run-specific recorded/private inputs",
+      "sha256": "UNKNOWN",
+      "state": "not-qualified until an authorized input owner supplies a verifiable binding"
+    }
+  ],
+  "output_contract": [
+    "historical SFDPS structural survey report from the exact pinned example"
+  ],
+  "tests": [
+    {
+      "command": "cargo +1.89.0 test --locked --offline -p oa-replay --example fixm_survey",
+      "result": "not-run; source test files are pinned below"
+    }
+  ],
+  "scope_limit": "No FIXM input or survey output is included; no structural count is claimed.",
+  "nonclaims": [
+    "No private or FAA-derived input/output was copied.",
+    "An UNKNOWN input hash blocks execution qualification; it is not replaced by a fabricated digest."
+  ]
+}

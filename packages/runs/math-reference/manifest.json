@@ -1,0 +1,92 @@
+{
+  "package_id": "math-reference",
+  "title": "Reference and hard-case math vectors",
+  "label": "EXACT-SOURCE HISTORICAL",
+  "status": "source-covered; run unqualified unless all required input bindings are verified",
+  "source": {
+    "repository": "AvilaLabs/OpenATCA",
+    "commit": "64c44e714bc47bdeb956e671d7e15aa4f06edfde",
+    "contract_anchor": "tools/oa-math-ref/README.md",
+    "source_files": [
+      {
+        "path": "tools/oa-math-ref/gen_consts.py",
+        "source_sha256": "3162228c8869bbd7712c4d7f9d3a63bfb5c44423e46da1c5a706b0f41265071d",
+        "bytes": 5718,
+        "disposition": "move"
+      },
+      {
+        "path": "tools/oa-math-ref/gen_hard_cw.py",
+        "source_sha256": "00dc7d9011853586d34e1eb55ad84bde937d094a20dc3b389123dc23eda7cb1f",
+        "bytes": 2358,
+        "disposition": "move"
+      },
+      {
+        "path": "tools/oa-math-ref/gen_ref.py",
+        "source_sha256": "191736200a7ea6cec05968c01377e6fa473158f6c14902eff79d21d7fcb44d31",
+        "bytes": 12160,
+        "disposition": "move"
+      }
+    ],
+    "mixed_file_ranges": [],
+    "mixed_source_context": [],
+    "manifest_path": "source/64c44e7/manifest.json",
+    "execution_source": "Original public checkout at the pinned commit; apply only separately hashed compatibility overlays listed on source file records to an isolated execution copy.",
+    "execution_mode": "exact-source"
+  },
+  "toolchain_and_recipe": {
+    "toolchain": "Python 3.14.4 with mpmath 1.3.0, as pinned by the generator source documentation",
+    "run_command": [
+      "python3",
+      "-I",
+      "tools/oa-math-ref/gen_ref.py",
+      "<reviewed-fixture-output>"
+    ],
+    "required_bindings": [
+      "exact fixture profile and generator inputs from pinned source"
+    ],
+    "output_contract": [
+      "Reference vectors for the evidence-only comparison; no vectors generated in this package build"
+    ],
+    "tests": [
+      "Run the exact fixture generator checks in the pinned source package; no dedicated product test was moved for the generator."
+    ],
+    "scope_limit": "Generated vectors are evidence fixtures, not a new correctness claim about the live math library."
+  },
+  "input_bindings": [
+    {
+      "kind": "public pinned generator source",
+      "path": "tools/oa-math-ref/gen_consts.py",
+      "source_commit": "64c44e714bc47bdeb956e671d7e15aa4f06edfde",
+      "sha256": "3162228c8869bbd7712c4d7f9d3a63bfb5c44423e46da1c5a706b0f41265071d",
+      "state": "source input pinned; generated constants output was not produced by this package"
+    },
+    {
+      "kind": "public pinned generator source",
+      "path": "tools/oa-math-ref/gen_hard_cw.py",
+      "source_commit": "64c44e714bc47bdeb956e671d7e15aa4f06edfde",
+      "sha256": "00dc7d9011853586d34e1eb55ad84bde937d094a20dc3b389123dc23eda7cb1f",
+      "state": "source input pinned; generated hard-case output was not produced by this package"
+    },
+    {
+      "kind": "public pinned generator source",
+      "path": "tools/oa-math-ref/gen_ref.py",
+      "source_commit": "64c44e714bc47bdeb956e671d7e15aa4f06edfde",
+      "sha256": "191736200a7ea6cec05968c01377e6fa473158f6c14902eff79d21d7fcb44d31",
+      "state": "source input pinned; generated reference vectors were not produced by this package"
+    }
+  ],
+  "output_contract": [
+    "Reference vectors for the evidence-only comparison; no vectors generated in this package build"
+  ],
+  "tests": [
+    {
+      "command": "Run the exact fixture generator checks in the pinned source package; no dedicated product test was moved for the generator.",
+      "result": "not-run; source test files are pinned below"
+    }
+  ],
+  "scope_limit": "Generated vectors are evidence fixtures, not a new correctness claim about the live math library.",
+  "nonclaims": [
+    "No private or FAA-derived input/output was copied.",
+    "An UNKNOWN input hash blocks execution qualification; it is not replaced by a fabricated digest."
+  ]
+}

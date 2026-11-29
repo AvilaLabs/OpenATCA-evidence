@@ -1,0 +1,142 @@
+{
+  "package_id": "m3-selector",
+  "title": "M3 synthetic selector evidence drill",
+  "label": "EXACT-SOURCE HISTORICAL",
+  "status": "source-covered; run unqualified unless all required input bindings are verified",
+  "source": {
+    "repository": "AvilaLabs/OpenATCA",
+    "commit": "64c44e714bc47bdeb956e671d7e15aa4f06edfde",
+    "contract_anchor": "tools/run_m3_synthetic_drill.py",
+    "source_files": [
+      {
+        "path": "crates/oa-migration-switch/examples/m3_synthetic_drill.rs",
+        "source_sha256": "548c60b6ea78d120818a01500f29501c629c6a67876e8023b60d36c8e0987ee6",
+        "bytes": 40965,
+        "disposition": "move"
+      },
+      {
+        "path": "tools/run_m3_synthetic_drill.py",
+        "source_sha256": "893a600a23bcc17b0a5c91efb48a5ffc055894e965cb762f266ab337e6cf8854",
+        "bytes": 22158,
+        "disposition": "move"
+      },
+      {
+        "path": "tools/test_m3_synthetic_drill.py",
+        "source_sha256": "40cc1ee48a6b11f46235047c55ffb1659d668e384e5465db518f2b572b817d5b",
+        "bytes": 3375,
+        "disposition": "move"
+      },
+      {
+        "path": "crates/oa-migration-switch/tests/m3_synthetic_drill.rs",
+        "source_sha256": "95e9ef2a4fe2dc3e9d21b6180edcd25c28085c3b2a7c3e1d9956b36b208af548",
+        "bytes": 31826,
+        "disposition": "companion"
+      }
+    ],
+    "mixed_file_ranges": [],
+    "mixed_source_context": [],
+    "manifest_path": "source/64c44e7/manifest.json",
+    "execution_source": "Original public checkout at the pinned commit; apply only separately hashed compatibility overlays listed on source file records to an isolated execution copy.",
+    "execution_mode": "exact-source"
+  },
+  "toolchain_and_recipe": {
+    "toolchain": "Rust 1.89.0 (rustup selected exact toolchain) and Python 3.14.4",
+    "run_command": [
+      "python3",
+      "tools/run_m3_synthetic_drill.py",
+      "--binary",
+      "<exact-built-binary>",
+      "--source-root",
+      "<clean-source-worktree>",
+      "--expected-source-commit",
+      "64c44e714bc47bdeb956e671d7e15aa4f06edfde",
+      "--expected-binary-sha256",
+      "<sha256>",
+      "--build-binding",
+      "<binding-file>",
+      "--expected-build-binding-sha256",
+      "<sha256>",
+      "--output",
+      "<fresh-private-json>"
+    ],
+    "required_bindings": [
+      "exact executable SHA-256",
+      "oa-migration-switch build-binding file SHA-256",
+      "source commit must equal accepted pin"
+    ],
+    "output_contract": [
+      "openatca-m3-drill-report-v1",
+      "qualification=INCOMPLETE",
+      "recorded_mode=NOT_BUILT",
+      "recorded_traffic=NOT_BUILT",
+      "selector-API-only timing and parsed cycles"
+    ],
+    "tests": [
+      "python3 tools/test_m3_synthetic_drill.py",
+      "cargo +1.89.0 test --locked --offline -p oa-migration-switch --test m3_synthetic_drill",
+      "cargo +1.89.0 test --locked --offline -p oa-migration-switch --example m3_synthetic_drill"
+    ],
+    "scope_limit": "Synthetic selector drill only; no traffic, production qualification or FAA acceptance claim."
+  },
+  "input_bindings": [
+    {
+      "kind": "synthetic selector workload definition",
+      "path": "crates/oa-migration-switch/examples/m3_synthetic_drill.rs",
+      "sha256": "548c60b6ea78d120818a01500f29501c629c6a67876e8023b60d36c8e0987ee6",
+      "state": "pinned source-defined synthetic workload; no private or recorded traffic is consumed"
+    },
+    {
+      "kind": "synthetic selector integration test input",
+      "path": "crates/oa-migration-switch/tests/m3_synthetic_drill.rs",
+      "sha256": "95e9ef2a4fe2dc3e9d21b6180edcd25c28085c3b2a7c3e1d9956b36b208af548",
+      "state": "pinned public synthetic test source; not executed"
+    },
+    {
+      "kind": "synthetic drill runner and input contract",
+      "path": "tools/run_m3_synthetic_drill.py",
+      "sha256": "893a600a23bcc17b0a5c91efb48a5ffc055894e965cb762f266ab337e6cf8854",
+      "state": "pinned public runner source; no invocation is represented"
+    },
+    {
+      "kind": "built synthetic-drill executable",
+      "sha256": "UNKNOWN",
+      "state": "not built or present in this package; exact executable hash is required by the runner"
+    },
+    {
+      "kind": "Cargo build-binding record",
+      "sha256": "UNKNOWN",
+      "state": "no build-binding file is present; runner requires its exact hash and source/artifact binding"
+    },
+    {
+      "kind": "synthetic drill output report",
+      "sha256": "UNKNOWN",
+      "state": "not generated; no synthetic execution or result is represented"
+    }
+  ],
+  "output_contract": [
+    "openatca-m3-drill-report-v1",
+    "qualification=INCOMPLETE",
+    "recorded_mode=NOT_BUILT",
+    "recorded_traffic=NOT_BUILT",
+    "selector-API-only timing and parsed cycles"
+  ],
+  "tests": [
+    {
+      "command": "python3 tools/test_m3_synthetic_drill.py",
+      "result": "not-run; source test files are pinned below"
+    },
+    {
+      "command": "cargo +1.89.0 test --locked --offline -p oa-migration-switch --test m3_synthetic_drill",
+      "result": "not-run; source test files are pinned below"
+    },
+    {
+      "command": "cargo +1.89.0 test --locked --offline -p oa-migration-switch --example m3_synthetic_drill",
+      "result": "not-run; source test files are pinned below"
+    }
+  ],
+  "scope_limit": "Synthetic selector drill only; no traffic, production qualification or FAA acceptance claim.",
+  "nonclaims": [
+    "The drill is source-defined synthetic work and has no private or FAA-derived inputs.",
+    "The executable, build binding, output report, and execution results are absent and remain UNKNOWN; source pins do not establish execution."
+  ]
+}

@@ -1,0 +1,1211 @@
+{
+  "format": "openatca-source-manifest-v1",
+  "commit": "64c44e714bc47bdeb956e671d7e15aa4f06edfde",
+  "files": [
+    {
+      "path": "crates/oa-adsb/examples/surface_counts.rs",
+      "blob": "310a24da8f9e6886c3714f18452e08f5578016bd",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-adsb/src/snapshot_main.rs",
+      "blob": "38ea818bd04dc872c71f70915068a8bb02e75b57",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-awc/src/main.rs",
+      "blob": "e70c11783026001d8569a8db26f025bb34d2789d",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-demo-engine/src/bin/oa-demo-latency.rs",
+      "blob": "92f02b16c08afef0f8441801f30a712dc07f6c12",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-display/src/bin/oa-scope.rs",
+      "blob": "4a71405ee088126cb610c55afccd5a5204baced8",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-flight/examples/latency.rs",
+      "blob": "66e1d0503adf7f60ebfd3c724002369bb3f268e9",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-geo/tools/gen_coef.py",
+      "blob": "0d8a8c91d7532a0bb3020a677322536f1a2e859b",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-math/examples/speed.rs",
+      "blob": "f03916c7f50860f20f2e9d148b6924b169d6d420",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-migration-switch/examples/m3_synthetic_drill.rs",
+      "blob": "a7215aaa8f306d9ef77c8779eda01cc8e2f5cdae",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-migration-switch/tests/m3_synthetic_drill.rs",
+      "blob": "86c0a0225fc3bf1a992b644d1d3bf4743960c970",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-mva/src/bin/oa-mva-check.rs",
+      "blob": "4edd319d90205c1a20bf8c5e69c4ddfc45e679b1",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-mva/tests/real_data.rs",
+      "blob": "462559dd23efba5d7604ae0e8ae081d8553ea0fd",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-replay/examples/fixm_survey.rs",
+      "blob": "ea9dfbcd05755cc5bf144e2a960785dc1ba38548",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-replay/src/bin/fixm_survey.rs",
+      "blob": "d7e46b3fb9ebc2b5eee7e0597b52019d81e895c0",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-replay/tests/fixm_survey_seal.rs",
+      "blob": "832fffecbe80467fd7e26baf2a88335517e53184",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-stdds/examples/stdds_summary.rs",
+      "blob": "1e4ffb6977e022ccb8c1ba090a076453802bd511",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-stdds/tests/summary_seal.rs",
+      "blob": "a5662d069a3aa97c081fc7c607e52c3425af0a32",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-track-tools/examples/p002.rs",
+      "blob": "44fb94ae8f0fdf29208d2f60f0cbda00d5888f9b",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-track-tools/examples/prediction_trace.rs",
+      "blob": "4df990154e233f414c1dbb0e78542f8576ad6ef2",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-track-tools/examples/turn_diag.rs",
+      "blob": "7671dbd1fb302a49d8fbb8cf131b0c5f6cc0ab24",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-track-tools/examples/turn_trace.rs",
+      "blob": "8be53e7a367fffc03336b315a14e3ce5816cd59b",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-track-tools/examples/velocity_diag.rs",
+      "blob": "31dc3fa1ab60a37e721726a3cae36ddef3228960",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-track-tools/examples/vs_eram.rs",
+      "blob": "2f141f5a828605b8fa9f03a1e84d97d2489bae51",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-track-tools/src/main.rs",
+      "blob": "2f4d92ae9fe227754fcefb992b6300670353f352",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-track-tools/tests/sealed_tools.rs",
+      "blob": "d0e662d7f9f89dfe1cd3402e9fee0d882f354830",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-truth/src/bin/oa-clip-sealcheck.rs",
+      "blob": "4eec0666dc60a7c031828ad9ec7b4ece859e40e0",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-truth/src/bin/oa-truth-check.rs",
+      "blob": "c9021e98d6200a9b76e97d8d90722fa1317d5b36",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-truth/tests/check_bin.rs",
+      "blob": "4e121e43c6f2008d22c47227cf2dd91e9c19aa1d",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-truth/tests/sealcheck_bin.rs",
+      "blob": "4282647c74afcef8bd90a14359c79c48423d550f",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-wind/src/bin/oa-wind-check/adsb_mode.rs",
+      "blob": "5318478c5444301543d38c2e883ba1621c524a21",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-wind/src/bin/oa-wind-check/main.rs",
+      "blob": "17fb7ca1922f84b37511741e5885ee7efaf44859",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-zip/tests/fixtures/make_fixtures.py",
+      "blob": "d59a775a4b19a5db113fe375fb7af4148c6260e9",
+      "mode": "100644"
+    },
+    {
+      "path": "demo/site/README.md",
+      "blob": "1dfc0c4548a9a07cdf2e49a0280179c3629168b7",
+      "mode": "100644"
+    },
+    {
+      "path": "demo/site/assets/openatca-mark.svg",
+      "blob": "3c685593888c276166fbedde93d7026650faf751",
+      "mode": "100644"
+    },
+    {
+      "path": "demo/site/fidelity.json",
+      "blob": "bdb02c7ab3cfcab2f81daea4532f051af1b3cff7",
+      "mode": "100644"
+    },
+    {
+      "path": "demo/site/host.css",
+      "blob": "c3b1bdfd4b943c4291ffcd17ba043d469fc9fa86",
+      "mode": "100644"
+    },
+    {
+      "path": "demo/site/host.js",
+      "blob": "0489e8a5d2940fc454cb80da26a4fb949f0bd887",
+      "mode": "100644"
+    },
+    {
+      "path": "demo/site/index.html",
+      "blob": "ad7f0f4b3a4ad1fd627ff0bc6d289ccf07cf2cb1",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/assurance/accreditation/p002-scorer.md",
+      "blob": "f71ed099d992728ce093a1df9a5207331319d476",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/core-api/formats/reference_readers.py",
+      "blob": "9dec9b2e956558f9092c08de94a9b5b6914eec28",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/core-api/formats/test_format_specs.py",
+      "blob": "9474a6d5db9319ffc6f2924767c306dd66249b50",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/evidence/radar-polar-20261123/baseline-seconds.csv",
+      "blob": "23a00a2f6285050b60c0f0b6cbae1fe822ba54cd",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/evidence/radar-polar-20261123/baseline.kv",
+      "blob": "ee81f3658c021df4f3991adc8f573bc4946dc609",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/evidence/radar-polar-20261123/final-seconds.csv",
+      "blob": "389bd8803a97e9075c894f0ad17ab654a8ee9d6c",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/evidence/radar-polar-20261123/final.kv",
+      "blob": "f729da1393a0f4721dddafeb39ca4106683201ce",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/migration/H2_NONINFERIORITY_V4.json",
+      "blob": "b9fa88a67d6b84d3ce76ecf64666932016bb8113",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/security/generated/control-status.csv",
+      "blob": "0be973280e2f91b0cc8685316d6bc9a65d6667f3",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/security/generated/control-status.md",
+      "blob": "1f9f0a6a7c74ead2ad38031e19bf518408ef87d7",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/tla/ApplyAckRecovery.cfg",
+      "blob": "745211596103e7c35f6fa061a2ee47082e4e786b",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/tla/ApplyAckRecovery.tla",
+      "blob": "9fbd3cbff415830292f2df61a013f5ca598ea3e3",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/tla/ApplyAckRecovery_WeakCommit.cfg",
+      "blob": "f9bebf9df895d67eaccbdb3339f0930a93af731c",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/tla/README.md",
+      "blob": "8278ef2ffd191fcc2a1571ce89bc4e8411e916d6",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/tla/RecoveryProtocol.cfg",
+      "blob": "aa09300e757577590485528baab8289d3890ec57",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/tla/RecoveryProtocol.tla",
+      "blob": "5458f31090a88fa3ec6df39d9ef18d52465b83ee",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/tla/RecoveryProtocol_WeakFence.cfg",
+      "blob": "a5dd9bb00af3175328cb40ced0ef9a9614517c54",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/tla/ReplayClock.cfg",
+      "blob": "173dda55d9897493ddfe1f3018b2dd58b2795de0",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/tla/ReplayClock.tla",
+      "blob": "76d8702870643c87d2361aeeb47468ae6b6f3786",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/tla/ReplayClock3.cfg",
+      "blob": "9fe873021575205981037b15a8a6e159b1c1e1ac",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/tla/ReplayClockNone.cfg",
+      "blob": "d3a8413ea633c0818a189191f594b26da2125d8a",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/tla/ReplayClockScenario.cfg",
+      "blob": "c41b87d56fcd9c8edfab669bdd9b05697f37c323",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/tla/ReplayClock_B_Behind.cfg",
+      "blob": "7933a4dda0f2e90781b5df1269ddb627b6128030",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/tla/ReplayClock_B_NoFreeze.cfg",
+      "blob": "f3dfd99a946c4510bccb830ed87ea89a57ea62f7",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/tla/ReplayClock_B_NoPingPong.cfg",
+      "blob": "131914c93fc9c7994f9cfb618e7a974c14d3f3c3",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/tla/ReplayClock_B_NoPingPongMerged.cfg",
+      "blob": "3cc71e14c6aef30ce278367fcc0c7ef88e2c3f06",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/tla/ReplayClock_NoPingPong.cfg",
+      "blob": "26faeb6c043b1e3740ed7f530843d7315e256498",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/tla/ReplayClock_NoPingPong2.cfg",
+      "blob": "f9ec3804895a0dc1efa44ab6c5199eea575698c4",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/tla/ReplayClock_NoPingPongMerged.cfg",
+      "blob": "cecff86d8aaa6efd5c322bdd91255554e6a32c98",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/tla/SinkCutoverFence.cfg",
+      "blob": "ed11ff68ea13e79016bac36198bb7473a4f8ecb9",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/tla/SinkCutoverFence.tla",
+      "blob": "48337ed749fd35db1668a4e8468989f68e6e799c",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/tla/SinkCutoverFence_WeakGrant.cfg",
+      "blob": "e3056468b981ce1169f859f819b952a2476b8910",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/tla/StagedRollout.cfg",
+      "blob": "173b92e177b55b33030060f2dd26b490183f7eb6",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/tla/StagedRollout.tla",
+      "blob": "cd1dc1f4f7ba0231826fdb00e60208b15d0fd654",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/tla/StagedRollout_WeakPromotion.cfg",
+      "blob": "efa9413855237bd9d47d1bde4d35aa4e9ae3b131",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/REPRODUCE_ZAU.md",
+      "blob": "96c352ed32b058d47b6395acce16a310d49a8cd2",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/build_p010_receipts.py",
+      "blob": "2cab461286498c78e7fba882141b00dc3f777d6f",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/check_latency_validation.py",
+      "blob": "d101092a1d7be06b63ff5ffca0912f7b354a2fdf",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/comparison_baseline.py",
+      "blob": "34b6437d65ac6dad7b298b8f0ba91b4dc189dabd",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/comparison_evaluator.py",
+      "blob": "3dda11275f87237b507d838e186943ef3d5966f5",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/comparison_reference.py",
+      "blob": "9f5e37b8973c791a5da77f211047d27afd401c3c",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/generate_oscal_control_map.py",
+      "blob": "7f9cefc7e82ac89c1d0154923c206f013697e2f2",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/j2_portability.py",
+      "blob": "d15b28ffdf4951ae1c6b0dc5acf38ff8f697eb99",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/migration_evidence.py",
+      "blob": "d9d54c9696005fd9475388804abc192b20879519",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/motion_study.py",
+      "blob": "414fb6a76f0b9722b0eb7417a1ded0a5ebe8274d",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-ca/examples/nas_diag.rs",
+      "blob": "74c6ad809f8b7519671f5ae0b37675afb4bf391a",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-ca/examples/nas_hour.rs",
+      "blob": "adfe38f80a8552cf2db5de0488eedd4d18f02c5d",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-ca/tests/nas_hour.rs",
+      "blob": "14ae4ecd4bf6e657e038a7e6cc5027baad728f99",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-core-release-stage.py",
+      "blob": "4cc1af6656d23a8253f0e3458dbf1ad965cfaebe",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-demo-scenario-prep/Cargo.toml",
+      "blob": "ea5f1f13cccd3453e5fce6a99d11bc2b8b9de26e",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-demo-scenario-prep/README.md",
+      "blob": "17cd78e185f524be84e312a992b6e3617a0874a4",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-demo-scenario-prep/src/main.rs",
+      "blob": "1892275891a29b1915d2536a960e7761fbdbe408",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-encounter/a3_rate_join.py",
+      "blob": "1ab1f92ad69aad869452074c495edaf648de3df5",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-encounter/src/main.rs",
+      "blob": "b2259f6d37a66fc8dd35b620c6fe9c59ad4c0070",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-encounter/tests/sealed.rs",
+      "blob": "060fc6e2f7c74fa9ce60fbd06007c50a5e87c950",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-encounter/tests/shell.rs",
+      "blob": "5733e02d2d5bf16ea37ba297f47d9eb866bcd113",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-encounter/tests/test_a3_rate_join.py",
+      "blob": "37a0c5043654e78510724ff9a5613386e5872931",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-feed-gaps/Cargo.toml",
+      "blob": "27237fd961b29fa2b7642b4eae86f8d9c0a2ed42",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-feed-gaps/README.md",
+      "blob": "5e41a5fb07d6bab4ad69a005fa1349c3aa7f6da9",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-feed-gaps/src/core/clip.rs",
+      "blob": "c6057a213246b07c0d02d2cbff296eae33c86063",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-feed-gaps/src/core/exclude.rs",
+      "blob": "ba3ad42b8b82d8b437772f9ab4f2cafbd8e7bc5b",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-feed-gaps/src/core/gaps.rs",
+      "blob": "fb2e53fb5f270d8e884498d4efcf94a2eb6dbb8f",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-feed-gaps/src/core/mod.rs",
+      "blob": "0fc087d52c42f09d210f69d266d7b0ffe4e08092",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-feed-gaps/src/core/report.rs",
+      "blob": "210ae866001d6a585cb152e641d09765fb1ecd35",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-feed-gaps/src/core/timefmt.rs",
+      "blob": "438add30bc19fe8215021696daccb9d93c9731da",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-feed-gaps/src/lib.rs",
+      "blob": "3a065e7dda5c4a33175bcbe4fd1fd539f474b280",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-feed-gaps/src/main.rs",
+      "blob": "1003c014314a474b5e1105c3e7574fd39efcfefb",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-feed-gaps/src/shell/args.rs",
+      "blob": "19814f34899f6145e8a423d46744ee1f2fca9d6e",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-feed-gaps/src/shell/mod.rs",
+      "blob": "5f247411daa470fcdaf48c63b41fb1b0be7cc8c5",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-feed-gaps/src/shell/read.rs",
+      "blob": "f358146c8e584281277c26168e10a07e94c01a60",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-feed-gaps/src/shell/run.rs",
+      "blob": "45d27884f7c855e09de9ff1cb1873653608b353c",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-feed-gaps/tests/gaps.rs",
+      "blob": "fc54d39cd2f5f8d8eca7245bb043884214363fb2",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-legacy-traj/examples/arrival_slice.rs",
+      "blob": "38d9e4df49b894d3c40563c7707ae9e22ca278ce",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-legacy-traj/src/main.rs",
+      "blob": "20492cb0dcb4c50ffefb456a59cee99d0fb38c3e",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-legacy-traj/tests/shell.rs",
+      "blob": "1f11b37be04cbf237ae2ff64af486664f3b12ac2",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-math-ref/gen_consts.py",
+      "blob": "d0201acc8354f5e6718f49781a6939264bd14ee8",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-math-ref/gen_hard_cw.py",
+      "blob": "105b22d3b5eef4b7f9275a48be59f3632be4e249",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-math-ref/gen_ref.py",
+      "blob": "50a39ca7375e8e7037d8135e3ae4320c07e9d3dc",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-msaw/examples/zip_extract_all.rs",
+      "blob": "7b5e9af9044016f7e44493b2620bc7bd692dae74",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-observer/README.md",
+      "blob": "8e3c85fdb0670c74e214e67e32dc15953b9d9c29",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-observer/check-disk.py",
+      "blob": "42ea4857dd14bcc25d745b9cd3d18d0ac4dee592",
+      "mode": "100755"
+    },
+    {
+      "path": "tools/oa-observer/collect-one.sh",
+      "blob": "e1d1aa279944ee8685168e193b08dd6c98746fcc",
+      "mode": "100755"
+    },
+    {
+      "path": "tools/oa-observer/install-user.sh",
+      "blob": "fc2f3da8efdc2d586611155d68193f7fd161013c",
+      "mode": "100755"
+    },
+    {
+      "path": "tools/oa-observer/oaf_observer.py",
+      "blob": "e4dbfc1c1e881adc18f93b65376615666fbf1df6",
+      "mode": "100755"
+    },
+    {
+      "path": "tools/oa-observer/prepare-transfer-bundle.py",
+      "blob": "5a62c80ee973a66d660e698f12cae5cc8c2b5412",
+      "mode": "100755"
+    },
+    {
+      "path": "tools/oa-observer/run-observer.sh",
+      "blob": "3d86d436d75682a106c05e2d276d4d4ce2f859a6",
+      "mode": "100755"
+    },
+    {
+      "path": "tools/oa-observer/storage-budget.env.example",
+      "blob": "7f777464df5a2c4a6bafd644ecd3e1ee293d7ca5",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-observer/systemd/user/openatca-collector@.service",
+      "blob": "d7e6501bc7678bfe2e35b543344d69d47aa3e25c",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-observer/systemd/user/openatca-observer.service",
+      "blob": "236a7208662113391447c70b4766d1bdf23f003b",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-observer/tests/test_oaf_observer.py",
+      "blob": "85ef11ed804f3882533d7cdb3da01c695aae594c",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-observer/tests/test_prepare_transfer_bundle.py",
+      "blob": "620076d17d99643c95a3ec7a187cd1cda4a7ff5a",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-perf/examples/diag.rs",
+      "blob": "16f2a7ade38406fa9d148020398df312a9b6cc1e",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-regional-session/src/bin/regional-m4-h2-full-day.rs",
+      "blob": "998e7aa24943c5dc63e7e9ed2df5870fad729336",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-regional-session/src/migration_full_day.rs",
+      "blob": "33f13e81ec9bf9eb6c8288f55ada652873719845",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-regional-session/src/migration_full_day_runner.rs",
+      "blob": "5e688d03562354523c517be0e649219e50bbca61",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-sector-reconstruct/Cargo.toml",
+      "blob": "5ce3dc42a58fc92172981876eeb475cb3b7a1732",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-sector-reconstruct/src/main.rs",
+      "blob": "1bae596dcef2e468f381c643f141b4bcdbd9395b",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-shadow/Cargo.toml",
+      "blob": "742bad25def48d2ca4055fb3089abf4f7a79a507",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-shadow/README.md",
+      "blob": "4b79cecab7fac29e2163532985cc857333080429",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-shadow/src/args.rs",
+      "blob": "c73db82f74f2a308868060a7cef1c119aca1d8b3",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-shadow/src/compare.rs",
+      "blob": "f4e78240b4f41885d78f04cfcb9ad8bc20e42920",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-shadow/src/geo.rs",
+      "blob": "d69f92e6535d71ac59ca116dde992d2809fec87e",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-shadow/src/guard.rs",
+      "blob": "e60e06b3af2355459ead0ff1a45548f64b17b81d",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-shadow/src/lib.rs",
+      "blob": "faa268c512e0fa65f22db7aa7baca34e4fd3a933",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-shadow/src/main.rs",
+      "blob": "b028aa95086b9279122f6e891b8f20e091567455",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-shadow/src/model.rs",
+      "blob": "90e93898831cf0437b86d1c81ec2313f160bc78e",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-shadow/src/pairing.rs",
+      "blob": "a24aadf826126cebcbb16da1a68902c59748ec79",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-shadow/src/report.rs",
+      "blob": "ff7b7fca923e0000fabd85f10a4bc93f2bc3282c",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-shadow/src/run.rs",
+      "blob": "920f4c2418950a015612455a1a54acd6fae8a3d7",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-shadow/src/screen.rs",
+      "blob": "3a8b70ce4046a9abf765c8021aee0923abcb55e9",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-shadow/src/thresholds.rs",
+      "blob": "6dd84b288fbc9dd6fe7c80482224c11a14d3dd7e",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-shadow/src/window.rs",
+      "blob": "00a333ddfcbd30414db365a9e6325c55092b33f9",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-shadow/tests/common/mod.rs",
+      "blob": "bb1d2c924159e9ad4f03fc039362f3a0a95ccc73",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-shadow/tests/pairing.rs",
+      "blob": "3ff99c4acd0fbe4ac7f053b4b2c47f5f1c880609",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-shadow/tests/position.rs",
+      "blob": "f79c1420d0b4326400dc2b6f913a3368d92c7c85",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-shadow/tests/report.rs",
+      "blob": "d5ce3d160443a0b91fbcba45e4139f40d765bc34",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-shadow/tests/screen.rs",
+      "blob": "518a98782583c609752a74caabb4ed83ec3ee883",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-shadow/tests/sealed.rs",
+      "blob": "085ca907526430813485da09907402dda6bca2cf",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-stdds-census/Cargo.toml",
+      "blob": "4d89114bce95fcf1e9dc840dbe2d43cdff094411",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-stdds-census/README.md",
+      "blob": "103201aae77dfb3cac10dafc7bf748b98c30b738",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-stdds-census/src/census.rs",
+      "blob": "e925629d84f5323951eb636be15ea7163afe41ed",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-stdds-census/src/dist.rs",
+      "blob": "9194037db278d5d2d05ccf49e121c15dfa1ffa0a",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-stdds-census/src/guard.rs",
+      "blob": "a3244c6c6a95b29877fbea6d9794c089d31a3c8c",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-stdds-census/src/hist.rs",
+      "blob": "93b5089765bbe3f91bb194585dd4716473d4d129",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-stdds-census/src/lib.rs",
+      "blob": "7fa7929566ff0283e603106329d7a50dbd197159",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-stdds-census/src/main.rs",
+      "blob": "0f3980a409531cd8dd91614ef218e2eb19187719",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-stdds-census/src/read.rs",
+      "blob": "f71540bd3d7c69219391adc536e9cf90a3859153",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-stdds-census/src/report.rs",
+      "blob": "84c5a2626a806981810138763ab3439923e24ce4",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-stdds-census/src/xcheck.rs",
+      "blob": "06065f8aaf1b1a5ae750bff435bd46cc200c2334",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-stdds-census/src/xcres.rs",
+      "blob": "691f01137b4060de0b194d330342e3f37463d9d3",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-stdds-census/tests/guard_exit.rs",
+      "blob": "255f6f0d7db8fba288343035bb712da60ec69bdc",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-stdds-census/tests/wiring.rs",
+      "blob": "3c34f600fa43e0de2a824fa423c993bbfb1f08be",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-stdds-ref/Cargo.toml",
+      "blob": "fc2b34a2efc702121b967ea2be85eb8e0a427c3a",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-stdds-ref/README.md",
+      "blob": "c0857689d3e7fba1c0d0f04c055a4e617bf5b451",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-stdds-ref/capture_adsb_lol.py",
+      "blob": "3a289870165faa3cee3f5237f83c241a1085ec3c",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-stdds-ref/plan_run.py",
+      "blob": "36ae392b62804a2122bd345478ed442e592af5dd",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-stdds-ref/src/engine.rs",
+      "blob": "3f535480c87a79d8cc330a86a1984ece7b29c2dd",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-stdds-ref/src/guard.rs",
+      "blob": "8f237ef86a15c2a08199eba8fdba12dd83f1cca2",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-stdds-ref/src/lib.rs",
+      "blob": "5fcc0a5e380bd92b4d414de28597c00e4f1d5d5b",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-stdds-ref/src/load.rs",
+      "blob": "ffe9a51ad0136aa68b6775e6f2690fb6b8189d9d",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-stdds-ref/src/main.rs",
+      "blob": "0feb00e8d91ec51063e4fc941204b49a44e7517e",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-stdds-ref/src/model.rs",
+      "blob": "b0c3b8be8c82f18c5e8a0479cbc136a205391e54",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-stdds-ref/src/publish.rs",
+      "blob": "069f424ffe8d27fc7921f6c21d23bef668fe05a4",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-stdds-ref/src/report.rs",
+      "blob": "52d5e370739f9bfa8a605a95e74b6c3e72f67637",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-stdds-ref/src/run.rs",
+      "blob": "d3474afbcbed471a301875b4a451b0cd6a46ddf0",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-stdds-ref/src/selection.rs",
+      "blob": "ebbeeb66f59f1120d1b93e3da3694b1ff6c7fb01",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-stdds-ref/src/sources.rs",
+      "blob": "46893de384221573437b561d5c72ced25d2372d3",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-stdds-ref/tests/scoring.rs",
+      "blob": "6a3ec33260017f905607bf55728a97f8a42707d8",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/p002_build.sh",
+      "blob": "59ca478533f1e5f5cf8ff3d971356fe1f826a999",
+      "mode": "100755"
+    },
+    {
+      "path": "tools/prepare_rust_proof_controls.py",
+      "blob": "617c14907751ccdea099ca919e8e10f3071cc8a0",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/replay_clean_env.sh",
+      "blob": "1ba04122e70c86e88d97570df22cae8cf36be99c",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/replay_compare.sh",
+      "blob": "b29fef3276009c06cfa3b54891827e36aa42e300",
+      "mode": "100755"
+    },
+    {
+      "path": "tools/replay_compare_overlay.patch",
+      "blob": "a6e31e3d41b82eb3a697a490d52f60f2404f1b2f",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/replay_overlay_apply.sh",
+      "blob": "60fe5bca332eac385abbef3cd381a47daa64fd94",
+      "mode": "100755"
+    },
+    {
+      "path": "tools/repro_package_io.py",
+      "blob": "af350f9d1e18c7ce4d83b20db202bb543d3a3da8",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/repro_zau_args.py",
+      "blob": "db7d1b50334405bb834c8044f41c88b86c1edbbf",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/reproduce_p010.py",
+      "blob": "d0712f941dfeeb1abd4b5a17e805631ac3b7446b",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/reproduce_zau.sh",
+      "blob": "1ac12d02b3886701d5663179f7032061a5cbece7",
+      "mode": "100755"
+    },
+    {
+      "path": "tools/run_comparison.py",
+      "blob": "0af89ee09f7ad58ad8814b9ff187e2493973b155",
+      "mode": "100755"
+    },
+    {
+      "path": "tools/run_m3_synthetic_drill.py",
+      "blob": "f827ed5c75e240732eb38ea4d806fad4abbf12fd",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/test_adsb_snapshot_capture.py",
+      "blob": "83f805b877fb4f81811536c2444d748a50525661",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/test_build_p010_receipts.py",
+      "blob": "9370385c94fcf8c9b8a98ee6dbce4438586b589a",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/test_comparison_evaluator.py",
+      "blob": "e726bfd93808ab5de172bcf3326848b52c672f14",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/test_comparison_protocol.py",
+      "blob": "9db93f4113e8a30b5cae757c7cbe4b706bced692",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/test_comparison_reference.py",
+      "blob": "92be575f44997ada863c383272dd530a3650c981",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/test_generate_oscal_control_map.py",
+      "blob": "388a1a7ad5058d6b36cf4d61d056635907137c65",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/test_j2_portability.py",
+      "blob": "2e772b8f47f1658a4aacf054dc6290cefbf14bd5",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/test_latency_validation.py",
+      "blob": "9b838a1017cd945c71868c1c48257cb1d827bf9b",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/test_m3_synthetic_drill.py",
+      "blob": "dbbdd11fc383873592bfe0d28a1f3652b582dd9c",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/test_migration_evidence.py",
+      "blob": "39e42b13eb2e304832fa4eed3475f8ec92252f29",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/test_motion_study.py",
+      "blob": "1239125bee26c6d99319f1a8165237d7bb6ed1bf",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/test_oa_core_release_stage.py",
+      "blob": "07bffb893de9da90105e22850132eb2edf8c0bb3",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/test_plan_run.py",
+      "blob": "4791da24a7aae1f8f60cfa00465689e64d362cf2",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/test_prepare_rust_proof_controls.py",
+      "blob": "030ba89748d82a390b78154e603cbcbe4dc43aec",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/test_replay_compare.py",
+      "blob": "55e897f94497317895b2044244c3f5f631e4f04f",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/test_repro_package_io.py",
+      "blob": "a0fdef456ce6fde7c9bc4ef9eb12956bf8cc4b79",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/test_reproduce_p010.py",
+      "blob": "c67dee262f51b624831f639a26271e8e518612fe",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/test_reproduce_zau.py",
+      "blob": "f603e339c5237e3eecd65f489291c2b6fb0ba5ea",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/test_run_comparison.py",
+      "blob": "94ae8ebcd4de87a2a71426378a7e39a2b6f43a9b",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/test_sealed_guard.py",
+      "blob": "6a134d35e1ba97d70445060d10027c5e4c32e8a7",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/test_track_set_score.py",
+      "blob": "021f68b5d2a6b151e7584cc70a7355954546a869",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/test_tracker_tail.py",
+      "blob": "4b5ae2a66708041d24eec304e8becfca565396af",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/test_turn_onset.py",
+      "blob": "b73ea751d6fb7aee04210afe9fa8cd9bb7fd6c18",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/testdata/p002.txt",
+      "blob": "0783e4a2c12852e03ad71c138003364ac62f00df",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/testdata/tracker_tail_synthetic.csv",
+      "blob": "f66b4cc4a143fddb1b052683b3452238d1275e7b",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/track_set_score.py",
+      "blob": "eec0fb2dc4672c01baaf22c66ce25c8b13962536",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/tracker_tail.py",
+      "blob": "664ae768054ed45af6ad1adb3cfc03f5a9f1e374",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/turn_onset.py",
+      "blob": "b6a76239c8f8c78727407e9cf21b5270b89e3a5d",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/zau_manifest.sh",
+      "blob": "a0f0c492728aee92e88052d3cece0f2be507769e",
+      "mode": "100755"
+    },
+    {
+      "path": "validation/a3-rates-20261119-v1.json",
+      "blob": "829b09f1627dbfa34a2a76dfd0d13a399244c06e",
+      "mode": "100644"
+    },
+    {
+      "path": "validation/comparison-protocol-v1.json",
+      "blob": "63a18464ccdba140ec832f1ba4ed92963e400b2f",
+      "mode": "100644"
+    },
+    {
+      "path": "validation/latency-v1.json",
+      "blob": "996dd94f5bb55667dccfeaa9eb6ba74fc3107457",
+      "mode": "100644"
+    },
+    {
+      "path": "validation/motion-study-v1.json",
+      "blob": "69530c108546eab5dd3d50db9ebfbc4abc7de28a",
+      "mode": "100644"
+    },
+    {
+      "path": "validation/network-stress-10240-v1.json",
+      "blob": "846f3d125233a2f5d75c5c384b531344dd6c666a",
+      "mode": "100644"
+    },
+    {
+      "path": "validation/oa-creusot-check/.gitignore",
+      "blob": "b8ae2dc091757e850205221fca01f551b57cbc8c",
+      "mode": "100644"
+    },
+    {
+      "path": "validation/oa-creusot-check/Cargo.lock",
+      "blob": "6759a3daae4bd8eed850ff6d4a4e386508e650a1",
+      "mode": "100644"
+    },
+    {
+      "path": "validation/oa-creusot-check/Cargo.toml",
+      "blob": "de1581543bfc0bfdc4caa1ba6de9c32694be0d25",
+      "mode": "100644"
+    },
+    {
+      "path": "validation/oa-creusot-check/README.md",
+      "blob": "ad73a06bc810b4787757a8a5282fba8c54dc72ad",
+      "mode": "100644"
+    },
+    {
+      "path": "validation/oa-creusot-check/rust-toolchain.toml",
+      "blob": "21b52a5ddf3fe7ff52297e0eaad9a5f768f17439",
+      "mode": "100644"
+    },
+    {
+      "path": "validation/oa-creusot-check/src/lib.rs",
+      "blob": "dc9ca9b97a04130d3f321ce6427c7f0bd5f8bcd3",
+      "mode": "100644"
+    },
+    {
+      "path": "validation/oa-creusot-check/why3find.json",
+      "blob": "f4b3620ce7a633814a4fce101aa7bc37c0d1e187",
+      "mode": "100644"
+    },
+    {
+      "path": "validation/portability-drill-v1.json",
+      "blob": "d708bcb455185cfb3e05db4b7e72d2e96e4c81cc",
+      "mode": "100644"
+    },
+    {
+      "path": "validation/rust-proof-status.json",
+      "blob": "c40270fb9465e0977411aa4df4ed3dd3bd6cada9",
+      "mode": "100644"
+    }
+  ]
+}

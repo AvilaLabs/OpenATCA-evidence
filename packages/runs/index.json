@@ -1,0 +1,284 @@
+{
+  "schema": "openatca.evidence-run-discovery.v1",
+  "accepted_source_commit": "64c44e714bc47bdeb956e671d7e15aa4f06edfde",
+  "compatibility_overlay_index": {
+    "path": "overlays/index.json",
+    "sha256": "af3be40fce85a892c1d75bbbe7d1c0d58a4ff37daa705cd0dd04aef98e7871d6",
+    "count": 11
+  },
+  "run_package_count": 34,
+  "packages": [
+    {
+      "package_id": "a3-encounter",
+      "title": "A3 rate join and M5 encounter evaluation",
+      "label": "EXACT-SOURCE HISTORICAL",
+      "status": "source-covered; run unqualified unless all required input bindings are verified",
+      "manifest_path": "packages/runs/a3-encounter/manifest.json",
+      "manifest_sha256": "9796b9c9eccee0c594fe3949c41c600f0b1b93952cbb28b7b2e4fa8eeab3f2f8"
+    },
+    {
+      "package_id": "comparison-benchmark",
+      "title": "Frozen kinematic comparison protocol and evaluators",
+      "label": "EXACT-SOURCE HISTORICAL",
+      "status": "source-covered; run unqualified unless all required input bindings are verified",
+      "manifest_path": "packages/runs/comparison-benchmark/manifest.json",
+      "manifest_sha256": "84a579294760f46afdd4e85838ca19412aec724fe7dcea559060ae86f54b6ef3"
+    },
+    {
+      "package_id": "core-01-staging",
+      "title": "CORE 0.1 source, coefficient and fixture staging",
+      "label": "EXACT-SOURCE HISTORICAL",
+      "status": "source-covered; run unqualified unless all required input bindings are verified",
+      "manifest_path": "packages/runs/core-01-staging/manifest.json",
+      "manifest_sha256": "03e0b39f6394f3ae2055be63a496e68c3b09c6258cd8624d570fa353eec37376"
+    },
+    {
+      "package_id": "f2-preview",
+      "title": "ORD F2 synthetic preview preparation and host",
+      "label": "EXACT-SOURCE HISTORICAL",
+      "status": "public input file hashes recorded; run unqualified pending route selection and artifact/result bindings",
+      "manifest_path": "packages/runs/f2-preview/manifest.json",
+      "manifest_sha256": "191a37a3dfd512ae78a5c66970a52f05b68cac4804e22b2b750760d4529bf64c"
+    },
+    {
+      "package_id": "feed-gaps",
+      "title": "P-006/P-007 scored-day feed-gap admission",
+      "label": "EXACT-SOURCE HISTORICAL",
+      "status": "source-covered; run unqualified unless all required input bindings are verified",
+      "manifest_path": "packages/runs/feed-gaps/manifest.json",
+      "manifest_sha256": "ed16e417be8fccbe974ffb9c3bf68fe2384c49beec35f9dd00581d9cc30344a5"
+    },
+    {
+      "package_id": "fixm-survey",
+      "title": "Historical FIXM survey and truth diagnostics",
+      "label": "EXACT-SOURCE HISTORICAL",
+      "status": "source-covered; run unqualified unless all required input bindings are verified",
+      "manifest_path": "packages/runs/fixm-survey/manifest.json",
+      "manifest_sha256": "8b99894b1ef28658ea69562d7bd367aa6c50b9fba94b17072d7d6b9b22e6a3c7"
+    },
+    {
+      "package_id": "format-j2",
+      "title": "J2 format reference readers and portability evidence",
+      "label": "EXACT-SOURCE HISTORICAL",
+      "status": "source-covered; run unqualified unless all required input bindings are verified",
+      "manifest_path": "packages/runs/format-j2/manifest.json",
+      "manifest_sha256": "7fbff5c634e1d78d5c25aaa055669850bf909383af1a460e270e12dd3304eea2"
+    },
+    {
+      "package_id": "h2-sector",
+      "title": "M4/H2 full-day and sector reconstruction",
+      "label": "EXACT-SOURCE HISTORICAL",
+      "status": "source-covered; run unqualified unless all required input bindings are verified",
+      "manifest_path": "packages/runs/h2-sector/manifest.json",
+      "manifest_sha256": "3677ff163d804321233917edf187cb55c9f995a8746881cd97bd1449f342b013"
+    },
+    {
+      "package_id": "latency-study",
+      "title": "Pinned latency aggregate verification",
+      "label": "EXACT-SOURCE HISTORICAL",
+      "status": "source-covered; run unqualified unless all required input bindings are verified",
+      "manifest_path": "packages/runs/latency-study/manifest.json",
+      "manifest_sha256": "f68c1007880ae4af6eecc6832168a5a847908311f124935013b168ac0eec9cb1"
+    },
+    {
+      "package_id": "legacy-trajectory",
+      "title": "Legacy arrival trajectory study",
+      "label": "EXACT-SOURCE HISTORICAL",
+      "status": "source-covered; run unqualified unless all required input bindings are verified",
+      "manifest_path": "packages/runs/legacy-trajectory/manifest.json",
+      "manifest_sha256": "ad0ac9f65796abcd90d9e3ef7997a09b1eca5a71a6a735db46acd7f922aab8de"
+    },
+    {
+      "package_id": "m3-selector",
+      "title": "M3 synthetic selector evidence drill",
+      "label": "EXACT-SOURCE HISTORICAL",
+      "status": "source-covered; run unqualified unless all required input bindings are verified",
+      "manifest_path": "packages/runs/m3-selector/manifest.json",
+      "manifest_sha256": "e8f68e4a03eb22642db0babe37ec20a1d9609c70a3e3691d568a6ee2e4f8f0bf"
+    },
+    {
+      "package_id": "m6-migration",
+      "title": "M6/H3 migration evidence bundle",
+      "label": "EXACT-SOURCE HISTORICAL",
+      "status": "source-covered; run unqualified unless all required input bindings are verified",
+      "manifest_path": "packages/runs/m6-migration/manifest.json",
+      "manifest_sha256": "8a5c19746b2ff9c07b2438b95b3b692ce704ee1eb95702f90c296ac7fc368261"
+    },
+    {
+      "package_id": "m9-hourly",
+      "title": "M9 national-hour and NAS diagnostic study",
+      "label": "EXACT-SOURCE HISTORICAL",
+      "status": "source-covered; run unqualified unless all required input bindings are verified",
+      "manifest_path": "packages/runs/m9-hourly/manifest.json",
+      "manifest_sha256": "3a0ba79ceb17a224a6fc3ac7b3e0c967c3744695a782dd1d9da204f3788f26be"
+    },
+    {
+      "package_id": "math-reference",
+      "title": "Reference and hard-case math vectors",
+      "label": "EXACT-SOURCE HISTORICAL",
+      "status": "source-covered; run unqualified unless all required input bindings are verified",
+      "manifest_path": "packages/runs/math-reference/manifest.json",
+      "manifest_sha256": "f51f008f023a8626258b3210f36f255b6d56dffa1f3402ba1252797cf6324905"
+    },
+    {
+      "package_id": "motion-study",
+      "title": "Frozen motion study",
+      "label": "EXACT-SOURCE HISTORICAL",
+      "status": "source-covered; run unqualified unless all required input bindings are verified",
+      "manifest_path": "packages/runs/motion-study/manifest.json",
+      "manifest_sha256": "8c10c33cf0c0c62ba1e60b498d699a69e170aa9ebebd43ff49d2ec85a5bb7790"
+    },
+    {
+      "package_id": "mva-survey",
+      "title": "MVA clearance survey diagnostics",
+      "label": "EXACT-SOURCE HISTORICAL",
+      "status": "source-covered; run unqualified unless all required input bindings are verified",
+      "manifest_path": "packages/runs/mva-survey/manifest.json",
+      "manifest_sha256": "f8026892e1ce0a343a2bee5685ed9d9f5dbfc095f8b2b2b7c1b5b125c831286f"
+    },
+    {
+      "package_id": "oscal-high",
+      "title": "Pinned NIST HIGH control inventory",
+      "label": "EXACT-SOURCE HISTORICAL",
+      "status": "source-covered; run unqualified unless all required input bindings are verified",
+      "manifest_path": "packages/runs/oscal-high/manifest.json",
+      "manifest_sha256": "c5eefa6dc748c85480c691f1edf9c1a19e27d5a1bfb3b68df032b63ee2da0026"
+    },
+    {
+      "package_id": "p002-zau",
+      "title": "P-002/ZAU comparison, scoring and attribution",
+      "label": "EXACT-SOURCE HISTORICAL",
+      "status": "source-covered; run unqualified unless all required input bindings are verified",
+      "manifest_path": "packages/runs/p002-zau/manifest.json",
+      "manifest_sha256": "3f70f2e258d3835a6ca4f94901024ca684a32f892ba266b8786127c25b9f0936"
+    },
+    {
+      "package_id": "p010-observer",
+      "title": "P-010 observer, capture and public-window build evidence",
+      "label": "EXACT-SOURCE HISTORICAL",
+      "status": "source-covered; run unqualified unless all required input bindings are verified",
+      "manifest_path": "packages/runs/p010-observer/manifest.json",
+      "manifest_sha256": "d7fda74fda402bb50a6e6eb3f9e536385612f70df38c427abed1240f8d48e702"
+    },
+    {
+      "package_id": "performance-probes",
+      "title": "Standalone engine, flight and math timing probes",
+      "label": "EXACT-SOURCE HISTORICAL",
+      "status": "source-covered; run unqualified unless all required input bindings are verified",
+      "manifest_path": "packages/runs/performance-probes/manifest.json",
+      "manifest_sha256": "4653089f9ace33e215f1d6b5bce78c7a114ad0dd14fab0b08d61f897932e787f"
+    },
+    {
+      "package_id": "proof-controls",
+      "title": "Rust proof negative-control provisioning and historical status",
+      "label": "EXACT-SOURCE HISTORICAL",
+      "status": "source-covered; run unqualified unless all required input bindings are verified",
+      "manifest_path": "packages/runs/proof-controls/manifest.json",
+      "manifest_sha256": "414685f40242b501f67f6918e335d4dbfa81e56a8a713390dba3a57068919579"
+    },
+    {
+      "package_id": "radar-performance",
+      "title": "Recorded radar timing study",
+      "label": "EXACT-SOURCE HISTORICAL",
+      "status": "source-covered; run unqualified unless all required input bindings are verified",
+      "manifest_path": "packages/runs/radar-performance/manifest.json",
+      "manifest_sha256": "d47c85a5fe5c071edcc8ba24b0e31b7b796c6399e56f93f93bc633a151594b55"
+    },
+    {
+      "package_id": "scope-exhibit",
+      "title": "Standalone PPM scope exhibit",
+      "label": "EXACT-SOURCE HISTORICAL",
+      "status": "source-covered; run unqualified unless all required input bindings are verified",
+      "manifest_path": "packages/runs/scope-exhibit/manifest.json",
+      "manifest_sha256": "b6393defb2ac8914af707b8578565b69c1be6a7f9b65280848c221bf8d8bfa02"
+    },
+    {
+      "package_id": "sector-memory",
+      "title": "MSAW ZIP extraction memory measurement",
+      "label": "EXACT-SOURCE HISTORICAL",
+      "status": "source-covered; run unqualified unless all required input bindings are verified",
+      "manifest_path": "packages/runs/sector-memory/manifest.json",
+      "manifest_sha256": "72d441f706726ed7a3d9cba02fc6715543f85737f9143dfe7b7790c9d2298dd5"
+    },
+    {
+      "package_id": "shadow-comparison",
+      "title": "Offline ERAM and tracker comparison",
+      "label": "EXACT-SOURCE HISTORICAL",
+      "status": "source-covered; run unqualified unless all required input bindings are verified",
+      "manifest_path": "packages/runs/shadow-comparison/manifest.json",
+      "manifest_sha256": "71116d94f3e1ad15951942ed47ea854e120cfdeca3822d69861528f3ef21b392"
+    },
+    {
+      "package_id": "stdds-census",
+      "title": "Dated STDDS and surface census",
+      "label": "EXACT-SOURCE HISTORICAL",
+      "status": "source-covered; run unqualified unless all required input bindings are verified",
+      "manifest_path": "packages/runs/stdds-census/manifest.json",
+      "manifest_sha256": "72067914f575aa1096d53b494c142b0722653cde1e74c7dc84ba355b284daf5d"
+    },
+    {
+      "package_id": "stdds-reference",
+      "title": "STARS/STDDS reference capture and comparison",
+      "label": "EXACT-SOURCE HISTORICAL",
+      "status": "source-covered; run unqualified unless all required input bindings are verified",
+      "manifest_path": "packages/runs/stdds-reference/manifest.json",
+      "manifest_sha256": "383dbeb88cec543b9f54fee1a29cde1ad62fd2db479627286b6d5d6ab164a03c"
+    },
+    {
+      "package_id": "tla-experiments",
+      "title": "Bounded TLA recovery and rollout experiments",
+      "label": "EXACT-SOURCE HISTORICAL",
+      "status": "source-covered; run unqualified unless all required input bindings are verified",
+      "manifest_path": "packages/runs/tla-experiments/manifest.json",
+      "manifest_sha256": "cd4f6f05d70c8d21f6961a6a186d756c19bfeb3735fe35b6d5e109204e62d990"
+    },
+    {
+      "package_id": "truth-diagnostics",
+      "title": "Historical truth coverage and seal diagnostics",
+      "label": "EXACT-SOURCE HISTORICAL",
+      "status": "source-covered; run unqualified unless all required input bindings are verified",
+      "manifest_path": "packages/runs/truth-diagnostics/manifest.json",
+      "manifest_sha256": "d4e2bf9b9c7c4cd9a502a007307c3fc8831c8cd0065ac44b540d6e9b11ceaf0a"
+    },
+    {
+      "package_id": "turn-scoring",
+      "title": "Turn, velocity and prediction trace evidence",
+      "label": "EXACT-SOURCE HISTORICAL",
+      "status": "source-covered; run unqualified unless all required input bindings are verified",
+      "manifest_path": "packages/runs/turn-scoring/manifest.json",
+      "manifest_sha256": "8f6ef9edc72abb9a11059da5262742cad8fceaf4b0e004063f504d91d52e9947"
+    },
+    {
+      "package_id": "weather-census",
+      "title": "Offline weather archive census",
+      "label": "EXACT-SOURCE HISTORICAL",
+      "status": "source-covered; run unqualified unless all required input bindings are verified",
+      "manifest_path": "packages/runs/weather-census/manifest.json",
+      "manifest_sha256": "e3265bce1da1b14d3d423ab7d9e105cddc4ac9e02146cf907ba57f6ee35992a7"
+    },
+    {
+      "package_id": "wind-diagnostic",
+      "title": "Manual wind and ADS-B diagnostic",
+      "label": "EXACT-SOURCE HISTORICAL",
+      "status": "source-covered; run unqualified unless all required input bindings are verified",
+      "manifest_path": "packages/runs/wind-diagnostic/manifest.json",
+      "manifest_sha256": "c3ec613e12312723134b86734b0e4c88a6c49d0212cc0d6d881fbee1dfe2d326"
+    },
+    {
+      "package_id": "zau-snapshot",
+      "title": "Private ZAU snapshot-to-OAF adapter",
+      "label": "EXACT-SOURCE HISTORICAL",
+      "status": "source-covered; run unqualified unless all required input bindings are verified",
+      "manifest_path": "packages/runs/zau-snapshot/manifest.json",
+      "manifest_sha256": "470c0ebbcf1b53ba9c853f527c202a0d526aa5922ad7fff76a71b8917ae8d8e3"
+    },
+    {
+      "package_id": "zip-fixtures",
+      "title": "ZIP archive fixture regeneration",
+      "label": "EXACT-SOURCE HISTORICAL",
+      "status": "source-covered; generator not run; generated fixture bytes and hashes absent",
+      "manifest_path": "packages/runs/zip-fixtures/manifest.json",
+      "manifest_sha256": "f8ab024d29c850de32c44d1bb1798fabaed95f8db9c8348ddd902a8867a6adef"
+    }
+  ]
+}

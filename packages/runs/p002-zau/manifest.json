@@ -1,0 +1,179 @@
+{
+  "package_id": "p002-zau",
+  "title": "P-002/ZAU comparison, scoring and attribution",
+  "label": "EXACT-SOURCE HISTORICAL",
+  "status": "source-covered; run unqualified unless all required input bindings are verified",
+  "source": {
+    "repository": "AvilaLabs/OpenATCA",
+    "commit": "64c44e714bc47bdeb956e671d7e15aa4f06edfde",
+    "contract_anchor": "tools/REPRODUCE_ZAU.md",
+    "source_files": [
+      {
+        "path": "crates/oa-track-tools/examples/p002.rs",
+        "source_sha256": "43c273aa859d25c20929553a86644619ef99d8607445237b814bbd533faa9a3f",
+        "bytes": 280584,
+        "disposition": "move"
+      },
+      {
+        "path": "tools/p002_build.sh",
+        "source_sha256": "e6f7d1c70718e1ee59d4ba5ebee36ff8eec255ddda065ae89ffb123272aa3a14",
+        "bytes": 1063,
+        "disposition": "move"
+      },
+      {
+        "path": "tools/repro_package_io.py",
+        "source_sha256": "718557a7c3fab40dad96072b36f8128a4fa1e1b374708604d4edda0e9c2d3b66",
+        "bytes": 19077,
+        "disposition": "move"
+      },
+      {
+        "path": "tools/repro_zau_args.py",
+        "source_sha256": "87c28d39404bdc80509e81670d667343b6367cf89b75e7c3d0678a9f8e941b99",
+        "bytes": 2656,
+        "disposition": "move"
+      },
+      {
+        "path": "tools/reproduce_zau.sh",
+        "source_sha256": "64a4bd2f47520c6bd65f0c95d3bceb8672ab18d9a17e4c8570c02ebcd23e2cd5",
+        "bytes": 9161,
+        "disposition": "move"
+      },
+      {
+        "path": "tools/test_repro_package_io.py",
+        "source_sha256": "7710b008a59c6f893bae1a203bad0fa068ce1aff26c546bfbc872ce2ef4e77f1",
+        "bytes": 6954,
+        "disposition": "move"
+      },
+      {
+        "path": "tools/test_reproduce_zau.py",
+        "source_sha256": "adf52a6649ff5b07233f9632204221dcbd39e73ffb135aa80a5e5e090319e81a",
+        "bytes": 14878,
+        "disposition": "move"
+      },
+      {
+        "path": "tools/test_track_set_score.py",
+        "source_sha256": "133a2af0f851ea050aaa788f9a19a4a9981ca31a36a5432664ea04ae336d3719",
+        "bytes": 27849,
+        "disposition": "move"
+      },
+      {
+        "path": "tools/test_tracker_tail.py",
+        "source_sha256": "6e3aa1434809bf9fd0578196dcd0ad766c89de8b8f755a609db98a52cf9b392f",
+        "bytes": 7061,
+        "disposition": "move"
+      },
+      {
+        "path": "tools/track_set_score.py",
+        "source_sha256": "e647745fa30f1c8210edd5402bf4e78fd31590e9c7c71d27a427e06940bb253e",
+        "bytes": 43844,
+        "disposition": "move"
+      },
+      {
+        "path": "tools/tracker_tail.py",
+        "source_sha256": "9c205581df02510941aeea7ae480d45ef6ea2af59cb1151b68616fce3c71efad",
+        "bytes": 21766,
+        "disposition": "move"
+      },
+      {
+        "path": "tools/zau_manifest.sh",
+        "source_sha256": "2966ab346ec8c8ec7696196cae4dbd5297b99b61030f3c95b53b0a786872377e",
+        "bytes": 5166,
+        "disposition": "move"
+      },
+      {
+        "path": "crates/oa-track-tools/tests/sealed_tools.rs",
+        "source_sha256": "d032ab0d3ed055f80edddb95ffa5118177ddb009f37f8fde5879875e3829bae7",
+        "bytes": 6992,
+        "disposition": "companion"
+      },
+      {
+        "path": "tools/REPRODUCE_ZAU.md",
+        "source_sha256": "b30d471d33af4b46d66214a680c4ce35cfbf28811a566bc8313370967b265e92",
+        "bytes": 3144,
+        "disposition": "companion"
+      },
+      {
+        "path": "tools/testdata/p002.txt",
+        "source_sha256": "ae44f8bca391656d3c1e8500f68c64715079117d2634e27e00a7605204bd4518",
+        "bytes": 242,
+        "disposition": "companion"
+      },
+      {
+        "path": "tools/testdata/tracker_tail_synthetic.csv",
+        "source_sha256": "2c1c2d6d198bfc0aa82e409fbe77af2f6f9949b43bde4bbeae88c472248944a4",
+        "bytes": 1072,
+        "disposition": "companion"
+      },
+      {
+        "path": "docs/assurance/accreditation/p002-scorer.md",
+        "source_sha256": "c5e6ca92564001e3c9962cfef3b4c855cf9489eebe7fae01b962f6b034579830",
+        "bytes": 4964,
+        "disposition": "supplemental_move_companion"
+      }
+    ],
+    "mixed_file_ranges": [],
+    "mixed_source_context": [],
+    "manifest_path": "source/64c44e7/manifest.json",
+    "execution_source": "Original public checkout at the pinned commit; apply only separately hashed compatibility overlays listed on source file records to an isolated execution copy.",
+    "execution_mode": "exact-source"
+  },
+  "toolchain_and_recipe": {
+    "toolchain": "Rust 1.89.0 (rustup selected exact toolchain) and Python 3.14.4",
+    "run_command": [
+      "bash",
+      "tools/reproduce_zau.sh",
+      "<DAY>",
+      "<DATA_DIR>",
+      "<OUT_DIR>"
+    ],
+    "required_bindings": [
+      "archive release/tag and each part name/bytes/SHA-256",
+      "ERAM export and sidecar SHA-256",
+      "source commits/clean states",
+      "clip args/digest",
+      "expected p002.txt and samples.csv SHA-256"
+    ],
+    "output_contract": [
+      "p002.txt",
+      "samples.csv",
+      "ledger.txt"
+    ],
+    "tests": [
+      "python3 tools/test_repro_package_io.py",
+      "python3 tools/test_reproduce_zau.py",
+      "cargo +1.89.0 test --locked --offline -p oa-track-tools --example p002"
+    ],
+    "scope_limit": "ERAM inputs and derived reports contain identity-bearing data. They are not included; UNKNOWN source/data bindings block reproduction and scoring claims."
+  },
+  "input_bindings": [
+    {
+      "kind": "run-specific recorded/private inputs",
+      "sha256": "UNKNOWN",
+      "state": "not-qualified until an authorized input owner supplies a verifiable binding"
+    }
+  ],
+  "output_contract": [
+    "p002.txt",
+    "samples.csv",
+    "ledger.txt"
+  ],
+  "tests": [
+    {
+      "command": "python3 tools/test_repro_package_io.py",
+      "result": "not-run; source test files are pinned below"
+    },
+    {
+      "command": "python3 tools/test_reproduce_zau.py",
+      "result": "not-run; source test files are pinned below"
+    },
+    {
+      "command": "cargo +1.89.0 test --locked --offline -p oa-track-tools --example p002",
+      "result": "not-run; source test files are pinned below"
+    }
+  ],
+  "scope_limit": "ERAM inputs and derived reports contain identity-bearing data. They are not included; UNKNOWN source/data bindings block reproduction and scoring claims.",
+  "nonclaims": [
+    "No private or FAA-derived input/output was copied.",
+    "An UNKNOWN input hash blocks execution qualification; it is not replaced by a fabricated digest."
+  ]
+}

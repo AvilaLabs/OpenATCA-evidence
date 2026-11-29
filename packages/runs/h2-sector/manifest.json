@@ -1,0 +1,133 @@
+{
+  "package_id": "h2-sector",
+  "title": "M4/H2 full-day and sector reconstruction",
+  "label": "EXACT-SOURCE HISTORICAL",
+  "status": "source-covered; run unqualified unless all required input bindings are verified",
+  "source": {
+    "repository": "AvilaLabs/OpenATCA",
+    "commit": "64c44e714bc47bdeb956e671d7e15aa4f06edfde",
+    "contract_anchor": "tools/oa-regional-session/src/bin/regional-m4-h2-full-day.rs",
+    "source_files": [
+      {
+        "path": "tools/oa-regional-session/src/bin/regional-m4-h2-full-day.rs",
+        "source_sha256": "14bbebba66c5f3a6e9f1e3a12b4c6b3b08681a2d4b496fd80c20038b8e233c5d",
+        "bytes": 18692,
+        "disposition": "move"
+      },
+      {
+        "path": "tools/oa-sector-reconstruct/src/main.rs",
+        "source_sha256": "b2d5c32d4448ea1872d79d18d4a80176c130e7ded66f5475c8c18b682c5113a8",
+        "bytes": 107027,
+        "disposition": "move"
+      },
+      {
+        "path": "docs/migration/H2_NONINFERIORITY_V4.json",
+        "source_sha256": "3c94862efed6419931d4d227916275900b67bff91fb26bb0a1b03e75cacab482",
+        "bytes": 11529,
+        "disposition": "companion"
+      },
+      {
+        "path": "tools/oa-regional-session/src/migration_full_day.rs",
+        "source_sha256": "21f2cdfa14fa821edb0249a82b814eac23ce79fa33ad2e21a6256345a6ef7994",
+        "bytes": 21931,
+        "disposition": "companion"
+      },
+      {
+        "path": "tools/oa-regional-session/src/migration_full_day_runner.rs",
+        "source_sha256": "f3125ff07d5021608841af1d86853cb3bc60338e18c01a37c0e411d0bf626b1c",
+        "bytes": 36091,
+        "disposition": "companion"
+      },
+      {
+        "path": "tools/oa-sector-reconstruct/Cargo.toml",
+        "source_sha256": "bc684da3bd791c136fc47faa5e05bb4779368eaba20b65a5e648204960643c0f",
+        "bytes": 890,
+        "disposition": "companion"
+      }
+    ],
+    "mixed_file_ranges": [],
+    "mixed_source_context": [],
+    "manifest_path": "source/64c44e7/manifest.json",
+    "execution_source": "Original public checkout at the pinned commit; apply only separately hashed compatibility overlays listed on source file records to an isolated execution copy.",
+    "execution_mode": "exact-source"
+  },
+  "toolchain_and_recipe": {
+    "toolchain": "Rust 1.89.0 (rustup selected exact toolchain)",
+    "run_command": [
+      "regional-m4-h2-full-day",
+      "--adsb",
+      "<recorded-ADSB-stream>",
+      "--sfdps",
+      "<recorded-SFDPS-stream>",
+      "--airspace",
+      "<pinned-airspace>",
+      "--g3",
+      "<verified-G3-artifact>",
+      "--out",
+      "<fresh-private-directory>"
+    ],
+    "secondary_command": [
+      "oa-sector-reconstruct",
+      "(train|check)",
+      "--schema",
+      "H2-OBSERVED-STATE-1",
+      "--partition",
+      "2026-11-15|2026-11-19",
+      "--private-root",
+      "<EVIDENCE_ROOT>",
+      "--input",
+      "<TRACE>",
+      "--out",
+      "<PRIVATE_FILE>",
+      "--model",
+      "<TRAINING_FILE>"
+    ],
+    "required_bindings": [
+      "full-day ADS-B and SFDPS source manifests/hashes",
+      "airspace snapshot hash",
+      "G3 executable/artifact/training/source-revision/binary/policy hashes",
+      "sector trace/model hashes when using reconstruction CLI"
+    ],
+    "output_contract": [
+      "h2-full-day-report.tsv",
+      "COMPLETE marker only after complete input run",
+      "RUN_FINISHED",
+      "full 24-hour recorder-frame activity",
+      "QUALIFICATION_NOT_ASSESSED"
+    ],
+    "tests": [
+      "cargo +1.89.0 test --locked --offline -p oa-regional-session",
+      "cargo +1.89.0 test --locked --offline -p oa-sector-reconstruct"
+    ],
+    "scope_limit": "No recorded inputs or G3/sector hashes are present; no H2 or sector inference conclusion is claimed."
+  },
+  "input_bindings": [
+    {
+      "kind": "run-specific recorded/private inputs",
+      "sha256": "UNKNOWN",
+      "state": "not-qualified until an authorized input owner supplies a verifiable binding"
+    }
+  ],
+  "output_contract": [
+    "h2-full-day-report.tsv",
+    "COMPLETE marker only after complete input run",
+    "RUN_FINISHED",
+    "full 24-hour recorder-frame activity",
+    "QUALIFICATION_NOT_ASSESSED"
+  ],
+  "tests": [
+    {
+      "command": "cargo +1.89.0 test --locked --offline -p oa-regional-session",
+      "result": "not-run; source test files are pinned below"
+    },
+    {
+      "command": "cargo +1.89.0 test --locked --offline -p oa-sector-reconstruct",
+      "result": "not-run; source test files are pinned below"
+    }
+  ],
+  "scope_limit": "No recorded inputs or G3/sector hashes are present; no H2 or sector inference conclusion is claimed.",
+  "nonclaims": [
+    "No private or FAA-derived input/output was copied.",
+    "An UNKNOWN input hash blocks execution qualification; it is not replaced by a fabricated digest."
+  ]
+}

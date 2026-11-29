@@ -1,0 +1,173 @@
+{
+  "package_id": "feed-gaps",
+  "title": "P-006/P-007 scored-day feed-gap admission",
+  "label": "EXACT-SOURCE HISTORICAL",
+  "status": "source-covered; run unqualified unless all required input bindings are verified",
+  "source": {
+    "repository": "AvilaLabs/OpenATCA",
+    "commit": "64c44e714bc47bdeb956e671d7e15aa4f06edfde",
+    "contract_anchor": "tools/oa-feed-gaps/README.md",
+    "source_files": [
+      {
+        "path": "tools/oa-feed-gaps/src/main.rs",
+        "source_sha256": "8072ca0757241dbac26d0b598cd423e840f2349416956559e03bf21f3c8934f4",
+        "bytes": 1430,
+        "disposition": "move"
+      },
+      {
+        "path": "tools/oa-feed-gaps/Cargo.toml",
+        "source_sha256": "af8abf5df470000ff613e13d2955f2ce3eaa77d389b163035170f95f9f5d119b",
+        "bytes": 665,
+        "disposition": "companion"
+      },
+      {
+        "path": "tools/oa-feed-gaps/README.md",
+        "source_sha256": "c91bca67dd791c092f432823ef1fa01c26ea21a45a1aac66b03fbd2636ebfe30",
+        "bytes": 2536,
+        "disposition": "companion"
+      },
+      {
+        "path": "tools/oa-feed-gaps/src/core/clip.rs",
+        "source_sha256": "ff145f01e987f944d89a0f9a6d801eb8139a8a0609b0ff39729ab159a96cdc26",
+        "bytes": 3426,
+        "disposition": "companion"
+      },
+      {
+        "path": "tools/oa-feed-gaps/src/core/exclude.rs",
+        "source_sha256": "b7c752572dd83d0416f5cf6a82de8d794a6bb50c8a4a51efd4ff1f25dbae1920",
+        "bytes": 1508,
+        "disposition": "companion"
+      },
+      {
+        "path": "tools/oa-feed-gaps/src/core/gaps.rs",
+        "source_sha256": "5f4cb738ad701ca73def12b109648bafa1b1474243ef5ceff253b6dd8a83ed35",
+        "bytes": 5130,
+        "disposition": "companion"
+      },
+      {
+        "path": "tools/oa-feed-gaps/src/core/mod.rs",
+        "source_sha256": "fdaeedc3c483f829431dedad751b153cbea8ddc37b5d222e03b08611d35ddd70",
+        "bytes": 184,
+        "disposition": "companion"
+      },
+      {
+        "path": "tools/oa-feed-gaps/src/core/report.rs",
+        "source_sha256": "b3aed776b1b0c8ee30cc7414cde0c447c5f963924cc6b591285024324146fe26",
+        "bytes": 4499,
+        "disposition": "companion"
+      },
+      {
+        "path": "tools/oa-feed-gaps/src/core/timefmt.rs",
+        "source_sha256": "3526334f502bc8f4304544a6a0d1b993b832d20943769d9d8e8e70a4d8332fa8",
+        "bytes": 2967,
+        "disposition": "companion"
+      },
+      {
+        "path": "tools/oa-feed-gaps/src/lib.rs",
+        "source_sha256": "e08e8f1c3aa57ae94e586452edbb62303b8875484838c424391b0ad7627ea226",
+        "bytes": 766,
+        "disposition": "companion"
+      },
+      {
+        "path": "tools/oa-feed-gaps/src/shell/args.rs",
+        "source_sha256": "00757ac3628e444a1ada3ea8841e1673b48b2d0445d25d0c2a2a1d853d091339",
+        "bytes": 2021,
+        "disposition": "companion"
+      },
+      {
+        "path": "tools/oa-feed-gaps/src/shell/mod.rs",
+        "source_sha256": "5410779d196cf49ef6c052b29c2e4186d30e6a0e5f2b369361b711e4f6237a39",
+        "bytes": 211,
+        "disposition": "companion"
+      },
+      {
+        "path": "tools/oa-feed-gaps/src/shell/read.rs",
+        "source_sha256": "f464d77e8256df66965cbc7883e9fa9641942789867507c3af3acd17eb92df52",
+        "bytes": 4987,
+        "disposition": "companion"
+      },
+      {
+        "path": "tools/oa-feed-gaps/src/shell/run.rs",
+        "source_sha256": "2ade583234142c304946c7444517e09faa4c5348d5f40af8a88bea44bba2f912",
+        "bytes": 2139,
+        "disposition": "companion"
+      },
+      {
+        "path": "tools/oa-feed-gaps/tests/gaps.rs",
+        "source_sha256": "0133750e571c518bfa8037a1c3737b98b1eb646dc98b140ba4746f54bd709980",
+        "bytes": 23971,
+        "disposition": "companion"
+      }
+    ],
+    "mixed_file_ranges": [],
+    "mixed_source_context": [],
+    "manifest_path": "source/64c44e7/manifest.json",
+    "execution_source": "Original public checkout at the pinned commit; apply only separately hashed compatibility overlays listed on source file records to an isolated execution copy.",
+    "execution_mode": "exact-source"
+  },
+  "toolchain_and_recipe": {
+    "toolchain": "Rust 1.89.0 (rustup selected exact toolchain)",
+    "run_command": [
+      "cargo",
+      "+1.89.0",
+      "run",
+      "--locked",
+      "--offline",
+      "-p",
+      "oa-feed-gaps",
+      "--",
+      "--sfdps-dir",
+      "<SFDPS_DIR>",
+      "--adsb",
+      "<clip.oaf>",
+      "--clip-log",
+      "<clip-stderr>",
+      "--from",
+      "2026-11-19T00:17:00Z",
+      "--to",
+      "2026-11-19T23:44:00Z",
+      "--out",
+      "<fresh-report>"
+    ],
+    "required_bindings": [
+      "SFDPS directory inventory and contents",
+      "ADS-B clip SHA-256",
+      "clip log SHA-256",
+      "fixed run window"
+    ],
+    "output_contract": [
+      "report input inventory and counts",
+      "first/last/largest intervals",
+      "merged `exclude <from> <to>` intervals",
+      "CLEAN or DAMAGED with exit status 0/1/2; atomic no-overwrite"
+    ],
+    "tests": [
+      "cargo +1.89.0 test --locked --offline -p oa-feed-gaps"
+    ],
+    "scope_limit": "No recorded SFDPS/ADS-B inputs or their exact hashes are included; no day verdict is claimed."
+  },
+  "input_bindings": [
+    {
+      "kind": "run-specific recorded/private inputs",
+      "sha256": "UNKNOWN",
+      "state": "not-qualified until an authorized input owner supplies a verifiable binding"
+    }
+  ],
+  "output_contract": [
+    "report input inventory and counts",
+    "first/last/largest intervals",
+    "merged `exclude <from> <to>` intervals",
+    "CLEAN or DAMAGED with exit status 0/1/2; atomic no-overwrite"
+  ],
+  "tests": [
+    {
+      "command": "cargo +1.89.0 test --locked --offline -p oa-feed-gaps",
+      "result": "not-run; source test files are pinned below"
+    }
+  ],
+  "scope_limit": "No recorded SFDPS/ADS-B inputs or their exact hashes are included; no day verdict is claimed.",
+  "nonclaims": [
+    "No private or FAA-derived input/output was copied.",
+    "An UNKNOWN input hash blocks execution qualification; it is not replaced by a fabricated digest."
+  ]
+}

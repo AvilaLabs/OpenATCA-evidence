@@ -1,0 +1,145 @@
+{
+  "package_id": "zip-fixtures",
+  "title": "ZIP archive fixture regeneration",
+  "label": "EXACT-SOURCE HISTORICAL",
+  "status": "source-covered; generator not run; generated fixture bytes and hashes absent",
+  "source": {
+    "repository": "AvilaLabs/OpenATCA",
+    "commit": "64c44e714bc47bdeb956e671d7e15aa4f06edfde",
+    "contract_anchor": "crates/oa-zip/tests/fixtures/make_fixtures.py",
+    "source_files": [
+      {
+        "path": "crates/oa-zip/tests/fixtures/make_fixtures.py",
+        "source_sha256": "be91643c37958e5ae83d7927ba3e1e8f3460118a3b29eb84a1cdf16f5256f314",
+        "bytes": 4988,
+        "disposition": "move"
+      }
+    ],
+    "mixed_file_ranges": [],
+    "mixed_source_context": [],
+    "manifest_path": "source/64c44e7/manifest.json",
+    "execution_source": "Original public checkout at the pinned commit; apply only separately hashed compatibility overlays listed on source file records to an isolated execution copy.",
+    "execution_mode": "exact-source"
+  },
+  "toolchain_and_recipe": {
+    "toolchain": "Python 3.14.4",
+    "run_command": [
+      "python3",
+      "-I",
+      "make_fixtures.py"
+    ],
+    "required_bindings": [
+      "pinned make_fixtures.py source bytes and the deterministic fixture profile embedded in that file",
+      "no external or private input files; generator output archives are not present in the pinned source tree"
+    ],
+    "output_contract": [
+      "synthetic archive fixtures used by existing parser tests; no production archive data"
+    ],
+    "tests": [
+      "cargo +1.89.0 test --locked --offline -p oa-zip"
+    ],
+    "scope_limit": "Run in a fresh temporary copy of the fixture directory to avoid overwriting pinned source files; fixture generation is not a runtime feature result."
+  },
+  "input_bindings": [
+    {
+      "kind": "checked-in deterministic ZIP fixture generator and embedded profile",
+      "path": "crates/oa-zip/tests/fixtures/make_fixtures.py",
+      "sha256": "be91643c37958e5ae83d7927ba3e1e8f3460118a3b29eb84a1cdf16f5256f314",
+      "state": "verified source bytes; embedded seeds/profile are pinned by this digest; generator not executed",
+      "embedded_profile": {
+        "seeded_calls": [
+          {
+            "function": "lcg_bytes",
+            "length": 30000,
+            "seed": 11,
+            "use": "far.bin source block"
+          },
+          {
+            "function": "text",
+            "length": 20000,
+            "seed": 7,
+            "use": "dynamic.txt"
+          },
+          {
+            "function": "lcg_bytes",
+            "length": 5000,
+            "seed": 3,
+            "use": "storedblock.bin"
+          },
+          {
+            "function": "lcg_bytes",
+            "length": 5000,
+            "seed": 5,
+            "use": "random.bin"
+          },
+          {
+            "function": "text",
+            "length": 3000,
+            "seed": 7,
+            "use": "mixed.bin prefix and suffix"
+          },
+          {
+            "function": "lcg_bytes",
+            "length": 2000,
+            "seed": 9,
+            "use": "mixed.bin middle"
+          },
+          {
+            "function": "text",
+            "length": 5000,
+            "seed": 7,
+            "use": "descriptor.zip streamed.txt"
+          },
+          {
+            "function": "lcg_bytes",
+            "length": 300,
+            "seed": 21,
+            "use": "descriptor.zip streamed2.bin"
+          },
+          {
+            "function": "text",
+            "length": 4000,
+            "seed": 7,
+            "use": "zip64.zip payload"
+          }
+        ],
+        "other_fixed_inputs": [
+          "stored.zip literal entries and fixed ZIP epoch (1980-01-01 00:00:00)",
+          "deflate.zip fixed literal entries, 100000-byte run, and mixed deterministic sections",
+          "many.zip 300 entries with deterministic per-entry repetitions",
+          "bomb.zip 10000000 zero bytes at deflate level 9",
+          "traversal.zip six fixed hostile/safe entry names",
+          "zip64_huge.zip payload from text(4000, seed 7), declared uncompressed size 5 GiB"
+        ]
+      }
+    }
+  ],
+  "output_contract": [
+    "synthetic archive fixtures used by existing parser tests; no production archive data"
+  ],
+  "tests": [
+    {
+      "command": "cargo +1.89.0 test --locked --offline -p oa-zip",
+      "result": "not-run; source test files are pinned below"
+    }
+  ],
+  "scope_limit": "No fixture generator was run. The pinned tree contains the deterministic generator source but not its generated ZIP archives or extracted expected-byte files; output digests remain UNKNOWN.",
+  "nonclaims": [
+    "No private or FAA-derived input/output was copied.",
+    "The deterministic source profile is bound; generated archive bytes, output hashes, and test results remain unobserved."
+  ],
+  "generated_artifacts": {
+    "state": "not-generated; hashes UNKNOWN",
+    "expected_archive_names": [
+      "stored.zip",
+      "deflate.zip",
+      "many.zip",
+      "bomb.zip",
+      "traversal.zip",
+      "descriptor.zip",
+      "zip64.zip",
+      "zip64_huge.zip"
+    ],
+    "fixture_byte_files_in_pinned_source_tree": "absent; only the checked-in generator is tracked under the fixture directory"
+  }
+}

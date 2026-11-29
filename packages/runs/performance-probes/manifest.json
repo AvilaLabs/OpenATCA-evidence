@@ -1,0 +1,87 @@
+{
+  "package_id": "performance-probes",
+  "title": "Standalone engine, flight and math timing probes",
+  "label": "EXACT-SOURCE HISTORICAL",
+  "status": "source-covered; run unqualified unless all required input bindings are verified",
+  "source": {
+    "repository": "AvilaLabs/OpenATCA",
+    "commit": "64c44e714bc47bdeb956e671d7e15aa4f06edfde",
+    "contract_anchor": "crates/oa-demo-engine/src/bin/oa-demo-latency.rs",
+    "source_files": [
+      {
+        "path": "crates/oa-demo-engine/src/bin/oa-demo-latency.rs",
+        "source_sha256": "966c5d136f79231e5960ea6f2473a2418bbb213699b67327c308b729290b74b2",
+        "bytes": 13651,
+        "disposition": "move"
+      },
+      {
+        "path": "crates/oa-flight/examples/latency.rs",
+        "source_sha256": "d2135233c81d4f128995abe3bdf5312fed0a07a43e8b7990ace1f8df7c3bf032",
+        "bytes": 6099,
+        "disposition": "move"
+      },
+      {
+        "path": "crates/oa-math/examples/speed.rs",
+        "source_sha256": "7f63514582f97f6144d92cf3c29562d9e7fdb18ba96ff0bb72d34f324af730d6",
+        "bytes": 5463,
+        "disposition": "move"
+      },
+      {
+        "path": "tools/oa-perf/examples/diag.rs",
+        "source_sha256": "4157f0c98ae65265ec95d65dbe5824f298b2bf50def6c07299e7442f4d3d817a",
+        "bytes": 25253,
+        "disposition": "move"
+      }
+    ],
+    "mixed_file_ranges": [],
+    "mixed_source_context": [],
+    "manifest_path": "source/64c44e7/manifest.json",
+    "execution_source": "Original public checkout at the pinned commit; apply only separately hashed compatibility overlays listed on source file records to an isolated execution copy.",
+    "execution_mode": "exact-source"
+  },
+  "toolchain_and_recipe": {
+    "toolchain": "Rust 1.89.0 (rustup selected exact toolchain)",
+    "run_command": [
+      "cargo",
+      "+1.89.0",
+      "run",
+      "--release",
+      "--offline",
+      "-p",
+      "<selected-package>",
+      "--example",
+      "<timing-example>"
+    ],
+    "required_bindings": [
+      "selected synthetic workload/profile, source commit and build environment"
+    ],
+    "output_contract": [
+      "stdout timing measurements only; no correctness or safety result implied by elapsed-time values"
+    ],
+    "tests": [
+      "No dedicated test target was associated with these manual timing probes."
+    ],
+    "scope_limit": "No timing command or workload was executed in this package build."
+  },
+  "input_bindings": [
+    {
+      "kind": "run-specific recorded/private inputs",
+      "sha256": "UNKNOWN",
+      "state": "not-qualified until an authorized input owner supplies a verifiable binding"
+    }
+  ],
+  "output_contract": [
+    "stdout timing measurements only; no correctness or safety result implied by elapsed-time values"
+  ],
+  "tests": [
+    {
+      "command": "No dedicated test target was associated with these manual timing probes.",
+      "result": "not-run; source test files are pinned below"
+    }
+  ],
+  "scope_limit": "No timing command or workload was executed in this package build.",
+  "nonclaims": [
+    "No private or FAA-derived input/output was copied.",
+    "An UNKNOWN input hash blocks execution qualification; it is not replaced by a fabricated digest."
+  ]
+}

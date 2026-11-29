@@ -1,0 +1,2760 @@
+{
+  "schema": "openatca.reproducibility-source-scope.v1",
+  "accepted_source_commit": "64c44e714bc47bdeb956e671d7e15aa4f06edfde",
+  "source_manifests": [
+    {
+      "path": "source/64c44e7/manifest.json",
+      "commit": "64c44e714bc47bdeb956e671d7e15aa4f06edfde"
+    },
+    {
+      "path": "source/0b93616/manifest.json",
+      "commit": "0b93616488b3925817ddb11c849f606029b2445a"
+    }
+  ],
+  "source_files": [
+    {
+      "path": "crates/oa-adsb/examples/surface_counts.rs",
+      "source_sha256": "30991b4d86befda3a4a2af1fd3098eb1ca9ce4d446cf72fa59152bff3b5aa820",
+      "bytes": 53588,
+      "packages": [
+        {
+          "package_id": "stdds-census",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "crates/oa-adsb/src/snapshot_main.rs",
+      "source_sha256": "656e739ddc55947fe45f5875b433280d4a0c55e1db22d10b8e3fecef33a6c8f3",
+      "bytes": 6408,
+      "packages": [
+        {
+          "package_id": "zau-snapshot",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "crates/oa-awc/src/main.rs",
+      "source_sha256": "ce00fdbd2a7429eab6858b5f989fb2902cd4b08a288f7525747c04fa90d305e9",
+      "bytes": 1205,
+      "packages": [
+        {
+          "package_id": "weather-census",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "crates/oa-demo-engine/src/bin/oa-demo-latency.rs",
+      "source_sha256": "966c5d136f79231e5960ea6f2473a2418bbb213699b67327c308b729290b74b2",
+      "bytes": 13651,
+      "packages": [
+        {
+          "package_id": "performance-probes",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "crates/oa-display/src/bin/oa-scope.rs",
+      "source_sha256": "9d4cc40e2335914c8caa7f5cb97343fd79e95b2b8ee30835c47e5db9c296570f",
+      "bytes": 472,
+      "packages": [
+        {
+          "package_id": "scope-exhibit",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "crates/oa-flight/examples/latency.rs",
+      "source_sha256": "d2135233c81d4f128995abe3bdf5312fed0a07a43e8b7990ace1f8df7c3bf032",
+      "bytes": 6099,
+      "packages": [
+        {
+          "package_id": "performance-probes",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "crates/oa-geo/tools/gen_coef.py",
+      "source_sha256": "63f6193529f1fe21e3f270d97028bc25bd50bc038003e7cb785cdd4c9d03d879",
+      "bytes": 5110,
+      "packages": [
+        {
+          "package_id": "core-01-staging",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "crates/oa-math/examples/speed.rs",
+      "source_sha256": "7f63514582f97f6144d92cf3c29562d9e7fdb18ba96ff0bb72d34f324af730d6",
+      "bytes": 5463,
+      "packages": [
+        {
+          "package_id": "performance-probes",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "crates/oa-migration-switch/examples/m3_synthetic_drill.rs",
+      "source_sha256": "548c60b6ea78d120818a01500f29501c629c6a67876e8023b60d36c8e0987ee6",
+      "bytes": 40965,
+      "packages": [
+        {
+          "package_id": "m3-selector",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "crates/oa-migration-switch/tests/m3_synthetic_drill.rs",
+      "source_sha256": "95e9ef2a4fe2dc3e9d21b6180edcd25c28085c3b2a7c3e1d9956b36b208af548",
+      "bytes": 31826,
+      "packages": [
+        {
+          "package_id": "m3-selector",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "crates/oa-mva/src/bin/oa-mva-check.rs",
+      "source_sha256": "63625c86d652eb7d2cfb0b3429c9dd4f41bf26173a29ecc0ce568fedb8a5cda9",
+      "bytes": 16566,
+      "packages": [
+        {
+          "package_id": "mva-survey",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "crates/oa-replay/examples/fixm_survey.rs",
+      "source_sha256": "c9ec793e71ebed143d3166b4c41f44f89e18cb98d68e15410fb15ed7e72fb371",
+      "bytes": 6366,
+      "packages": [
+        {
+          "package_id": "fixm-survey",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "crates/oa-replay/src/bin/fixm_survey.rs",
+      "source_sha256": "a5e978e89f2dd477cb1340e83c5d58beee9a907fd00d3d4c116da0472712ef08",
+      "bytes": 318,
+      "packages": [
+        {
+          "package_id": "fixm-survey",
+          "role": "merge_evidence"
+        }
+      ]
+    },
+    {
+      "path": "crates/oa-replay/tests/fixm_survey_seal.rs",
+      "source_sha256": "93ba16ff9fc17465488d9ff5a12b3f6c006e5f41d46debed2bc01e38136313c0",
+      "bytes": 2244,
+      "packages": [
+        {
+          "package_id": "fixm-survey",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "crates/oa-stdds/examples/stdds_summary.rs",
+      "source_sha256": "46cee9aea336d5104b1f1f1ee6ddf8739e79e5aedc447365423de45b15acd55e",
+      "bytes": 11485,
+      "packages": [
+        {
+          "package_id": "stdds-census",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "crates/oa-stdds/tests/summary_seal.rs",
+      "source_sha256": "85df031b2f812d820c71cae3934b89a6ee65caac4bc3f7b6549dd207c189eb49",
+      "bytes": 6478,
+      "packages": [
+        {
+          "package_id": "stdds-census",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "crates/oa-track-tools/examples/p002.rs",
+      "source_sha256": "43c273aa859d25c20929553a86644619ef99d8607445237b814bbd533faa9a3f",
+      "bytes": 280584,
+      "packages": [
+        {
+          "package_id": "p002-zau",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "crates/oa-track-tools/examples/prediction_trace.rs",
+      "source_sha256": "bf68c394a633d2d3f8d0799ae8e033701fa0fe183a3e1281ca1deb0406effc37",
+      "bytes": 27766,
+      "packages": [
+        {
+          "package_id": "turn-scoring",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "crates/oa-track-tools/examples/turn_diag.rs",
+      "source_sha256": "73ba322f8ee0016f64f282895e0a99b5971d3cd9e39954930d52b15dc2fdb62d",
+      "bytes": 84676,
+      "packages": [
+        {
+          "package_id": "turn-scoring",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "crates/oa-track-tools/examples/turn_trace.rs",
+      "source_sha256": "985670a1ae2025f4d72b9abd4ed5192c5d359d4ee9b87f23a6b3ccc7a7747fb1",
+      "bytes": 6043,
+      "packages": [
+        {
+          "package_id": "turn-scoring",
+          "role": "merge_evidence"
+        }
+      ]
+    },
+    {
+      "path": "crates/oa-track-tools/examples/velocity_diag.rs",
+      "source_sha256": "e029ef85e6fa7af1b7123e5f9b7c05a74157ad7d618b0d0652d41fe96bd3e29a",
+      "bytes": 48799,
+      "packages": [
+        {
+          "package_id": "turn-scoring",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "crates/oa-track-tools/examples/vs_eram.rs",
+      "source_sha256": "24e1c4e0a275bbf05983547095734eaa57f73aae0ee1dcc7d73733c631c92b72",
+      "bytes": 57962,
+      "packages": [
+        {
+          "package_id": "turn-scoring",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "crates/oa-track-tools/tests/sealed_tools.rs",
+      "source_sha256": "d032ab0d3ed055f80edddb95ffa5118177ddb009f37f8fde5879875e3829bae7",
+      "bytes": 6992,
+      "packages": [
+        {
+          "package_id": "p002-zau",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "crates/oa-truth/src/bin/oa-clip-sealcheck.rs",
+      "source_sha256": "040ad91c4b6400063e81c1a00fe6c584eb6ed4e562d184e00353b65d1fb5bc35",
+      "bytes": 2056,
+      "packages": [
+        {
+          "package_id": "fixm-survey",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "crates/oa-truth/src/bin/oa-truth-check.rs",
+      "source_sha256": "76632f5191a8631fdae4590ef5580c4438e44c520cda5b2e7c820a1d9085b03e",
+      "bytes": 5757,
+      "packages": [
+        {
+          "package_id": "truth-diagnostics",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "crates/oa-truth/tests/check_bin.rs",
+      "source_sha256": "67aaa8c74bd30a73e2b142b58b1f13b751afb4ce3fd50cd442d65332af70a602",
+      "bytes": 10444,
+      "packages": [
+        {
+          "package_id": "truth-diagnostics",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "crates/oa-truth/tests/sealcheck_bin.rs",
+      "source_sha256": "09e663c94a8a3b67e1532f8cd6984c83b5ffdd04609f3e81706d1f8858012787",
+      "bytes": 2355,
+      "packages": [
+        {
+          "package_id": "truth-diagnostics",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "crates/oa-wind/src/bin/oa-wind-check/adsb_mode.rs",
+      "source_sha256": "6ff60c19ea0f5c192e0dbdc614d88212d772246842cf6b896bbc53bc97cad1b8",
+      "bytes": 10633,
+      "packages": [
+        {
+          "package_id": "wind-diagnostic",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "crates/oa-wind/src/bin/oa-wind-check/main.rs",
+      "source_sha256": "7b01623de56d8502b27b1432d84a3e037e8a412eb6e432cf8a2b18373a7c18a8",
+      "bytes": 14102,
+      "packages": [
+        {
+          "package_id": "wind-diagnostic",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "crates/oa-zip/tests/fixtures/make_fixtures.py",
+      "source_sha256": "be91643c37958e5ae83d7927ba3e1e8f3460118a3b29eb84a1cdf16f5256f314",
+      "bytes": 4988,
+      "packages": [
+        {
+          "package_id": "zip-fixtures",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "demo/site/README.md",
+      "source_sha256": "a893d6047c2a17356c1cfa8704e2802df0cdcde1feadeefc565fa55650101531",
+      "bytes": 6853,
+      "packages": [
+        {
+          "package_id": "f2-preview",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "demo/site/assets/openatca-mark.svg",
+      "source_sha256": "c678b64cc55685b451859d895fa7eb46ed2e727d5e703ace9bdd1249a1294c10",
+      "bytes": 762,
+      "packages": [
+        {
+          "package_id": "f2-preview",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "demo/site/fidelity.json",
+      "source_sha256": "289513d0e1bb0f861dd2c9485dd44540cd64dfa747a9d92ea5cc35e6c271cb5d",
+      "bytes": 116169,
+      "packages": [
+        {
+          "package_id": "f2-preview",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "demo/site/host.css",
+      "source_sha256": "ff9e2b37c4ca4dd2fd70202fa04545b75969f17377cb9eb20c6fbe1e7bccb8eb",
+      "bytes": 7474,
+      "packages": [
+        {
+          "package_id": "f2-preview",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "demo/site/host.js",
+      "source_sha256": "5abe01f1e74824698f3ea4ae38c983996db576c29be8a14e9393e99097433980",
+      "bytes": 25053,
+      "packages": [
+        {
+          "package_id": "f2-preview",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "demo/site/index.html",
+      "source_sha256": "7f217b86a71d6bace2242ed0496e36dd40a1d3cf8c09b7a0b9346700171cebaf",
+      "bytes": 8800,
+      "packages": [
+        {
+          "package_id": "f2-preview",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "docs/assurance/accreditation/p002-scorer.md",
+      "source_sha256": "c5e6ca92564001e3c9962cfef3b4c855cf9489eebe7fae01b962f6b034579830",
+      "bytes": 4964,
+      "packages": [
+        {
+          "package_id": "p002-zau",
+          "role": "supplemental_move_companion"
+        }
+      ]
+    },
+    {
+      "path": "docs/core-api/formats/reference_readers.py",
+      "source_sha256": "80a9073802d3dfe82edad2f49d65d7e370fca0245e55e5762ab60cf2804c7c18",
+      "bytes": 28349,
+      "packages": [
+        {
+          "package_id": "format-j2",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "docs/core-api/formats/test_format_specs.py",
+      "source_sha256": "4077f14122130a37d88921618a3ddfd861abeeaf2a98dabdd7e8e7b8cdec77b2",
+      "bytes": 17573,
+      "packages": [
+        {
+          "package_id": "format-j2",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "docs/evidence/radar-polar-20261123/baseline-seconds.csv",
+      "source_sha256": "e8f31a79ec2a3152a88009ffa24427d42dc5d2a969ba222989c864f5d7dddbf1",
+      "bytes": 460,
+      "packages": [
+        {
+          "package_id": "radar-performance",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "docs/evidence/radar-polar-20261123/baseline.kv",
+      "source_sha256": "fca03c1884b438154a52758745a0b905a53154a2ac04137b8dd1f12b54ceb1b7",
+      "bytes": 8979,
+      "packages": [
+        {
+          "package_id": "radar-performance",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "docs/evidence/radar-polar-20261123/final-seconds.csv",
+      "source_sha256": "0174e041ecc23819e9b77fdb7be987353a8d76e42083fd219db73c4e70055589",
+      "bytes": 468,
+      "packages": [
+        {
+          "package_id": "radar-performance",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "docs/evidence/radar-polar-20261123/final.kv",
+      "source_sha256": "865d7a2adb88ab6b4a71d3c8110c47864b6612d3e2da38f5a60369f459f84270",
+      "bytes": 9385,
+      "packages": [
+        {
+          "package_id": "radar-performance",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "docs/migration/H2_NONINFERIORITY_V4.json",
+      "source_sha256": "3c94862efed6419931d4d227916275900b67bff91fb26bb0a1b03e75cacab482",
+      "bytes": 11529,
+      "packages": [
+        {
+          "package_id": "h2-sector",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "docs/security/generated/control-status.csv",
+      "source_sha256": "5acb44a4d6056f93b2c1fb8143e39954c1a769e40f6b7a88db8425bc7b174450",
+      "bytes": 338,
+      "packages": [
+        {
+          "package_id": "oscal-high",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "docs/security/generated/control-status.md",
+      "source_sha256": "6e1c1ae6bedbb69ce170724628de85bc906099e6650036c38199f6d0aa363137",
+      "bytes": 1135,
+      "packages": [
+        {
+          "package_id": "oscal-high",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "docs/tla/ApplyAckRecovery.cfg",
+      "source_sha256": "62c1ff5c31f8f9f7d0a42ed03477f2f0e1ee658e29f5ea5413ccde9f5a2c095e",
+      "bytes": 211,
+      "packages": [
+        {
+          "package_id": "tla-experiments",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "docs/tla/ApplyAckRecovery.tla",
+      "source_sha256": "0a891b4d4f7900454721c2bcab31b1205308c1c2a921aa0238c2b8e54be59636",
+      "bytes": 10774,
+      "packages": [
+        {
+          "package_id": "tla-experiments",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "docs/tla/ApplyAckRecovery_WeakCommit.cfg",
+      "source_sha256": "e859267469d17d875317d999ff72d4f398db228507bd6f6e5b73125f585292e9",
+      "bytes": 130,
+      "packages": [
+        {
+          "package_id": "tla-experiments",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "docs/tla/README.md",
+      "source_sha256": "f9d0278b0b8ae4f964c771c56f39e701a39d86ec391226b5aaac9458b48a307d",
+      "bytes": 19895,
+      "packages": [
+        {
+          "package_id": "tla-experiments",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "docs/tla/RecoveryProtocol.cfg",
+      "source_sha256": "58b35eb184cdbc976bd927138b629f04fc5dffec94381a3d3cb9c506f00e4155",
+      "bytes": 259,
+      "packages": [
+        {
+          "package_id": "tla-experiments",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "docs/tla/RecoveryProtocol.tla",
+      "source_sha256": "d2d999a063e73854138a6a142cdfb1e44cbf67dd6c5df23ee4b3f4a47adabc68",
+      "bytes": 11188,
+      "packages": [
+        {
+          "package_id": "tla-experiments",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "docs/tla/RecoveryProtocol_WeakFence.cfg",
+      "source_sha256": "d458058b6e7c2970d798efdb7fd36f2d29dd5aba35cb0557951067617554e03b",
+      "bytes": 184,
+      "packages": [
+        {
+          "package_id": "tla-experiments",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "docs/tla/ReplayClock.cfg",
+      "source_sha256": "d80a81da56fc1ba2fd39a8b4eed4b8dadbf908bb699de25a2ccd68c545df9e99",
+      "bytes": 343,
+      "packages": [
+        {
+          "package_id": "tla-experiments",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "docs/tla/ReplayClock.tla",
+      "source_sha256": "d0ab8de902d4008f17d50343181665ff95a9f7146f3e035ec85ef523ed7510b6",
+      "bytes": 13782,
+      "packages": [
+        {
+          "package_id": "tla-experiments",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "docs/tla/ReplayClock3.cfg",
+      "source_sha256": "551bc0ecf40f888eefc74dd014d177ea7d09e9c85bcb93494c7e4ef66e87d689",
+      "bytes": 343,
+      "packages": [
+        {
+          "package_id": "tla-experiments",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "docs/tla/ReplayClockNone.cfg",
+      "source_sha256": "eee3b4b8e2e9783feef1bd48b77d1e5f9c59dcefa1589cc7941db13d2ca32dec",
+      "bytes": 330,
+      "packages": [
+        {
+          "package_id": "tla-experiments",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "docs/tla/ReplayClockScenario.cfg",
+      "source_sha256": "71025d36cb41edd1c62c02607492fd2e4176d370260bd3509b7718850fd304bb",
+      "bytes": 350,
+      "packages": [
+        {
+          "package_id": "tla-experiments",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "docs/tla/ReplayClock_B_Behind.cfg",
+      "source_sha256": "b73f0ab2843cad9d7a95ad709694ea7248898763042996ebab65fc98784ed1e6",
+      "bytes": 307,
+      "packages": [
+        {
+          "package_id": "tla-experiments",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "docs/tla/ReplayClock_B_NoFreeze.cfg",
+      "source_sha256": "a11c59f14d1aad54a40ef031aa4bff3b41178c53e620cb00af7b33ae327aedfd",
+      "bytes": 309,
+      "packages": [
+        {
+          "package_id": "tla-experiments",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "docs/tla/ReplayClock_B_NoPingPong.cfg",
+      "source_sha256": "622dedec64270820e65aa9fb2e5fa1e754fa8404c93bc03a86bf13c5d182ff38",
+      "bytes": 311,
+      "packages": [
+        {
+          "package_id": "tla-experiments",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "docs/tla/ReplayClock_B_NoPingPongMerged.cfg",
+      "source_sha256": "578ca2a78f8a83c7734845e57488fae9f2d6a578bb306e2034d92add2e51fb56",
+      "bytes": 317,
+      "packages": [
+        {
+          "package_id": "tla-experiments",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "docs/tla/ReplayClock_NoPingPong.cfg",
+      "source_sha256": "8bbc06ae612b8fe22d7dc376eabf10541eb059c9462a2f3ad707ec3e3d860e8f",
+      "bytes": 309,
+      "packages": [
+        {
+          "package_id": "tla-experiments",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "docs/tla/ReplayClock_NoPingPong2.cfg",
+      "source_sha256": "40086adf1a35ff99a2bf25762a8cd78599d90d8e184055fc83ea8f53a1276ae9",
+      "bytes": 310,
+      "packages": [
+        {
+          "package_id": "tla-experiments",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "docs/tla/ReplayClock_NoPingPongMerged.cfg",
+      "source_sha256": "55478983626f2e770fadbc60162018a21ceb7366ddf99a6935b24baf5abd4fdb",
+      "bytes": 315,
+      "packages": [
+        {
+          "package_id": "tla-experiments",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "docs/tla/SinkCutoverFence.cfg",
+      "source_sha256": "3e506d108d4d0ca1e0a32aa3b3f26025db50c108049dda45c21f42476bfb5ffc",
+      "bytes": 131,
+      "packages": [
+        {
+          "package_id": "tla-experiments",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "docs/tla/SinkCutoverFence.tla",
+      "source_sha256": "18c13a03b054535fabfde51578702aaaac77c14a160ea1c0cca5d8c29fddfe9d",
+      "bytes": 10485,
+      "packages": [
+        {
+          "package_id": "tla-experiments",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "docs/tla/SinkCutoverFence_WeakGrant.cfg",
+      "source_sha256": "e96d055ce2cfde6ddf17533e4fa6ad5fd9efc20482a167f39a6dc31bf0aee6b0",
+      "bytes": 89,
+      "packages": [
+        {
+          "package_id": "tla-experiments",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "docs/tla/StagedRollout.cfg",
+      "source_sha256": "fb87370cb7132ead2601e43c86abddbab53dab13c64356724c6f55bf2c7ee39b",
+      "bytes": 301,
+      "packages": [
+        {
+          "package_id": "tla-experiments",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "docs/tla/StagedRollout.tla",
+      "source_sha256": "917a9fa43c8364d842c43ecf1a3d24e59f723fe74e1ca577239c6da35a407815",
+      "bytes": 5391,
+      "packages": [
+        {
+          "package_id": "tla-experiments",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "docs/tla/StagedRollout_WeakPromotion.cfg",
+      "source_sha256": "d6de68d2c8a551666f39a76438680f04b32cfdd69db9cd47ee06f947d512527f",
+      "bytes": 300,
+      "packages": [
+        {
+          "package_id": "tla-experiments",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "tools/REPRODUCE_ZAU.md",
+      "source_sha256": "b30d471d33af4b46d66214a680c4ce35cfbf28811a566bc8313370967b265e92",
+      "bytes": 3144,
+      "packages": [
+        {
+          "package_id": "p002-zau",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "tools/build_p010_receipts.py",
+      "source_sha256": "1f0ae31ded6401a48da6dcf362bb37df62889252f7e025a65f8dc30041d35c97",
+      "bytes": 48085,
+      "packages": [
+        {
+          "package_id": "p010-observer",
+          "role": "move",
+          "compatibility_overlay": {
+            "path": "overlays/02-build_p010_receipts-py.json",
+            "sha256": "525ffbc49391ceb96d692dee2ba384da81404f0a037c1122b004f81eb3e92ceb",
+            "result_sha256": "c1affd07c866ada3787f26f162c72c8fbaf22f8a3576d62cc38443a8be16c496"
+          }
+        }
+      ]
+    },
+    {
+      "path": "tools/check_latency_validation.py",
+      "source_sha256": "2839d375d57dede5380a3947247fa6151c838ad4545c36e330ab54d57b2b8f2c",
+      "bytes": 6916,
+      "packages": [
+        {
+          "package_id": "latency-study",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "tools/comparison_baseline.py",
+      "source_sha256": "a48d8a5c05c223557aba43f07962b96c193f5682c596b5da5f9b166f5036b2e9",
+      "bytes": 10722,
+      "packages": [
+        {
+          "package_id": "comparison-benchmark",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "tools/comparison_evaluator.py",
+      "source_sha256": "0029f65850e0eb97474362792b7ff07e3128c66db74ee3b03b516431157d941e",
+      "bytes": 41823,
+      "packages": [
+        {
+          "package_id": "comparison-benchmark",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "tools/comparison_reference.py",
+      "source_sha256": "56d0a5fd6b01eaeec3c871eba6f18118ad5743198e0582c15d29c57f819f4342",
+      "bytes": 55476,
+      "packages": [
+        {
+          "package_id": "comparison-benchmark",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "tools/generate_oscal_control_map.py",
+      "source_sha256": "c0fd20768fc9240a889b85be4c2951cba9e5443f48c1277f859722c99b62f709",
+      "bytes": 13443,
+      "packages": [
+        {
+          "package_id": "oscal-high",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "tools/j2_portability.py",
+      "source_sha256": "6a6453d51e3b1e69bc20c3a9e250915567caabb25294f77923c0c956ddc0c724",
+      "bytes": 57943,
+      "packages": [
+        {
+          "package_id": "format-j2",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "tools/migration_evidence.py",
+      "source_sha256": "1ed9a1e9214e23953e80890316955ed4153e2abdd9c104fe12380545403d48cc",
+      "bytes": 95181,
+      "packages": [
+        {
+          "package_id": "m6-migration",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "tools/motion_study.py",
+      "source_sha256": "71f1481e2790e6ea493bf997b855de087925b9156be4e7b44966e24373cac110",
+      "bytes": 63750,
+      "packages": [
+        {
+          "package_id": "motion-study",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-ca/examples/nas_diag.rs",
+      "source_sha256": "7d27df10a929f531dfbbbd011f32f65348528c954b26a03684fdfa0479ed83dc",
+      "bytes": 33569,
+      "packages": [
+        {
+          "package_id": "m9-hourly",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-ca/examples/nas_hour.rs",
+      "source_sha256": "a01bfb46eed90fc224bb9f945e0a1d8e0cfdfd02e1e1e2ce170ce0a3d069f81e",
+      "bytes": 25644,
+      "packages": [
+        {
+          "package_id": "m9-hourly",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-ca/tests/nas_hour.rs",
+      "source_sha256": "84fc6ab9e55247ad1395838ccbf39bb0a0e7dedc10f24d03cd961c95a99140a1",
+      "bytes": 10469,
+      "packages": [
+        {
+          "package_id": "m9-hourly",
+          "role": "companion",
+          "compatibility_overlay": {
+            "path": "overlays/03-nas_hour-rs.json",
+            "sha256": "e949186d371746857fb477e7e1d7b68828f96b7259e148fe09836817a9452576",
+            "result_sha256": "b5f5d14948b1a72c50c237a5dcb26aa0ce96e40e9e0965e5df266bad610927e7"
+          }
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-core-release-stage.py",
+      "source_sha256": "97df0039ec1b2e94684b71ee60363e9f2943b086ddd904fd73bd1978480b5a60",
+      "bytes": 54589,
+      "packages": [
+        {
+          "package_id": "core-01-staging",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-demo-scenario-prep/Cargo.toml",
+      "source_sha256": "a25c583b8aff81f9ab34f5be13f46d64cd18aad977118fc026b06c9a3eb6f349",
+      "bytes": 765,
+      "packages": [
+        {
+          "package_id": "f2-preview",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-demo-scenario-prep/README.md",
+      "source_sha256": "0308f251f5e87251ee1b21bfd76eb49564fbfa8620fa72d88658757bf050bb0a",
+      "bytes": 3357,
+      "packages": [
+        {
+          "package_id": "f2-preview",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-demo-scenario-prep/src/main.rs",
+      "source_sha256": "97565b18ecf9ac89ee1f2fd1f8fd45a03cba84c55ad7cd04f5bb9e1c889228a0",
+      "bytes": 133798,
+      "packages": [
+        {
+          "package_id": "f2-preview",
+          "role": "move",
+          "compatibility_overlay": {
+            "path": "overlays/04-main-rs.json",
+            "sha256": "2dc8509743940ff66c78eccd32979ba2755043b67d3dcd10198911f3a87ea0d8",
+            "result_sha256": "df61c1b33ea5ce5f2e876cd8ea607e7eb2f1085ac61ad6c8f0905c0cca55e80b"
+          }
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-encounter/a3_rate_join.py",
+      "source_sha256": "e7fbf52a85073e59d9571315fdd2117667803959cb317cb306513cdf430e0e96",
+      "bytes": 28218,
+      "packages": [
+        {
+          "package_id": "a3-encounter",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-encounter/src/main.rs",
+      "source_sha256": "5e68a2530af407f39402938a3859fbc39ebe27f6ae4ae6fe9a193c73be1c128b",
+      "bytes": 1619,
+      "packages": [
+        {
+          "package_id": "a3-encounter",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-encounter/tests/sealed.rs",
+      "source_sha256": "2d0ae770b974200382d9572a095a56487b51aa66651ca53e1386eb640d7b8319",
+      "bytes": 5241,
+      "packages": [
+        {
+          "package_id": "a3-encounter",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-encounter/tests/test_a3_rate_join.py",
+      "source_sha256": "1daa43c223dd98d405a7aefc2124c9326111db4f12ee8fc1b5b1130d6e48f919",
+      "bytes": 18373,
+      "packages": [
+        {
+          "package_id": "a3-encounter",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-feed-gaps/Cargo.toml",
+      "source_sha256": "af8abf5df470000ff613e13d2955f2ce3eaa77d389b163035170f95f9f5d119b",
+      "bytes": 665,
+      "packages": [
+        {
+          "package_id": "feed-gaps",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-feed-gaps/README.md",
+      "source_sha256": "c91bca67dd791c092f432823ef1fa01c26ea21a45a1aac66b03fbd2636ebfe30",
+      "bytes": 2536,
+      "packages": [
+        {
+          "package_id": "feed-gaps",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-feed-gaps/src/core/clip.rs",
+      "source_sha256": "ff145f01e987f944d89a0f9a6d801eb8139a8a0609b0ff39729ab159a96cdc26",
+      "bytes": 3426,
+      "packages": [
+        {
+          "package_id": "feed-gaps",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-feed-gaps/src/core/exclude.rs",
+      "source_sha256": "b7c752572dd83d0416f5cf6a82de8d794a6bb50c8a4a51efd4ff1f25dbae1920",
+      "bytes": 1508,
+      "packages": [
+        {
+          "package_id": "feed-gaps",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-feed-gaps/src/core/gaps.rs",
+      "source_sha256": "5f4cb738ad701ca73def12b109648bafa1b1474243ef5ceff253b6dd8a83ed35",
+      "bytes": 5130,
+      "packages": [
+        {
+          "package_id": "feed-gaps",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-feed-gaps/src/core/mod.rs",
+      "source_sha256": "fdaeedc3c483f829431dedad751b153cbea8ddc37b5d222e03b08611d35ddd70",
+      "bytes": 184,
+      "packages": [
+        {
+          "package_id": "feed-gaps",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-feed-gaps/src/core/report.rs",
+      "source_sha256": "b3aed776b1b0c8ee30cc7414cde0c447c5f963924cc6b591285024324146fe26",
+      "bytes": 4499,
+      "packages": [
+        {
+          "package_id": "feed-gaps",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-feed-gaps/src/core/timefmt.rs",
+      "source_sha256": "3526334f502bc8f4304544a6a0d1b993b832d20943769d9d8e8e70a4d8332fa8",
+      "bytes": 2967,
+      "packages": [
+        {
+          "package_id": "feed-gaps",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-feed-gaps/src/lib.rs",
+      "source_sha256": "e08e8f1c3aa57ae94e586452edbb62303b8875484838c424391b0ad7627ea226",
+      "bytes": 766,
+      "packages": [
+        {
+          "package_id": "feed-gaps",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-feed-gaps/src/main.rs",
+      "source_sha256": "8072ca0757241dbac26d0b598cd423e840f2349416956559e03bf21f3c8934f4",
+      "bytes": 1430,
+      "packages": [
+        {
+          "package_id": "feed-gaps",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-feed-gaps/src/shell/args.rs",
+      "source_sha256": "00757ac3628e444a1ada3ea8841e1673b48b2d0445d25d0c2a2a1d853d091339",
+      "bytes": 2021,
+      "packages": [
+        {
+          "package_id": "feed-gaps",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-feed-gaps/src/shell/mod.rs",
+      "source_sha256": "5410779d196cf49ef6c052b29c2e4186d30e6a0e5f2b369361b711e4f6237a39",
+      "bytes": 211,
+      "packages": [
+        {
+          "package_id": "feed-gaps",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-feed-gaps/src/shell/read.rs",
+      "source_sha256": "f464d77e8256df66965cbc7883e9fa9641942789867507c3af3acd17eb92df52",
+      "bytes": 4987,
+      "packages": [
+        {
+          "package_id": "feed-gaps",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-feed-gaps/src/shell/run.rs",
+      "source_sha256": "2ade583234142c304946c7444517e09faa4c5348d5f40af8a88bea44bba2f912",
+      "bytes": 2139,
+      "packages": [
+        {
+          "package_id": "feed-gaps",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-feed-gaps/tests/gaps.rs",
+      "source_sha256": "0133750e571c518bfa8037a1c3737b98b1eb646dc98b140ba4746f54bd709980",
+      "bytes": 23971,
+      "packages": [
+        {
+          "package_id": "feed-gaps",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-legacy-traj/examples/arrival_slice.rs",
+      "source_sha256": "d8917f9e1aec57249e946241e92ebf4507ee09cb4b080a824f9b8174eaa449ae",
+      "bytes": 4306,
+      "packages": [
+        {
+          "package_id": "legacy-trajectory",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-legacy-traj/src/main.rs",
+      "source_sha256": "e146e89df42dd45f92fb18da0ef9c9fa3c313dc4718b5d858967fa79d48858bd",
+      "bytes": 1669,
+      "packages": [
+        {
+          "package_id": "legacy-trajectory",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-math-ref/gen_consts.py",
+      "source_sha256": "3162228c8869bbd7712c4d7f9d3a63bfb5c44423e46da1c5a706b0f41265071d",
+      "bytes": 5718,
+      "packages": [
+        {
+          "package_id": "math-reference",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-math-ref/gen_hard_cw.py",
+      "source_sha256": "00dc7d9011853586d34e1eb55ad84bde937d094a20dc3b389123dc23eda7cb1f",
+      "bytes": 2358,
+      "packages": [
+        {
+          "package_id": "math-reference",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-math-ref/gen_ref.py",
+      "source_sha256": "191736200a7ea6cec05968c01377e6fa473158f6c14902eff79d21d7fcb44d31",
+      "bytes": 12160,
+      "packages": [
+        {
+          "package_id": "math-reference",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-msaw/examples/zip_extract_all.rs",
+      "source_sha256": "75977857a14e5222872d4e503d4bb82a16b79db747612103a4b29477e61b429f",
+      "bytes": 1616,
+      "packages": [
+        {
+          "package_id": "sector-memory",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-observer/README.md",
+      "source_sha256": "5c1254db330c2fad01df832484efff4de26fe20b20412809664f55fe71ac26fb",
+      "bytes": 8829,
+      "packages": [
+        {
+          "package_id": "p010-observer",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-observer/check-disk.py",
+      "source_sha256": "43af876be10115bdd714cb1e8518bd2b4fa5792abd6ed80218c6f1fbcc8e9fd7",
+      "bytes": 3397,
+      "packages": [
+        {
+          "package_id": "p010-observer",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-observer/collect-one.sh",
+      "source_sha256": "6fcb8e36bb2a4af131944af280bf285d72a736e711ae28bf18480c1eb0251889",
+      "bytes": 1363,
+      "packages": [
+        {
+          "package_id": "p010-observer",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-observer/install-user.sh",
+      "source_sha256": "49b094e722d4afd4b766021622924f9fc422c4b64ee36b0b6e5ceb955bc1b194",
+      "bytes": 2709,
+      "packages": [
+        {
+          "package_id": "p010-observer",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-observer/oaf_observer.py",
+      "source_sha256": "64807293577c60903e84ba190c9c69c33de3c097fec2d2c9be103d07d00086a7",
+      "bytes": 27673,
+      "packages": [
+        {
+          "package_id": "p010-observer",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-observer/prepare-transfer-bundle.py",
+      "source_sha256": "7cf0cfc961517a9ea0b262ac4203fed678d5a7392f2d3af0a1824c923a20af10",
+      "bytes": 12700,
+      "packages": [
+        {
+          "package_id": "p010-observer",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-observer/run-observer.sh",
+      "source_sha256": "ff6091a48689c1c071a8320fd122703a1e968b7b6d97309395b19b50e6e63196",
+      "bytes": 821,
+      "packages": [
+        {
+          "package_id": "p010-observer",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-observer/storage-budget.env.example",
+      "source_sha256": "c19de42da85ebb2296af35b1f95294051b69bbe0057c6da01b29873f1c4b8030",
+      "bytes": 256,
+      "packages": [
+        {
+          "package_id": "p010-observer",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-observer/systemd/user/openatca-collector@.service",
+      "source_sha256": "64f609bc0e2213427572231f5c9366af65b9a6824a191eba5400be8ad2d4fdb3",
+      "bytes": 1154,
+      "packages": [
+        {
+          "package_id": "p010-observer",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-observer/systemd/user/openatca-observer.service",
+      "source_sha256": "12f23749f60b9e3f926f8667e56f799df79b64585dd3b816aebd4bc7012dd51b",
+      "bytes": 884,
+      "packages": [
+        {
+          "package_id": "p010-observer",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-observer/tests/test_oaf_observer.py",
+      "source_sha256": "f659c19a3d8c9919552907cbe11c0f20d29c6e67d9a9c193e07caf1bb406da65",
+      "bytes": 11214,
+      "packages": [
+        {
+          "package_id": "p010-observer",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-observer/tests/test_prepare_transfer_bundle.py",
+      "source_sha256": "dd8bb25784e6255d26f0a249d9e8d16626801a6cd3a36ba99e26d8a73955c28c",
+      "bytes": 5739,
+      "packages": [
+        {
+          "package_id": "p010-observer",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-perf/examples/diag.rs",
+      "source_sha256": "4157f0c98ae65265ec95d65dbe5824f298b2bf50def6c07299e7442f4d3d817a",
+      "bytes": 25253,
+      "packages": [
+        {
+          "package_id": "performance-probes",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-regional-session/src/bin/regional-m4-h2-full-day.rs",
+      "source_sha256": "14bbebba66c5f3a6e9f1e3a12b4c6b3b08681a2d4b496fd80c20038b8e233c5d",
+      "bytes": 18692,
+      "packages": [
+        {
+          "package_id": "h2-sector",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-regional-session/src/migration_full_day.rs",
+      "source_sha256": "21f2cdfa14fa821edb0249a82b814eac23ce79fa33ad2e21a6256345a6ef7994",
+      "bytes": 21931,
+      "packages": [
+        {
+          "package_id": "h2-sector",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-regional-session/src/migration_full_day_runner.rs",
+      "source_sha256": "f3125ff07d5021608841af1d86853cb3bc60338e18c01a37c0e411d0bf626b1c",
+      "bytes": 36091,
+      "packages": [
+        {
+          "package_id": "h2-sector",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-sector-reconstruct/Cargo.toml",
+      "source_sha256": "bc684da3bd791c136fc47faa5e05bb4779368eaba20b65a5e648204960643c0f",
+      "bytes": 890,
+      "packages": [
+        {
+          "package_id": "h2-sector",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-sector-reconstruct/src/main.rs",
+      "source_sha256": "b2d5c32d4448ea1872d79d18d4a80176c130e7ded66f5475c8c18b682c5113a8",
+      "bytes": 107027,
+      "packages": [
+        {
+          "package_id": "h2-sector",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-shadow/Cargo.toml",
+      "source_sha256": "a8671ca5d8c74621dd83e229024e5dea6c1f00f77a9cce5b0b8a23c2536b0642",
+      "bytes": 1040,
+      "packages": [
+        {
+          "package_id": "shadow-comparison",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-shadow/README.md",
+      "source_sha256": "a1362dc96dc1505d7190b99cd4686f68087918576a3a9030538bcedab1713569",
+      "bytes": 5217,
+      "packages": [
+        {
+          "package_id": "shadow-comparison",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-shadow/src/args.rs",
+      "source_sha256": "db29225c9d3ff2f19e8a0ab856ac6eb3061ec87ed9f2e2bc691f5128ec635f96",
+      "bytes": 1586,
+      "packages": [
+        {
+          "package_id": "shadow-comparison",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-shadow/src/compare.rs",
+      "source_sha256": "956b60f88781efc955fa2ba60a9158836ccc17777e5f631cf99e77c1dec69db3",
+      "bytes": 30865,
+      "packages": [
+        {
+          "package_id": "shadow-comparison",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-shadow/src/geo.rs",
+      "source_sha256": "d7d9f84c66b4d2d0e0b73743b1ab666fd76d7e5f6ea8402f858be73eb6a63385",
+      "bytes": 5747,
+      "packages": [
+        {
+          "package_id": "shadow-comparison",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-shadow/src/guard.rs",
+      "source_sha256": "fd06a960b30de0d72f7026bc52fb04da3f82b5a066e4677090013eee515f2c9c",
+      "bytes": 349,
+      "packages": [
+        {
+          "package_id": "shadow-comparison",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-shadow/src/lib.rs",
+      "source_sha256": "3615e58b6e96590f0f7571bd115f2f76267acd44a64373893f683c7a62e1f32a",
+      "bytes": 2021,
+      "packages": [
+        {
+          "package_id": "shadow-comparison",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-shadow/src/main.rs",
+      "source_sha256": "39a4aa1464dbe1d3b3bc271e6f5256ddd50aa7cde8eafe49363bba02011bb40c",
+      "bytes": 1544,
+      "packages": [
+        {
+          "package_id": "shadow-comparison",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-shadow/src/model.rs",
+      "source_sha256": "5bae9de9f67847ea77b7aba71a17dd8bcfe358bb0a5df13ea5a57499e2a0fe3e",
+      "bytes": 3733,
+      "packages": [
+        {
+          "package_id": "shadow-comparison",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-shadow/src/pairing.rs",
+      "source_sha256": "58aa81c03fbc25cc77afd19ee8f5a626809701cfb335109359af0ee1a457ed87",
+      "bytes": 6599,
+      "packages": [
+        {
+          "package_id": "shadow-comparison",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-shadow/src/report.rs",
+      "source_sha256": "9ccd6ff9ac9f72e9bf650b4fee37d1b6b8c1fd742830ebc8e0d7c95087c798bc",
+      "bytes": 11807,
+      "packages": [
+        {
+          "package_id": "shadow-comparison",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-shadow/src/run.rs",
+      "source_sha256": "4fb078c06ddcbdc31667e4c218b6ca31af21ca3ad2e629f0ab27782be3b13208",
+      "bytes": 26846,
+      "packages": [
+        {
+          "package_id": "shadow-comparison",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-shadow/src/screen.rs",
+      "source_sha256": "61572759eb1869215da12369766a1f8024f6b69ae8beb208f7bea8cd73c97ea6",
+      "bytes": 50391,
+      "packages": [
+        {
+          "package_id": "shadow-comparison",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-shadow/src/thresholds.rs",
+      "source_sha256": "ce3824508773f629144460f3bf033e4cce1f0232c072e2dd7e1e9148c7d4eec3",
+      "bytes": 5628,
+      "packages": [
+        {
+          "package_id": "shadow-comparison",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-shadow/src/window.rs",
+      "source_sha256": "080753d073ce7755b73e775d23efa56e7541016016190f5543ccb33106c96e95",
+      "bytes": 2837,
+      "packages": [
+        {
+          "package_id": "shadow-comparison",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-shadow/tests/common/mod.rs",
+      "source_sha256": "2f729d8a4be811842d8c1cec14de9cc8eb6da9aa830600d283ed0f80d50e090c",
+      "bytes": 3659,
+      "packages": [
+        {
+          "package_id": "shadow-comparison",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-shadow/tests/pairing.rs",
+      "source_sha256": "60e6c69586ddd4d0b42d5d7cd724e29648e71056e28a1a3ffc676ce3ced3753d",
+      "bytes": 27678,
+      "packages": [
+        {
+          "package_id": "shadow-comparison",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-shadow/tests/position.rs",
+      "source_sha256": "c030be311fda1d2b6cd573eb02c9ec219f4ada2879e5f2864ac5fed8c6fa7499",
+      "bytes": 9899,
+      "packages": [
+        {
+          "package_id": "shadow-comparison",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-shadow/tests/report.rs",
+      "source_sha256": "3a0a1e54a4d51b7a6712c0646a2eab7a15f3b03132b34e08374576f29c29753a",
+      "bytes": 15956,
+      "packages": [
+        {
+          "package_id": "shadow-comparison",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-shadow/tests/screen.rs",
+      "source_sha256": "287a854adc7d60f5223d037827a7a8b6154745a6ad425ad9deeea1ff8d3037b3",
+      "bytes": 24581,
+      "packages": [
+        {
+          "package_id": "shadow-comparison",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-shadow/tests/sealed.rs",
+      "source_sha256": "2c39a07228593f2b4df007a9c181ea7954a60294f9293a56c3ecc83a1ac530ab",
+      "bytes": 10263,
+      "packages": [
+        {
+          "package_id": "shadow-comparison",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-stdds-census/Cargo.toml",
+      "source_sha256": "123e4c26585d754cce5f3bc3846a872b790b75f9370c2ed0863bf4b4066f9f38",
+      "bytes": 826,
+      "packages": [
+        {
+          "package_id": "stdds-census",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-stdds-census/README.md",
+      "source_sha256": "b294222945d93bc2139482df27f804658fc265883906d615d1411af61b36d5d6",
+      "bytes": 13773,
+      "packages": [
+        {
+          "package_id": "stdds-census",
+          "role": "companion",
+          "compatibility_overlay": {
+            "path": "overlays/05-README-md.json",
+            "sha256": "8cc27f9d8e1e3f1a7857d2c51b1961f9a308a42992d0bc962a08e737baf5b9ae",
+            "result_sha256": "9b02f23682ef92b37b4fb6eb60e03aaede1796ea5d717e339dc9e05d0acf6941"
+          }
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-stdds-census/src/census.rs",
+      "source_sha256": "e8faea5d46629247a83b503573df5cbdd325a1b462d1004ca90c3ced0a7d5b82",
+      "bytes": 94203,
+      "packages": [
+        {
+          "package_id": "stdds-census",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-stdds-census/src/dist.rs",
+      "source_sha256": "e1b511fc3272eed6282e2cd42c01cad0eaf49d8af62fdbb806fb4884751d936d",
+      "bytes": 3368,
+      "packages": [
+        {
+          "package_id": "stdds-census",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-stdds-census/src/guard.rs",
+      "source_sha256": "20389b7d970c59cb2e78a8194542689fd6b4ba241366c7a6593b2c84819e90de",
+      "bytes": 6742,
+      "packages": [
+        {
+          "package_id": "stdds-census",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-stdds-census/src/hist.rs",
+      "source_sha256": "d7789878a4f50bd1300a91d67e25683ca4bbeacb2d37806f80a7010d1865e36d",
+      "bytes": 3455,
+      "packages": [
+        {
+          "package_id": "stdds-census",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-stdds-census/src/lib.rs",
+      "source_sha256": "2b852a2821a8babecef8ce6ed0de55881c39dc747793eb10b82533409b72b858",
+      "bytes": 719,
+      "packages": [
+        {
+          "package_id": "stdds-census",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-stdds-census/src/main.rs",
+      "source_sha256": "659459158ae0c72904afa83eb0568527d60ea456f183beeac12912b93ed9446c",
+      "bytes": 10347,
+      "packages": [
+        {
+          "package_id": "stdds-census",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-stdds-census/src/read.rs",
+      "source_sha256": "f919a53a78ec4e8cf3e1db132c0b740206e581cd2c2f71454a528c91e327a69e",
+      "bytes": 40682,
+      "packages": [
+        {
+          "package_id": "stdds-census",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-stdds-census/src/report.rs",
+      "source_sha256": "df9b246d485cda2de3d8834bcd85ac27115d80e2062b62f2bae92e54e2ed7645",
+      "bytes": 34027,
+      "packages": [
+        {
+          "package_id": "stdds-census",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-stdds-census/src/xcheck.rs",
+      "source_sha256": "1527686961830c0b9496dd252eeeb68862a3001d999412e452feaa1e5354b264",
+      "bytes": 48044,
+      "packages": [
+        {
+          "package_id": "stdds-census",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-stdds-census/src/xcres.rs",
+      "source_sha256": "4e8ea955f28aeccd614eba0042081a5468e44d78c6423a05b1d1d3d4fa5bf3ff",
+      "bytes": 15500,
+      "packages": [
+        {
+          "package_id": "stdds-census",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-stdds-census/tests/guard_exit.rs",
+      "source_sha256": "96a96527ec6f6b41545ee169f29f6ba828ca9d4997fc08b27518f9b87545e601",
+      "bytes": 2609,
+      "packages": [
+        {
+          "package_id": "stdds-census",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-stdds-census/tests/wiring.rs",
+      "source_sha256": "490bf0f1b156e27a639fe633fe91915acc24253ebb70ebfc86376deaac1daffc",
+      "bytes": 7580,
+      "packages": [
+        {
+          "package_id": "stdds-census",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-stdds-ref/Cargo.toml",
+      "source_sha256": "9e6444367fab3089cf4099ab8456e968db3932f0640d12e412ec7a86793df5bf",
+      "bytes": 1072,
+      "packages": [
+        {
+          "package_id": "stdds-reference",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-stdds-ref/README.md",
+      "source_sha256": "806b003d07b4dfa2ee9a11dc9d4140531a3d190104585679e9f19a792ef43672",
+      "bytes": 8817,
+      "packages": [
+        {
+          "package_id": "stdds-reference",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-stdds-ref/capture_adsb_lol.py",
+      "source_sha256": "ffbacd4cc9f7dd508d514f84ce413c08017fc88a5feb7c0a3aae58c20cbe0d3b",
+      "bytes": 42124,
+      "packages": [
+        {
+          "package_id": "stdds-reference",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-stdds-ref/plan_run.py",
+      "source_sha256": "4ec841fe5eea506b07e6d45ca4efd106e46d253b97801387cd581ddf91bdadee",
+      "bytes": 11639,
+      "packages": [
+        {
+          "package_id": "stdds-reference",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-stdds-ref/src/engine.rs",
+      "source_sha256": "1dc78e5abdb1f3c60aa4c41480915d396d220fda555559f54fd18e990f93c2f0",
+      "bytes": 20244,
+      "packages": [
+        {
+          "package_id": "stdds-reference",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-stdds-ref/src/guard.rs",
+      "source_sha256": "2a41e10374520504a789b2dd150b06a243b4013b362f8f1adcd974daedf8b5a2",
+      "bytes": 9541,
+      "packages": [
+        {
+          "package_id": "stdds-reference",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-stdds-ref/src/lib.rs",
+      "source_sha256": "fdc9c2abe7cd2c2ef841b04c8ee13172980b5d75746e0c2e44c5c56eec1c392c",
+      "bytes": 1389,
+      "packages": [
+        {
+          "package_id": "stdds-reference",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-stdds-ref/src/load.rs",
+      "source_sha256": "a2ac1704f007248fc8584c64c20215600730e3cfc7c1ad2cbd0a466143a270f3",
+      "bytes": 14290,
+      "packages": [
+        {
+          "package_id": "stdds-reference",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-stdds-ref/src/main.rs",
+      "source_sha256": "461479bb5065334df977470cbbf2e9f0fa9052a09b7993c2d53c21268ba5c9f0",
+      "bytes": 16249,
+      "packages": [
+        {
+          "package_id": "stdds-reference",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-stdds-ref/src/model.rs",
+      "source_sha256": "15da7424c137dbec2458c20ff0f8405c0f5280a49fa61ca9e35bf3c2389abaf7",
+      "bytes": 6920,
+      "packages": [
+        {
+          "package_id": "stdds-reference",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-stdds-ref/src/publish.rs",
+      "source_sha256": "650c32225da652498104e5142c6f031ce0e5266f9b76bc17ab8678f0811dae9a",
+      "bytes": 12850,
+      "packages": [
+        {
+          "package_id": "stdds-reference",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-stdds-ref/src/report.rs",
+      "source_sha256": "45f8ceebe82d06e26fd497fdb2667f343b6b9f99d84d85b6b6bf84182019060a",
+      "bytes": 23716,
+      "packages": [
+        {
+          "package_id": "stdds-reference",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-stdds-ref/src/run.rs",
+      "source_sha256": "91f3a8583da5e7fa92a5880463dfb844d716778357073b6dbe9a55da05908e7f",
+      "bytes": 7129,
+      "packages": [
+        {
+          "package_id": "stdds-reference",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-stdds-ref/src/selection.rs",
+      "source_sha256": "dcc496b90bc98a33a908f00989771f713a4beda34b4907a480f319bf7fb88b66",
+      "bytes": 5573,
+      "packages": [
+        {
+          "package_id": "stdds-reference",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-stdds-ref/src/sources.rs",
+      "source_sha256": "04f44a957714d39c6d3b360fb55a2e5920c264083733b4f8d87e8f0f8c3c2991",
+      "bytes": 4977,
+      "packages": [
+        {
+          "package_id": "stdds-reference",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "tools/oa-stdds-ref/tests/scoring.rs",
+      "source_sha256": "3f5a5653ab132d3c81ebdba915925dd842236cb3161a8bbe6d8a2eea9136b476",
+      "bytes": 49466,
+      "packages": [
+        {
+          "package_id": "stdds-reference",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "tools/p002_build.sh",
+      "source_sha256": "e6f7d1c70718e1ee59d4ba5ebee36ff8eec255ddda065ae89ffb123272aa3a14",
+      "bytes": 1063,
+      "packages": [
+        {
+          "package_id": "p002-zau",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "tools/prepare_rust_proof_controls.py",
+      "source_sha256": "3f5e98eff24c285c3ad42490a4e71466a80169f18bff90a144b5fe7d77bc80b5",
+      "bytes": 14534,
+      "packages": [
+        {
+          "package_id": "proof-controls",
+          "role": "move",
+          "compatibility_overlay": {
+            "path": "overlays/06-prepare_rust_proof_controls-py.json",
+            "sha256": "817d2e88efffa22d654c37e978178947f9d730038c653b0497462e4964b44705",
+            "result_sha256": "268b53f3e01952b4fde320575d5f0bd1049c40a43db017075bbd773e1aa043da"
+          }
+        }
+      ]
+    },
+    {
+      "path": "tools/replay_clean_env.sh",
+      "source_sha256": "3acd6a06d4a3dadb7b43e98c1c76878c440130078e272a1371eee4135b9dc6bd",
+      "bytes": 1114,
+      "packages": [
+        {
+          "package_id": "p010-observer",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "tools/replay_compare.sh",
+      "source_sha256": "fb7f8af83c676ed504d8cf50316215b9e93d4b88c8f2cc60f8a29f039f5e013b",
+      "bytes": 16714,
+      "packages": [
+        {
+          "package_id": "p010-observer",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "tools/replay_compare_overlay.patch",
+      "source_sha256": "dd1cefe4d1de36552c372cb61e742efa8172e2dfa5f2fc82a13f28f9888efa84",
+      "bytes": 32190,
+      "packages": [
+        {
+          "package_id": "p010-observer",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "tools/replay_overlay_apply.sh",
+      "source_sha256": "9ee4a87981b33c3c41d9ac687f9c98ae1b6f6f719df712458e814ec3a70a0b8b",
+      "bytes": 4153,
+      "packages": [
+        {
+          "package_id": "p010-observer",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "tools/repro_package_io.py",
+      "source_sha256": "718557a7c3fab40dad96072b36f8128a4fa1e1b374708604d4edda0e9c2d3b66",
+      "bytes": 19077,
+      "packages": [
+        {
+          "package_id": "p002-zau",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "tools/repro_zau_args.py",
+      "source_sha256": "87c28d39404bdc80509e81670d667343b6367cf89b75e7c3d0678a9f8e941b99",
+      "bytes": 2656,
+      "packages": [
+        {
+          "package_id": "p002-zau",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "tools/reproduce_p010.py",
+      "source_sha256": "e776d16ae9bbe42c41c3f2495e543cdb188bf805b7f0871cdde9ff730824d924",
+      "bytes": 124453,
+      "packages": [
+        {
+          "package_id": "p010-observer",
+          "role": "move",
+          "compatibility_overlay": {
+            "path": "overlays/07-reproduce_p010-py.json",
+            "sha256": "4c39423d4f18f15f5ec3ad8f7d53814b5de3e45aae169e13ecda38173dca65b4",
+            "result_sha256": "fcb1df6fe56b3a559fef3a7c1fea9f0c14c29218d368964c51ecba966bcd86b6"
+          }
+        }
+      ]
+    },
+    {
+      "path": "tools/reproduce_zau.sh",
+      "source_sha256": "64a4bd2f47520c6bd65f0c95d3bceb8672ab18d9a17e4c8570c02ebcd23e2cd5",
+      "bytes": 9161,
+      "packages": [
+        {
+          "package_id": "p002-zau",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "tools/run_comparison.py",
+      "source_sha256": "e383719aee265079e9654acb80049a0a2abf6fb21188eff3500eb1c04d6e8110",
+      "bytes": 39842,
+      "packages": [
+        {
+          "package_id": "comparison-benchmark",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "tools/run_m3_synthetic_drill.py",
+      "source_sha256": "893a600a23bcc17b0a5c91efb48a5ffc055894e965cb762f266ab337e6cf8854",
+      "bytes": 22158,
+      "packages": [
+        {
+          "package_id": "m3-selector",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "tools/test_adsb_snapshot_capture.py",
+      "source_sha256": "b69e8e79b5ec7f3abc7f3063b48472e9ade550c767de3856859039ea4e841787",
+      "bytes": 20642,
+      "packages": [
+        {
+          "package_id": "zau-snapshot",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "tools/test_build_p010_receipts.py",
+      "source_sha256": "bc2228a0c585063b4e8a59aac47b75af2add3d6f265ce28c5a2413823320822f",
+      "bytes": 7108,
+      "packages": [
+        {
+          "package_id": "p010-observer",
+          "role": "move",
+          "compatibility_overlay": {
+            "path": "overlays/08-test_build_p010_receipts-py.json",
+            "sha256": "999b00dee9da3ccd42bc9d5c274debeffc91b24ea8c66c38c14f35832bd94444",
+            "result_sha256": "85efe6524605f94a6d7a01f48f7a6a7f92b236404c5f5f8525d8d96d167823a4"
+          }
+        }
+      ]
+    },
+    {
+      "path": "tools/test_comparison_evaluator.py",
+      "source_sha256": "1d7ca4cecb07f0cf45d2c70a1d27088d89bb2d20ce5e2229b667377d2a9809ba",
+      "bytes": 30456,
+      "packages": [
+        {
+          "package_id": "comparison-benchmark",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "tools/test_comparison_protocol.py",
+      "source_sha256": "437677668f3e4eb062ecc84a27bd51e36ec91537d3e126ac8305a6b4f88669ef",
+      "bytes": 10257,
+      "packages": [
+        {
+          "package_id": "comparison-benchmark",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "tools/test_comparison_reference.py",
+      "source_sha256": "1a4ef3fb67801fe1f5197dfcef475f80991a2f3957f93e062feae0ee9f329c46",
+      "bytes": 24369,
+      "packages": [
+        {
+          "package_id": "comparison-benchmark",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "tools/test_generate_oscal_control_map.py",
+      "source_sha256": "3f1e82152353ea17d6185c14db24d3d17e37201ec6975f96331b2f45a9d98104",
+      "bytes": 5478,
+      "packages": [
+        {
+          "package_id": "oscal-high",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "tools/test_j2_portability.py",
+      "source_sha256": "7f29ef98987d3a81d33d18a7ec7a2f265fe33c9dc595858063fef7f1cc7c5d6c",
+      "bytes": 19297,
+      "packages": [
+        {
+          "package_id": "format-j2",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "tools/test_latency_validation.py",
+      "source_sha256": "2ddafac621f28514862be08e04ae6605e496bae075613ed8b13ad925cae2cba2",
+      "bytes": 4466,
+      "packages": [
+        {
+          "package_id": "latency-study",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "tools/test_m3_synthetic_drill.py",
+      "source_sha256": "40cc1ee48a6b11f46235047c55ffb1659d668e384e5465db518f2b572b817d5b",
+      "bytes": 3375,
+      "packages": [
+        {
+          "package_id": "m3-selector",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "tools/test_migration_evidence.py",
+      "source_sha256": "f39c785544e3d777af2719eae2a6c028680077ba86b86fac491c41467639ac4e",
+      "bytes": 28652,
+      "packages": [
+        {
+          "package_id": "m6-migration",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "tools/test_motion_study.py",
+      "source_sha256": "05017f6e92a35628914fb33a2201a344a9ce784ccc0d9c8fb8f02fe00ea2ec3a",
+      "bytes": 30671,
+      "packages": [
+        {
+          "package_id": "motion-study",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "tools/test_oa_core_release_stage.py",
+      "source_sha256": "747d921168aaf8f633680c6b0e237823aebf4c00fd6806b7c8e1d9961366c283",
+      "bytes": 15375,
+      "packages": [
+        {
+          "package_id": "core-01-staging",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "tools/test_plan_run.py",
+      "source_sha256": "b46df8502351754f2d9ddaa3268907d3b43a7563190e2db38d8cb69eaabce364",
+      "bytes": 5726,
+      "packages": [
+        {
+          "package_id": "stdds-reference",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "tools/test_prepare_rust_proof_controls.py",
+      "source_sha256": "95de71656c6a83e306ef3d9e4d8f8c40f09c87a0d702f40d540be0e462edf775",
+      "bytes": 10819,
+      "packages": [
+        {
+          "package_id": "proof-controls",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "tools/test_replay_compare.py",
+      "source_sha256": "1b75471afa97fe58384c834a9f9b0420ed8b246fe3e1f15e3f11b85fa43b6d4a",
+      "bytes": 35675,
+      "packages": [
+        {
+          "package_id": "p010-observer",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "tools/test_repro_package_io.py",
+      "source_sha256": "7710b008a59c6f893bae1a203bad0fa068ce1aff26c546bfbc872ce2ef4e77f1",
+      "bytes": 6954,
+      "packages": [
+        {
+          "package_id": "p002-zau",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "tools/test_reproduce_p010.py",
+      "source_sha256": "b13284b4b2c59ce25ab1c23035207aa912b902b646aa54cf5c5957ba1752bf04",
+      "bytes": 33202,
+      "packages": [
+        {
+          "package_id": "p010-observer",
+          "role": "move",
+          "compatibility_overlay": {
+            "path": "overlays/09-test_reproduce_p010-py.json",
+            "sha256": "d9bb3f4c1cc03abd5b62e441b6e17880ecb269d9161298520bb5651ef4f94612",
+            "result_sha256": "613057588e7a847a912a6b3ceeb8bee851c1525bc656ea3523ba9ba511dbda9a"
+          }
+        }
+      ]
+    },
+    {
+      "path": "tools/test_reproduce_zau.py",
+      "source_sha256": "adf52a6649ff5b07233f9632204221dcbd39e73ffb135aa80a5e5e090319e81a",
+      "bytes": 14878,
+      "packages": [
+        {
+          "package_id": "p002-zau",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "tools/test_run_comparison.py",
+      "source_sha256": "89f68a5da587be06647114a4f006f29cfe76e8f235081cdcecaeeb0259a71fe1",
+      "bytes": 20409,
+      "packages": [
+        {
+          "package_id": "comparison-benchmark",
+          "role": "move",
+          "compatibility_overlay": {
+            "path": "overlays/10-test_run_comparison-py.json",
+            "sha256": "868f97df26716b896208d54e4e16a1fce99b82951839aee40db004f025b3287a",
+            "result_sha256": "1f1b71ed81bf2b5e6421efc6cbae1f02f8e1565359b6c8cb5582e4e3970fdd22"
+          }
+        }
+      ]
+    },
+    {
+      "path": "tools/test_track_set_score.py",
+      "source_sha256": "133a2af0f851ea050aaa788f9a19a4a9981ca31a36a5432664ea04ae336d3719",
+      "bytes": 27849,
+      "packages": [
+        {
+          "package_id": "p002-zau",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "tools/test_tracker_tail.py",
+      "source_sha256": "6e3aa1434809bf9fd0578196dcd0ad766c89de8b8f755a609db98a52cf9b392f",
+      "bytes": 7061,
+      "packages": [
+        {
+          "package_id": "p002-zau",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "tools/test_turn_onset.py",
+      "source_sha256": "e03b18d077b7b3261ee6f2d4c4be234f889a6d6662dd2ea9a88631bfa036aa2f",
+      "bytes": 20760,
+      "packages": [
+        {
+          "package_id": "turn-scoring",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "tools/testdata/p002.txt",
+      "source_sha256": "ae44f8bca391656d3c1e8500f68c64715079117d2634e27e00a7605204bd4518",
+      "bytes": 242,
+      "packages": [
+        {
+          "package_id": "p002-zau",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "tools/testdata/tracker_tail_synthetic.csv",
+      "source_sha256": "2c1c2d6d198bfc0aa82e409fbe77af2f6f9949b43bde4bbeae88c472248944a4",
+      "bytes": 1072,
+      "packages": [
+        {
+          "package_id": "p002-zau",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "tools/track_set_score.py",
+      "source_sha256": "e647745fa30f1c8210edd5402bf4e78fd31590e9c7c71d27a427e06940bb253e",
+      "bytes": 43844,
+      "packages": [
+        {
+          "package_id": "p002-zau",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "tools/tracker_tail.py",
+      "source_sha256": "9c205581df02510941aeea7ae480d45ef6ea2af59cb1151b68616fce3c71efad",
+      "bytes": 21766,
+      "packages": [
+        {
+          "package_id": "p002-zau",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "tools/turn_onset.py",
+      "source_sha256": "87d2c4b1d178c263be4e524828c913fd34f8802a8f4c262c259ec814bb0efa0f",
+      "bytes": 32026,
+      "packages": [
+        {
+          "package_id": "turn-scoring",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "tools/zau_manifest.sh",
+      "source_sha256": "2966ab346ec8c8ec7696196cae4dbd5297b99b61030f3c95b53b0a786872377e",
+      "bytes": 5166,
+      "packages": [
+        {
+          "package_id": "p002-zau",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "validation/a3-rates-20261119-v1.json",
+      "source_sha256": "10d5a9ec4c40b0673e8fe0e57cb9613ff465cfd5b8cb9f7e2f8a7da54d8f1fe3",
+      "bytes": 14473,
+      "packages": [
+        {
+          "package_id": "a3-encounter",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "validation/comparison-protocol-v1.json",
+      "source_sha256": "5463f6954a5a0dcbfa8de5034242b7c4c8a8c73f4ea06c2920a80b90171c2f46",
+      "bytes": 15942,
+      "packages": [
+        {
+          "package_id": "comparison-benchmark",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "validation/latency-v1.json",
+      "source_sha256": "946a0c28740afbaf3a0e4a66e3b13d58a95637f31e2586db8181540891552eb8",
+      "bytes": 3017,
+      "packages": [
+        {
+          "package_id": "latency-study",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "validation/motion-study-v1.json",
+      "source_sha256": "bd33609f2ddf189a0ea8377522f20b8d2ac7706d8e45ba90285b0c1d27a93989",
+      "bytes": 8986,
+      "packages": [
+        {
+          "package_id": "motion-study",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "validation/network-stress-10240-v1.json",
+      "source_sha256": "40c7a58ab28e2789d9fef3ff2e86077fa290ae75456ded9fb6e329e246c89b3b",
+      "bytes": 6104,
+      "packages": [
+        {
+          "package_id": "radar-performance",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "validation/oa-creusot-check/.gitignore",
+      "source_sha256": "36cd04668bd0fc88c2bf044fe9add609762e05d424861ae0701f6a52619f04ef",
+      "bytes": 20,
+      "packages": [
+        {
+          "package_id": "proof-controls",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "validation/oa-creusot-check/Cargo.lock",
+      "source_sha256": "30ce4b4065a6a4d1a728556e7cf1709e3c22429f6cd27cc694a7bfaa9001a3aa",
+      "bytes": 6011,
+      "packages": [
+        {
+          "package_id": "proof-controls",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "validation/oa-creusot-check/Cargo.toml",
+      "source_sha256": "6e5d198694a29e0fbc690a3661d7dc192986d1e9856e3ba8fdc0a00a84ea77fb",
+      "bytes": 655,
+      "packages": [
+        {
+          "package_id": "proof-controls",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "validation/oa-creusot-check/README.md",
+      "source_sha256": "8cef6cc81b5576bededf3db5f1c3c3ca39bedde662e39f6af7ab68e02852eb90",
+      "bytes": 2628,
+      "packages": [
+        {
+          "package_id": "proof-controls",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "validation/oa-creusot-check/rust-toolchain.toml",
+      "source_sha256": "d56c2035dd97be56f70a1277415578de41a8e7fdb8f8d8c003041d2742bfe680",
+      "bytes": 293,
+      "packages": [
+        {
+          "package_id": "proof-controls",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "validation/oa-creusot-check/src/lib.rs",
+      "source_sha256": "8147ab76f6d6ad7e0ce3242e1b92e3562bd9181b5c6752655849a7723cb6b6ee",
+      "bytes": 211,
+      "packages": [
+        {
+          "package_id": "proof-controls",
+          "role": "move"
+        }
+      ]
+    },
+    {
+      "path": "validation/oa-creusot-check/why3find.json",
+      "source_sha256": "240784178936fa69b4fd8c80d835d80e17058e7b869da24a9cd97b18a98da0cd",
+      "bytes": 484,
+      "packages": [
+        {
+          "package_id": "proof-controls",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "validation/portability-drill-v1.json",
+      "source_sha256": "cb76b5ce715ad1c84647a4dd9147056edc432552fd149d2ab66fed48866b1f4d",
+      "bytes": 1603,
+      "packages": [
+        {
+          "package_id": "format-j2",
+          "role": "companion"
+        }
+      ]
+    },
+    {
+      "path": "validation/rust-proof-status.json",
+      "source_sha256": "dc75b1712788b93f6cc4eea1b5c38909db02052486398612e8c54dd1f802c351",
+      "bytes": 132600,
+      "packages": [
+        {
+          "package_id": "proof-controls",
+          "role": "companion"
+        }
+      ]
+    }
+  ],
+  "mixed_file_ranges": [
+    {
+      "path": "crates/oa-mva/tests/real_data.rs",
+      "source_lines": "251\u2013311",
+      "line_count": 61,
+      "role": "CLI-only MVA survey regression",
+      "ci_test_disposition": "Calls CARGO_BIN_EXE_oa-mva-check at :254 and checks the historic RFD survey/exit behavior. Move with diagnostic, keep library cases and workspace CI."
+    },
+    {
+      "path": "crates/oa-track-tools/src/main.rs",
+      "source_lines": "1383\u20131650",
+      "line_count": 268,
+      "role": "P010 public-window metadata and scoped run",
+      "ci_test_disposition": "Move with pinned window recipe/receipts; generic workspace CI loses only the window-specific tests, not CLI or tracker tests."
+    },
+    {
+      "path": "crates/oa-track-tools/src/main.rs",
+      "source_lines": "1868\u20132055",
+      "line_count": 188,
+      "role": "P010 public-window test module",
+      "ci_test_disposition": "Move the suite as evidence regression; retain generic tracker, digest and CLI boundary tests."
+    },
+    {
+      "path": "crates/oa-track-tools/src/main.rs",
+      "source_lines": "73\u2013207",
+      "line_count": 135,
+      "role": "P010 public-window CLI data, bounds and helpers",
+      "ci_test_disposition": "Only runtime caller is the P010 wrapper (tools/reproduce_p010.py:1570); move with public-window tests, keep ordinary replay and shared guard code."
+    },
+    {
+      "path": "tools/oa-encounter/tests/shell.rs",
+      "source_lines": "82\u2013114",
+      "line_count": 33,
+      "role": "Evidence CLI subprocess refusal",
+      "ci_test_disposition": "Move only CARGO_BIN_EXE_oa-encounter case; keep shared encounter parse/guard tests."
+    },
+    {
+      "path": "tools/oa-legacy-traj/tests/shell.rs",
+      "source_lines": "165\u2013244",
+      "line_count": 80,
+      "role": "Evidence trajectory CLI subprocess refusal",
+      "ci_test_disposition": "Move the oa-legacy-traj executable case; keep shared trajectory and reusable library shell assertions."
+    },
+    {
+      "path": "tools/test_sealed_guard.py",
+      "source_lines": "326\u2013347",
+      "line_count": 22,
+      "role": "Evidence-wrapper refusal cases",
+      "ci_test_disposition": "Move replay_compare.sh and p002_build.sh subprocess cases; retained direct guard cases merge into active guard coverage."
+    }
+  ],
+  "mixed_source_context": [
+    {
+      "path": "crates/oa-mva/tests/real_data.rs",
+      "source_sha256": "0f0df1786857bb0213aaa160a98cb564b9ea4547b7855cdbab6f2c8f67df6812",
+      "bytes": 12509,
+      "disposition": "mixed_source_context"
+    },
+    {
+      "path": "crates/oa-track-tools/src/main.rs",
+      "source_sha256": "921aa215956397811af73f72a53f65c0c95a9b0438ce3af12eece20e06e9ff90",
+      "bytes": 81608,
+      "disposition": "mixed_source_context",
+      "compatibility_overlay": {
+        "path": "overlays/01-main-rs.json",
+        "sha256": "43272364fe44333f01622addb16ebceb4eba8bb2f2b1b87d93f6ff5da32b7e05",
+        "result_sha256": "20e42b25ebaeb05605e56c60843be82e269e924366062ae6b0656e14505066ed"
+      }
+    },
+    {
+      "path": "tools/oa-encounter/tests/shell.rs",
+      "source_sha256": "835e71588b176765fa76d90235514fe0ab194091042e6d75bdfcbfc169efa73f",
+      "bytes": 24265,
+      "disposition": "mixed_source_context"
+    },
+    {
+      "path": "tools/oa-legacy-traj/tests/shell.rs",
+      "source_sha256": "d67d70785e2ccf908897c6563f8e1e7c005e8e1843daaed113ce3a80ace8e45d",
+      "bytes": 10304,
+      "disposition": "mixed_source_context"
+    },
+    {
+      "path": "tools/test_sealed_guard.py",
+      "source_sha256": "aa7efe87e0160205ad7e25b7d2cb9252f9c9be51b115e3b6def3217437a8a4c7",
+      "bytes": 28082,
+      "disposition": "mixed_source_context",
+      "compatibility_overlay": {
+        "path": "overlays/11-test_sealed_guard-py.json",
+        "sha256": "67f846ce8f921f80be1d86f5d4eb847d57bbe2c76bcaa6e58a3b73d62a1fae2c",
+        "result_sha256": "6d0e04406bfe581fb2813dbd4aabaabc023b34d3b5fd1ab7f7439853095b187d"
+      }
+    }
+  ],
+  "compatibility_overlay_index": {
+    "path": "overlays/index.json",
+    "sha256": "340aaaf0ce47e706c83fadd9d4537316b993d4b0b950170e978911176cb2484c",
+    "count": 11
+  },
+  "scope_counts": {
+    "selected_source_paths": 236,
+    "mixed_file_ranges": 7,
+    "mixed_context_files": 5
+  }
+}

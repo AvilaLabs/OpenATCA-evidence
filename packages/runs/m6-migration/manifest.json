@@ -1,0 +1,76 @@
+{
+  "package_id": "m6-migration",
+  "title": "M6/H3 migration evidence bundle",
+  "label": "EXACT-SOURCE HISTORICAL",
+  "status": "source-covered; run unqualified unless all required input bindings are verified",
+  "source": {
+    "repository": "AvilaLabs/OpenATCA",
+    "commit": "64c44e714bc47bdeb956e671d7e15aa4f06edfde",
+    "contract_anchor": "tools/migration_evidence.py",
+    "source_files": [
+      {
+        "path": "tools/migration_evidence.py",
+        "source_sha256": "1ed9a1e9214e23953e80890316955ed4153e2abdd9c104fe12380545403d48cc",
+        "bytes": 95181,
+        "disposition": "move"
+      },
+      {
+        "path": "tools/test_migration_evidence.py",
+        "source_sha256": "f39c785544e3d777af2719eae2a6c028680077ba86b86fac491c41467639ac4e",
+        "bytes": 28652,
+        "disposition": "move"
+      }
+    ],
+    "mixed_file_ranges": [],
+    "mixed_source_context": [],
+    "manifest_path": "source/64c44e7/manifest.json",
+    "execution_source": "Original public checkout at the pinned commit; apply only separately hashed compatibility overlays listed on source file records to an isolated execution copy.",
+    "execution_mode": "exact-source"
+  },
+  "toolchain_and_recipe": {
+    "toolchain": "Python 3.14.4",
+    "run_command": [
+      "python3",
+      "tools/migration_evidence.py",
+      "--manifest",
+      "<bounded-M6-v1.json>",
+      "--out-dir",
+      "<new-private-directory>"
+    ],
+    "required_bindings": [
+      "M6 manifest artifact paths and SHA-256 values for each included hazard, shadow, exposure, containment and drill artifact"
+    ],
+    "output_contract": [
+      "new mode-0700 output directory containing m6-evidence.json",
+      "status COMPLETE_FOR_HUMAN_REVIEW or incomplete",
+      "never operational readiness or FAA acceptance"
+    ],
+    "tests": [
+      "python3 tools/test_migration_evidence.py"
+    ],
+    "scope_limit": "All run-specific artifacts and hashes are unavailable; generated human-review bundle is not claimed."
+  },
+  "input_bindings": [
+    {
+      "kind": "run-specific recorded/private inputs",
+      "sha256": "UNKNOWN",
+      "state": "not-qualified until an authorized input owner supplies a verifiable binding"
+    }
+  ],
+  "output_contract": [
+    "new mode-0700 output directory containing m6-evidence.json",
+    "status COMPLETE_FOR_HUMAN_REVIEW or incomplete",
+    "never operational readiness or FAA acceptance"
+  ],
+  "tests": [
+    {
+      "command": "python3 tools/test_migration_evidence.py",
+      "result": "not-run; source test files are pinned below"
+    }
+  ],
+  "scope_limit": "All run-specific artifacts and hashes are unavailable; generated human-review bundle is not claimed.",
+  "nonclaims": [
+    "No private or FAA-derived input/output was copied.",
+    "An UNKNOWN input hash blocks execution qualification; it is not replaced by a fabricated digest."
+  ]
+}

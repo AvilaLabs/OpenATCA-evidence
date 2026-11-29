@@ -1,0 +1,19 @@
+{
+  "schema": "openatca.compatibility-overlay.v1",
+  "label": "compatibility overlay",
+  "source_commit": "64c44e714bc47bdeb956e671d7e15aa4f06edfde",
+  "source_path": "crates/oa-track-tools/src/main.rs",
+  "original_sha256": "921aa215956397811af73f72a53f65c0c95a9b0438ce3af12eece20e06e9ff90",
+  "result_sha256": "20e42b25ebaeb05605e56c60843be82e269e924366062ae6b0656e14505066ed",
+  "original_bytes": 81608,
+  "result_bytes": 82270,
+  "operations": [
+    {
+      "offset": 81331,
+      "remove_length": 269,
+      "original_slice_sha256": "9400a3de582a5e465a9b6243f1ae130f5e408fbb75acc9a3e79c339ee614fbe5",
+      "replacement_utf8": "        // Use the compiled public seal rules to choose neutral temporary fixtures.\n        let synthetic_root = std::env::temp_dir();\n        let sealed_entry = oa_sealed::LIST\n            .lines()\n            .find_map(|line| line.strip_prefix(\"seal \"))\n            .expect(\"compiled seal list has an explicit path\");\n        let sealed_entry = sealed_entry\n            .strip_suffix('*')\n            .expect(\"compiled fixture entry is a prefix rule\");\n        assert!(oa_sealed::refuse(&synthetic_root.join(sealed_entry).join(\"fixture.oaf\")).is_err());\n        let sealed_day = oa_sealed::LIST\n            .lines()\n            .find_map(|line| line.strip_prefix(\"day \"))\n            .expect(\"compiled seal list has a sealed day\");\n        assert!(oa_sealed::refuse(\n            &synthetic_root\n                .join(\"derived\")\n                .join(sealed_day)\n                .join(\"fixture.oaf\")\n        )\n        .is_err());\n"
+    }
+  ],
+  "change_scope": "Location-only portability patch; no parser, scoring or guard decision intended to change."
+}

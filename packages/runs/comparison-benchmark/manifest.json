@@ -1,0 +1,150 @@
+{
+  "package_id": "comparison-benchmark",
+  "title": "Frozen kinematic comparison protocol and evaluators",
+  "label": "EXACT-SOURCE HISTORICAL",
+  "status": "source-covered; run unqualified unless all required input bindings are verified",
+  "source": {
+    "repository": "AvilaLabs/OpenATCA",
+    "commit": "64c44e714bc47bdeb956e671d7e15aa4f06edfde",
+    "contract_anchor": "tools/run_comparison.py",
+    "source_files": [
+      {
+        "path": "tools/comparison_baseline.py",
+        "source_sha256": "a48d8a5c05c223557aba43f07962b96c193f5682c596b5da5f9b166f5036b2e9",
+        "bytes": 10722,
+        "disposition": "move"
+      },
+      {
+        "path": "tools/comparison_evaluator.py",
+        "source_sha256": "0029f65850e0eb97474362792b7ff07e3128c66db74ee3b03b516431157d941e",
+        "bytes": 41823,
+        "disposition": "move"
+      },
+      {
+        "path": "tools/comparison_reference.py",
+        "source_sha256": "56d0a5fd6b01eaeec3c871eba6f18118ad5743198e0582c15d29c57f819f4342",
+        "bytes": 55476,
+        "disposition": "move"
+      },
+      {
+        "path": "tools/run_comparison.py",
+        "source_sha256": "e383719aee265079e9654acb80049a0a2abf6fb21188eff3500eb1c04d6e8110",
+        "bytes": 39842,
+        "disposition": "move"
+      },
+      {
+        "path": "tools/test_comparison_evaluator.py",
+        "source_sha256": "1d7ca4cecb07f0cf45d2c70a1d27088d89bb2d20ce5e2229b667377d2a9809ba",
+        "bytes": 30456,
+        "disposition": "move"
+      },
+      {
+        "path": "tools/test_comparison_protocol.py",
+        "source_sha256": "437677668f3e4eb062ecc84a27bd51e36ec91537d3e126ac8305a6b4f88669ef",
+        "bytes": 10257,
+        "disposition": "move"
+      },
+      {
+        "path": "tools/test_comparison_reference.py",
+        "source_sha256": "1a4ef3fb67801fe1f5197dfcef475f80991a2f3957f93e062feae0ee9f329c46",
+        "bytes": 24369,
+        "disposition": "move"
+      },
+      {
+        "path": "tools/test_run_comparison.py",
+        "source_sha256": "89f68a5da587be06647114a4f006f29cfe76e8f235081cdcecaeeb0259a71fe1",
+        "bytes": 20409,
+        "disposition": "move",
+        "compatibility_overlay": {
+          "path": "overlays/10-test_run_comparison-py.json",
+          "sha256": "868f97df26716b896208d54e4e16a1fce99b82951839aee40db004f025b3287a",
+          "result_sha256": "1f1b71ed81bf2b5e6421efc6cbae1f02f8e1565359b6c8cb5582e4e3970fdd22"
+        }
+      },
+      {
+        "path": "validation/comparison-protocol-v1.json",
+        "source_sha256": "5463f6954a5a0dcbfa8de5034242b7c4c8a8c73f4ea06c2920a80b90171c2f46",
+        "bytes": 15942,
+        "disposition": "companion"
+      }
+    ],
+    "mixed_file_ranges": [],
+    "mixed_source_context": [],
+    "manifest_path": "source/64c44e7/manifest.json",
+    "execution_source": "Original public checkout at the pinned commit; apply only separately hashed compatibility overlays listed on source file records to an isolated execution copy.",
+    "execution_mode": "compatibility-overlays-on-isolated-copy"
+  },
+  "toolchain_and_recipe": {
+    "toolchain": "Python 3.14.4",
+    "run_command": [
+      "python3",
+      "tools/run_comparison.py",
+      "--out",
+      "<fresh-outside-checkout>",
+      "--scenario",
+      "all",
+      "--require-competitive-pass"
+    ],
+    "required_bindings": [
+      "frozen comparison protocol profile and SHA-256",
+      "fresh output directory outside the checkout"
+    ],
+    "output_contract": [
+      "Per-case truth.csv, measurements.csv, candidate.csv, timing.csv, identity_binding.csv and manifest.json",
+      "comparison/evaluation artifacts",
+      "synthetic development comparison only; not a professional tracker reference"
+    ],
+    "tests": [
+      "python3 tools/test_comparison_protocol.py",
+      "python3 tools/test_comparison_reference.py",
+      "python3 tools/test_comparison_evaluator.py",
+      "python3 tools/test_run_comparison.py"
+    ],
+    "scope_limit": "No recorded tracker truth or operational performance is involved; no safety or accuracy qualification is claimed."
+  },
+  "input_bindings": [
+    {
+      "kind": "public synthetic profile: validation/comparison-protocol-v1.json",
+      "sha256": "5463f6954a5a0dcbfa8de5034242b7c4c8a8c73f4ea06c2920a80b90171c2f46",
+      "state": "pinned public profile input; run not executed"
+    },
+    {
+      "kind": "public comparison orchestration recipe: tools/run_comparison.py",
+      "sha256": "e383719aee265079e9654acb80049a0a2abf6fb21188eff3500eb1c04d6e8110",
+      "state": "pinned public recipe source; run not executed"
+    },
+    {
+      "kind": "synthetic input generator source required at validation/oa-comparison-runner/Cargo.toml",
+      "sha256": "UNKNOWN",
+      "state": "not present in frozen public source commit 64c44e714bc47bdeb956e671d7e15aa4f06edfde; generator and its input-access behavior cannot be bound"
+    }
+  ],
+  "output_contract": [
+    "Per-case truth.csv, measurements.csv, candidate.csv, timing.csv, identity_binding.csv and manifest.json",
+    "comparison/evaluation artifacts",
+    "synthetic development comparison only; not a professional tracker reference"
+  ],
+  "tests": [
+    {
+      "command": "python3 tools/test_comparison_protocol.py",
+      "result": "not-run; source test files are pinned below"
+    },
+    {
+      "command": "python3 tools/test_comparison_reference.py",
+      "result": "not-run; source test files are pinned below"
+    },
+    {
+      "command": "python3 tools/test_comparison_evaluator.py",
+      "result": "not-run; source test files are pinned below"
+    },
+    {
+      "command": "python3 tools/test_run_comparison.py",
+      "result": "not-run; source test files are pinned below"
+    }
+  ],
+  "scope_limit": "No recorded tracker truth or operational performance is involved; no safety or accuracy qualification is claimed.",
+  "nonclaims": [
+    "No private or FAA-derived input/output was copied.",
+    "An UNKNOWN input hash blocks execution qualification; it is not replaced by a fabricated digest."
+  ]
+}

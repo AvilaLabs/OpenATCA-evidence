@@ -1,0 +1,140 @@
+{
+  "package_id": "format-j2",
+  "title": "J2 format reference readers and portability evidence",
+  "label": "EXACT-SOURCE HISTORICAL",
+  "status": "source-covered; run unqualified unless all required input bindings are verified",
+  "source": {
+    "repository": "AvilaLabs/OpenATCA",
+    "commit": "64c44e714bc47bdeb956e671d7e15aa4f06edfde",
+    "contract_anchor": "docs/core-api/formats/reference_readers.py",
+    "source_files": [
+      {
+        "path": "docs/core-api/formats/reference_readers.py",
+        "source_sha256": "80a9073802d3dfe82edad2f49d65d7e370fca0245e55e5762ab60cf2804c7c18",
+        "bytes": 28349,
+        "disposition": "move"
+      },
+      {
+        "path": "docs/core-api/formats/test_format_specs.py",
+        "source_sha256": "4077f14122130a37d88921618a3ddfd861abeeaf2a98dabdd7e8e7b8cdec77b2",
+        "bytes": 17573,
+        "disposition": "move"
+      },
+      {
+        "path": "tools/j2_portability.py",
+        "source_sha256": "6a6453d51e3b1e69bc20c3a9e250915567caabb25294f77923c0c956ddc0c724",
+        "bytes": 57943,
+        "disposition": "move"
+      },
+      {
+        "path": "tools/test_j2_portability.py",
+        "source_sha256": "7f29ef98987d3a81d33d18a7ec7a2f265fe33c9dc595858063fef7f1cc7c5d6c",
+        "bytes": 19297,
+        "disposition": "move"
+      },
+      {
+        "path": "validation/portability-drill-v1.json",
+        "source_sha256": "cb76b5ce715ad1c84647a4dd9147056edc432552fd149d2ab66fed48866b1f4d",
+        "bytes": 1603,
+        "disposition": "companion"
+      }
+    ],
+    "mixed_file_ranges": [],
+    "mixed_source_context": [],
+    "manifest_path": "source/64c44e7/manifest.json",
+    "execution_source": "Original public checkout at the pinned commit; apply only separately hashed compatibility overlays listed on source file records to an isolated execution copy.",
+    "execution_mode": "exact-source"
+  },
+  "toolchain_and_recipe": {
+    "toolchain": "Python 3.14.4",
+    "run_commands": [
+      [
+        "python3",
+        "tools/j2_portability.py",
+        "export",
+        "--recording-import",
+        "<import>",
+        "--adaptation-package",
+        "<package>",
+        "--baseline-run",
+        "<baseline>",
+        "--source-commit",
+        "<commit>",
+        "--out",
+        "<bundle>"
+      ],
+      [
+        "python3",
+        "tools/j2_portability.py",
+        "reimport",
+        "--bundle",
+        "<bundle>",
+        "--out",
+        "<reimport>"
+      ],
+      [
+        "python3",
+        "tools/j2_portability.py",
+        "replay",
+        "--repo",
+        "<repo>",
+        "--binary",
+        "<binary>",
+        "--bundle",
+        "<bundle>",
+        "--reimport-out",
+        "<reimport>",
+        "--out",
+        "<replay>"
+      ],
+      [
+        "python3",
+        "tools/j2_portability.py",
+        "cold-drill",
+        "--source-repo",
+        "<repo>",
+        "--bundle",
+        "<bundle>",
+        "--clone-out",
+        "<clone>",
+        "--cargo-home",
+        "<cargo-home>",
+        "--reimport-out",
+        "<reimport>",
+        "--out",
+        "<cold-result>"
+      ]
+    ],
+    "required_bindings": [
+      "recording import, adaptation package, baseline run, executable and portable bundle hashes"
+    ],
+    "output_contract": [
+      "Subcommand-specific portable bundle, reimport, replay or cold-drill outputs; no result included"
+    ],
+    "tests": [
+      "python3 tools/test_j2_portability.py"
+    ],
+    "scope_limit": "All run input and executable hashes are unavailable; no portability result is qualified."
+  },
+  "input_bindings": [
+    {
+      "kind": "run-specific recorded/private inputs",
+      "sha256": "UNKNOWN",
+      "state": "not-qualified until an authorized input owner supplies a verifiable binding"
+    }
+  ],
+  "output_contract": [
+    "Subcommand-specific portable bundle, reimport, replay or cold-drill outputs; no result included"
+  ],
+  "tests": [
+    {
+      "command": "python3 tools/test_j2_portability.py",
+      "result": "not-run; source test files are pinned below"
+    }
+  ],
+  "scope_limit": "All run input and executable hashes are unavailable; no portability result is qualified.",
+  "nonclaims": [
+    "No private or FAA-derived input/output was copied.",
+    "An UNKNOWN input hash blocks execution qualification; it is not replaced by a fabricated digest."
+  ]
+}

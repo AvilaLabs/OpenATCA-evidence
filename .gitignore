@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+
+# Exact-pinned public source caches are acquired only by evidence procedures.
+/.cache/oscal/
+
+# Locally generated build and run products.
+/target/
+*.tmp
+/private-artifacts/
+/run-output/

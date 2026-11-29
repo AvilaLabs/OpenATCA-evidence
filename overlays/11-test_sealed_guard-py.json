@@ -1,0 +1,19 @@
+{
+  "schema": "openatca.compatibility-overlay.v1",
+  "label": "compatibility overlay",
+  "source_commit": "64c44e714bc47bdeb956e671d7e15aa4f06edfde",
+  "source_path": "tools/test_sealed_guard.py",
+  "original_sha256": "aa7efe87e0160205ad7e25b7d2cb9252f9c9be51b115e3b6def3217437a8a4c7",
+  "result_sha256": "6d0e04406bfe581fb2813dbd4aabaabc023b34d3b5fd1ab7f7439853095b187d",
+  "original_bytes": 28082,
+  "result_bytes": 28094,
+  "operations": [
+    {
+      "offset": 2845,
+      "remove_length": 42,
+      "original_slice_sha256": "e2bcf09910ba24ed48ed57b9b9557a4d5ecf37d7422ae3676890063f360f701f",
+      "replacement_utf8": "            broken.check(str(self.base / \"anything\"))\n"
+    }
+  ],
+  "change_scope": "Location-only portability patch; no parser, scoring or guard decision intended to change."
+}
