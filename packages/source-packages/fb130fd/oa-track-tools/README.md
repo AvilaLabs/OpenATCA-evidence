@@ -11,3 +11,5 @@ Toolchain: Rust 1.89.0. Suggested package test recipe: `cargo +1.89.0 test --loc
 Caller inputs and input hashes are UNKNOWN. No input/output data is included.
 
 The retired package-boundary regression is a test companion, recorded at `source/fb130fd/manifest.json` line 766; it is historical source, not a current tracker requirement check.
+
+The shell-order oracle `the_total_cpu_is_read_before_the_digests_in_the_shell` is preserved in its original public test file at source-manifest line 896. Its subject was the retired shell; the other realtime helper assertions remain in product.

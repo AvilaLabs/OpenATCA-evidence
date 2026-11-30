@@ -2,7 +2,7 @@
   "schema": "openatca.source-package-discovery.v1",
   "source_commit": "fb130fd47855750004c2c57903dca36b5cf3fb40",
   "source_manifest_path": "source/fb130fd/manifest.json",
-  "source_manifest_sha256": "a62990f54aa1f1c3f72a00e812cb3d2b6884d1ca846db26e06d8f8a8fdff2b24",
+  "source_manifest_sha256": "a4792378a6af9f69c51b2962f5dbeec9af9c35ab4cd8cf12ccd9c069f72fd124",
   "package_count": 9,
   "count_scope": "Nine additional fb130fd source-only historical packages removed from the current product source; they are not counted as executed runs.",
   "packages": [
@@ -50,9 +50,9 @@
       "package_id": "oa-track-tools",
       "title": "Historical tracker tools and harnesses",
       "manifest_path": "packages/source-packages/fb130fd/oa-track-tools/manifest.json",
-      "manifest_sha256": "98d4ac1fe0f2632c3af137dba5a0ddff9da145c57c36ea4907b284faf5835691",
+      "manifest_sha256": "3ba8a9ffdd33fbe248ffda87adbc0ad4dc574959167bcfe6513a4082b1ba5cd8",
       "readme_path": "packages/source-packages/fb130fd/oa-track-tools/README.md",
-      "readme_sha256": "995fac064cca948b14da34ee74ce9fee99f9afb7cd9541e1946930ac64c340d5"
+      "readme_sha256": "1d9e17139bc072648f1c6a30998c961a9f80162f0ef8c98d77dcdfeb1cd24dd6"
     },
     {
       "package_id": "oa-asdi",

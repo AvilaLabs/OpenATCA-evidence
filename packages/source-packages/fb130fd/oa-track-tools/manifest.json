@@ -127,6 +127,12 @@
         "source_sha256": "550d1d629aa7fcfce7630572601d64cfbedd77c1062848d186051b4b827ee00f",
         "bytes": 4603,
         "disposition": "build-or-test-companion"
+      },
+      {
+        "path": "crates/oa-track/tests/realtime.rs",
+        "source_sha256": "7f1ea6841464e68be789a8c3903eddd9b23e29161f89b77967f6ba930be84181",
+        "bytes": 11800,
+        "disposition": "historical-shell-order-oracle-companion; other helper tests stay in product"
       }
     ],
     "mixed_file_ranges": [],
