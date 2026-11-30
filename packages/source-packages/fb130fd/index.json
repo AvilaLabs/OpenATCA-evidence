@@ -10,7 +10,7 @@
       "package_id": "oa-bench",
       "title": "Historical benchmark and evaluation package",
       "manifest_path": "packages/source-packages/fb130fd/oa-bench/manifest.json",
-      "manifest_sha256": "9da12f3ecc99da876208bbf3c3bc0965487e13d08bd7a4d8ab6b2c0c30998842",
+      "manifest_sha256": "9644cadc5e35768146861bf1e22b2427627dd9e8b8f420dbeeac26ce92a337ac",
       "readme_path": "packages/source-packages/fb130fd/oa-bench/README.md",
       "readme_sha256": "f585f076444a8597ea95aaf533efd096e1b4ca765cb2ffbb663b09e29c2b3805"
     },
@@ -18,7 +18,7 @@
       "package_id": "oa-encounter",
       "title": "Historical encounter geometry library",
       "manifest_path": "packages/source-packages/fb130fd/oa-encounter/manifest.json",
-      "manifest_sha256": "78ee0eb529b34162f452dbe3cda82c3b1d3bedf34b619fa891e4c5e2eb08c039",
+      "manifest_sha256": "091424e7996a79c71793ae5c9007901d5e372636a06ab779f03e304a955d0bbe",
       "readme_path": "packages/source-packages/fb130fd/oa-encounter/README.md",
       "readme_sha256": "4f37514bbf2893233d454cd9f3b874e2e9c08a0ddff7f6bc18f37e9abb347077"
     },
@@ -26,7 +26,7 @@
       "package_id": "oa-encounter-run",
       "title": "Historical encounter evaluation shell library",
       "manifest_path": "packages/source-packages/fb130fd/oa-encounter-run/manifest.json",
-      "manifest_sha256": "8dbcad95bcca0bfb1ec977ef63ea977108b34edd111b577d1f6445a38dacb114",
+      "manifest_sha256": "8a7ecedbfb88e06a5ecd7d3caa8f339cfeb8090fb51dfaef041fa613ae21c7cf",
       "readme_path": "packages/source-packages/fb130fd/oa-encounter-run/README.md",
       "readme_sha256": "86ee6da2521fe0dbdd9bf1aff1553a47a79ec192970bb31bb5b7007cf25abe57"
     },
@@ -34,7 +34,7 @@
       "package_id": "oa-legacy-traj",
       "title": "Historical trajectory library and shell source",
       "manifest_path": "packages/source-packages/fb130fd/oa-legacy-traj/manifest.json",
-      "manifest_sha256": "a27ff354f2c518f0e71d2f4082c8c8653111f060aa5fd56d8a6956cfca794c50",
+      "manifest_sha256": "b3afffbbc437d4926ef4cc7811aa27da24421c3c7e362236130e7ce80a60f8e2",
       "readme_path": "packages/source-packages/fb130fd/oa-legacy-traj/README.md",
       "readme_sha256": "c7c978778327d73145f88189dfb6c2ec2358c873ab900e36a52f25df8a762533"
     },
@@ -42,7 +42,7 @@
       "package_id": "oa-msaw-run",
       "title": "Historical minimum safe altitude warning shell",
       "manifest_path": "packages/source-packages/fb130fd/oa-msaw-run/manifest.json",
-      "manifest_sha256": "a561608b135f4fa98a1ace1f693ebefbdf3992ef6c147ac3220e1530d2f7ee8d",
+      "manifest_sha256": "e42e4686d122018936c2dd5bec668bdf4423daceb599e339c1153f26619435c0",
       "readme_path": "packages/source-packages/fb130fd/oa-msaw-run/README.md",
       "readme_sha256": "6270a825e78ca34d0cbc94dda37b23061a70d8dc903179254b58225ee79de943"
     },
@@ -50,7 +50,7 @@
       "package_id": "oa-track-tools",
       "title": "Historical tracker tools and harnesses",
       "manifest_path": "packages/source-packages/fb130fd/oa-track-tools/manifest.json",
-      "manifest_sha256": "3ba8a9ffdd33fbe248ffda87adbc0ad4dc574959167bcfe6513a4082b1ba5cd8",
+      "manifest_sha256": "abc07113ae99d1b0446af3ac96cd24ff29a87644e1d6bfe77bf25c7455adf39d",
       "readme_path": "packages/source-packages/fb130fd/oa-track-tools/README.md",
       "readme_sha256": "1d9e17139bc072648f1c6a30998c961a9f80162f0ef8c98d77dcdfeb1cd24dd6"
     },
@@ -58,7 +58,7 @@
       "package_id": "oa-asdi",
       "title": "Historical ASDI package",
       "manifest_path": "packages/source-packages/fb130fd/oa-asdi/manifest.json",
-      "manifest_sha256": "6b4547d137d7b3f09f9fdd38922af4973977d8a91a113588344993464b6cc025",
+      "manifest_sha256": "c2a65e517a7c62172330f65143062404650acb3d9bfa952e17fd5debe53d3416",
       "readme_path": "packages/source-packages/fb130fd/oa-asdi/README.md",
       "readme_sha256": "a05fef5463807ce900a0dd46837014de01917cda6be5045383f9391f315a4e79"
     },
@@ -66,7 +66,7 @@
       "package_id": "oa-modes",
       "title": "Historical Mode S package",
       "manifest_path": "packages/source-packages/fb130fd/oa-modes/manifest.json",
-      "manifest_sha256": "36738d99f0cef92c03144d7f06519714da5653829709774bafcd30b88af0ab3c",
+      "manifest_sha256": "9e19dd5e6ca44ee4a149aeba05509fbeda3e1b9d0662e5600eb0c22410903cf1",
       "readme_path": "packages/source-packages/fb130fd/oa-modes/README.md",
       "readme_sha256": "e6c412a141365153c947a327d640116c0a9ed3b3420f8c3fe7035d0cc7554ec6"
     },
@@ -74,7 +74,7 @@
       "package_id": "oa-wind",
       "title": "Historical wind package",
       "manifest_path": "packages/source-packages/fb130fd/oa-wind/manifest.json",
-      "manifest_sha256": "1ed5f3155dcb7ce4810c0ba5e2af9a6c14d82a5643713beaf14540c70670812f",
+      "manifest_sha256": "8311188c12f49e04ae1fd732b63c24789947ac05100937e1a42315698ec573c0",
       "readme_path": "packages/source-packages/fb130fd/oa-wind/README.md",
       "readme_sha256": "304a84bbdfffa61b61057d22fb39705a42a55ea396ca3c26906abc092fe2f526"
     }

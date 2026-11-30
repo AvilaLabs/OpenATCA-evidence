@@ -138,7 +138,7 @@
     "mixed_file_ranges": [],
     "mixed_source_context": [],
     "manifest_path": "source/fb130fd/manifest.json",
-    "manifest_sha256": "a62990f54aa1f1c3f72a00e812cb3d2b6884d1ca846db26e06d8f8a8fdff2b24",
+    "manifest_sha256": "a4792378a6af9f69c51b2962f5dbeec9af9c35ab4cd8cf12ccd9c069f72fd124",
     "execution_source": "Full public repository checkout at the exact fb130fd commit; no overlay or source rewrite.",
     "execution_mode": "exact-source"
   },
