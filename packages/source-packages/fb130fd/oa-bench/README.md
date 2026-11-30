@@ -9,3 +9,5 @@ Package source entries are indexed in [`source/fb130fd/manifest.json`](../../../
 Toolchain: Rust 1.89.0. Suggested package test recipe: `cargo +1.89.0 test --locked --offline -p oa-bench`. It was not run for this historical source package.
 
 Caller inputs and input hashes are UNKNOWN. No input/output data is included.
+
+The former P-002 accreditation proposal is a historical source companion at `source/fb130fd/manifest.json` line 771. Its source pin is not a run, binary, input or accreditation decision.

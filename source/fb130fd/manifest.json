@@ -766,6 +766,11 @@
       "path": "tools/test_tracker_package_boundary.py",
       "blob": "2ec93e5942de785eb44af1a116aa91a56520cca4",
       "mode": "100644"
+    },
+    {
+      "path": "docs/assurance/accreditation/p002-scorer.md",
+      "blob": "bdecc1b10067bb54030087f8043b3d1643a90878",
+      "mode": "100644"
     }
   ]
 }

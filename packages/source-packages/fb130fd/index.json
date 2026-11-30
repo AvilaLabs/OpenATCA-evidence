@@ -2,7 +2,7 @@
   "schema": "openatca.source-package-discovery.v1",
   "source_commit": "fb130fd47855750004c2c57903dca36b5cf3fb40",
   "source_manifest_path": "source/fb130fd/manifest.json",
-  "source_manifest_sha256": "661eb75e1baa27f20f1120d24ca8f2a46f7d8eeae8b1da970fd805501883aa74",
+  "source_manifest_sha256": "39762827cc991c72cbe275ffc7d181ae269da22ebb35a12210a19b0d4b3b02c1",
   "package_count": 6,
   "count_scope": "Six additional fb130fd source-only historical packages removed from the current product source; they are not counted as executed runs.",
   "packages": [
@@ -10,9 +10,9 @@
       "package_id": "oa-bench",
       "title": "Historical benchmark and evaluation package",
       "manifest_path": "packages/source-packages/fb130fd/oa-bench/manifest.json",
-      "manifest_sha256": "1475093a96601b58ac1d2afa47de88e536898db6d898251c5bb2d26f6a910249",
+      "manifest_sha256": "0172f6e9d818983cf7460109c542563f4ca92cea1091d05aa203fc87942773a3",
       "readme_path": "packages/source-packages/fb130fd/oa-bench/README.md",
-      "readme_sha256": "17ab72e8e5959fe0f9e84d80e40f035c34901787e6d10a3e21d4b53e8ea45caa"
+      "readme_sha256": "f585f076444a8597ea95aaf533efd096e1b4ca765cb2ffbb663b09e29c2b3805"
     },
     {
       "package_id": "oa-encounter",

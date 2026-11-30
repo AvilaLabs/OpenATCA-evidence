@@ -373,6 +373,12 @@
         "source_sha256": "a84ff04ed9735f00343e37e11cc030ff4a795cfe48c3b488dc6116b4a250a662",
         "bytes": 460,
         "disposition": "build-or-test-companion"
+      },
+      {
+        "path": "docs/assurance/accreditation/p002-scorer.md",
+        "source_sha256": "2802ceb2074355ecc33e0e620c80df66f00661c65a9f389b7356e3ca33837b05",
+        "bytes": 5659,
+        "disposition": "historical-accreditation-record-companion"
       }
     ],
     "mixed_file_ranges": [],
