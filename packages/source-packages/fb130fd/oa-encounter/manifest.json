@@ -1,0 +1,125 @@
+{
+  "package_id": "oa-encounter",
+  "title": "Historical encounter geometry library",
+  "label": "HISTORICAL SOURCE ONLY",
+  "status": "source-pinned; package tests and measurements not run; no current-product verification",
+  "source": {
+    "repository": "AvilaLabs/OpenATCA",
+    "commit": "fb130fd47855750004c2c57903dca36b5cf3fb40",
+    "contract_anchor": "crates/oa-encounter/Cargo.toml",
+    "source_files": [
+      {
+        "path": "Cargo.lock",
+        "source_sha256": "9d17f5409029ca13af8b1e07861830112adf887dba38c8bcd41daf9852b9114d",
+        "bytes": 9192,
+        "disposition": "build-or-test-companion"
+      },
+      {
+        "path": "Cargo.toml",
+        "source_sha256": "0f767092a0c3406b4cda96ef102ce841b474e8a0f7d0ffe0de6ea1e59d540b1e",
+        "bytes": 3064,
+        "disposition": "build-or-test-companion"
+      },
+      {
+        "path": "crates/oa-encounter/Cargo.toml",
+        "source_sha256": "78b7d2d7d050364160e1c1ef662603e8ee56a55d0038c2a70756f8510b2e10d4",
+        "bytes": 417,
+        "disposition": "package-source"
+      },
+      {
+        "path": "crates/oa-encounter/src/cycle.rs",
+        "source_sha256": "07014d336471e06328c035606cad0855d3d09f13df02e2b7bddfb2902ef20321",
+        "bytes": 12086,
+        "disposition": "package-source"
+      },
+      {
+        "path": "crates/oa-encounter/src/geom.rs",
+        "source_sha256": "4c2d0a2e80afa08980722948770ac030917fdb628303cd2d1823ac28c9c1fe60",
+        "bytes": 1038,
+        "disposition": "package-source"
+      },
+      {
+        "path": "crates/oa-encounter/src/grid.rs",
+        "source_sha256": "f9f9639324be52a72c37e3af8f44c838fe5c21a46180713808e15e2c395cb69e",
+        "bytes": 7875,
+        "disposition": "package-source"
+      },
+      {
+        "path": "crates/oa-encounter/src/lib.rs",
+        "source_sha256": "f027c617307dfff6621021b4000747aa67cdc410c54f2d3cf66efd437251d7d8",
+        "bytes": 3116,
+        "disposition": "package-source"
+      },
+      {
+        "path": "crates/oa-encounter/src/state.rs",
+        "source_sha256": "1a182345b163b603fe00043cbe944492419043b0a4411e204af4066dc58b549f",
+        "bytes": 6036,
+        "disposition": "package-source"
+      },
+      {
+        "path": "crates/oa-encounter/src/types.rs",
+        "source_sha256": "e798731aac5872bb654a960e0c9397a909c33cb7c9c8de1084f275c0ec8dee60",
+        "bytes": 7993,
+        "disposition": "package-source"
+      },
+      {
+        "path": "crates/oa-encounter/tests/encounter.rs",
+        "source_sha256": "bcebd76e3ef4fe3da7819d367495c47453edd24697e3f865a052724d291cf861",
+        "bytes": 23544,
+        "disposition": "package-test-or-example"
+      },
+      {
+        "path": "rust-toolchain.toml",
+        "source_sha256": "a84ff04ed9735f00343e37e11cc030ff4a795cfe48c3b488dc6116b4a250a662",
+        "bytes": 460,
+        "disposition": "build-or-test-companion"
+      }
+    ],
+    "mixed_file_ranges": [],
+    "mixed_source_context": [],
+    "manifest_path": "source/fb130fd/manifest.json",
+    "manifest_sha256": "1e0cc51bb45e74b260e0e706ed0f301b0159bb96ea3398d6481d8af3ea5d94f6",
+    "execution_source": "Full public repository checkout at the exact fb130fd commit; no overlay or source rewrite.",
+    "execution_mode": "exact-source"
+  },
+  "toolchain_and_recipe": {
+    "toolchain": "Rust 1.89.0",
+    "run_command": [
+      "Not run; no package execution or qualified result is included."
+    ],
+    "required_bindings": [
+      "Caller-supplied inputs and configuration, if required by the package; hashes UNKNOWN."
+    ],
+    "output_contract": [
+      "No runtime output is included; outputs depend on caller inputs and selected package API."
+    ],
+    "tests": [
+      "cargo +1.89.0 test --locked --offline -p oa-encounter"
+    ],
+    "scope_limit": "Source provenance only. No package tests, private input, or historical result was executed or included."
+  },
+  "input_bindings": [
+    {
+      "kind": "run-specific external or recorded inputs",
+      "sha256": "UNKNOWN",
+      "state": "not supplied; reproduction and result claims remain unqualified"
+    }
+  ],
+  "output_contract": [
+    "No runtime output is included; outputs depend on caller inputs and selected package API."
+  ],
+  "tests": [
+    {
+      "command": "cargo +1.89.0 test --locked --offline -p oa-encounter",
+      "result": "not-run; source files are pinned below"
+    }
+  ],
+  "historical_test_references": [],
+  "scope_limit": "No actual run, input, or output is included; source retrieval does not establish run provenance or current product behavior.",
+  "nonclaims": [
+    "This package is not current-product verification or a current capability claim.",
+    "No private or FAA-derived input/output was copied.",
+    "UNKNOWN run bindings are not replaced by fabricated hashes."
+  ],
+  "readme_path": "packages/source-packages/fb130fd/oa-encounter/README.md"
+}

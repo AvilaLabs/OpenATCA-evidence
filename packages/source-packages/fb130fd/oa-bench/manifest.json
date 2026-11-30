@@ -1,0 +1,425 @@
+{
+  "package_id": "oa-bench",
+  "title": "Historical benchmark and evaluation package",
+  "label": "HISTORICAL SOURCE ONLY",
+  "status": "source-pinned; package tests and measurements not run; no current-product verification",
+  "source": {
+    "repository": "AvilaLabs/OpenATCA",
+    "commit": "fb130fd47855750004c2c57903dca36b5cf3fb40",
+    "contract_anchor": "crates/oa-bench/Cargo.toml",
+    "source_files": [
+      {
+        "path": "Cargo.lock",
+        "source_sha256": "9d17f5409029ca13af8b1e07861830112adf887dba38c8bcd41daf9852b9114d",
+        "bytes": 9192,
+        "disposition": "build-or-test-companion"
+      },
+      {
+        "path": "Cargo.toml",
+        "source_sha256": "0f767092a0c3406b4cda96ef102ce841b474e8a0f7d0ffe0de6ea1e59d540b1e",
+        "bytes": 3064,
+        "disposition": "build-or-test-companion"
+      },
+      {
+        "path": "crates/oa-bench/Cargo.toml",
+        "source_sha256": "4b06b9ce7ef14aba7a0d0099abd6f61519afdbfcd9b83aaadce32e2f03228467",
+        "bytes": 902,
+        "disposition": "package-source"
+      },
+      {
+        "path": "crates/oa-bench/src/adsb_truth.rs",
+        "source_sha256": "f6e93dacf3636828136e49e1dc58585884465852238b791c9187e33e31a9d1d0",
+        "bytes": 11696,
+        "disposition": "package-source"
+      },
+      {
+        "path": "crates/oa-bench/src/airspace_env.rs",
+        "source_sha256": "1f458cac1d90475c5ca28850a5845fa10b5232c713c6937a94df4b61021bbc3d",
+        "bytes": 14335,
+        "disposition": "package-source"
+      },
+      {
+        "path": "crates/oa-bench/src/altimeters.rs",
+        "source_sha256": "6a25d9adb082604eabebc0b94549f00baf266fd371646d4e1265b421842a8f62",
+        "bytes": 7756,
+        "disposition": "package-source"
+      },
+      {
+        "path": "crates/oa-bench/src/assignment.rs",
+        "source_sha256": "fed235da433a5cca0662dca5a5eac0d240bce1de504689b81f2ce7e2ba31b721",
+        "bytes": 22316,
+        "disposition": "package-source"
+      },
+      {
+        "path": "crates/oa-bench/src/assoc.rs",
+        "source_sha256": "271f2341510beec8d6155092abd4d16217edd2aabadef3ebdbf8ef4735ba3ca1",
+        "bytes": 18318,
+        "disposition": "package-source"
+      },
+      {
+        "path": "crates/oa-bench/src/chunked.rs",
+        "source_sha256": "b1a2e0387c03dcbb5343364dc26c757509866e18d7e2fd453364a3c1ecd4a4d9",
+        "bytes": 23269,
+        "disposition": "package-source"
+      },
+      {
+        "path": "crates/oa-bench/src/common_time.rs",
+        "source_sha256": "98b3756341e0ff55dabc7b8a3302802aee4da6c6a66858e5adafdfbce9d112a0",
+        "bytes": 8850,
+        "disposition": "package-source"
+      },
+      {
+        "path": "crates/oa-bench/src/eram_export.rs",
+        "source_sha256": "5cc37130e62c85d32264aac500a9aa88ce9cc303d59bd5e9d7a58a194a77e9ec",
+        "bytes": 32948,
+        "disposition": "package-source"
+      },
+      {
+        "path": "crates/oa-bench/src/geo.rs",
+        "source_sha256": "5ad9a2e6a87a094c3995f93fddf9a69bf432ce3c7ee1f917a983dbc3047fd1a5",
+        "bytes": 2953,
+        "disposition": "package-source"
+      },
+      {
+        "path": "crates/oa-bench/src/ingest.rs",
+        "source_sha256": "6c43ec8dc901ee1f5d71433033b362f0e6c672e7ce226a0a93c433902ffc7bc0",
+        "bytes": 20805,
+        "disposition": "package-source"
+      },
+      {
+        "path": "crates/oa-bench/src/input.rs",
+        "source_sha256": "59feada3248897996d71e261e82326ccc3bc37ddcf1f66fc60276d956c6c620c",
+        "bytes": 31234,
+        "disposition": "package-source"
+      },
+      {
+        "path": "crates/oa-bench/src/legacy.rs",
+        "source_sha256": "30992142dc552d75752f42c988d72d6e8ead61de772747537e89d45fd1df787a",
+        "bytes": 27034,
+        "disposition": "package-source"
+      },
+      {
+        "path": "crates/oa-bench/src/lib.rs",
+        "source_sha256": "ad0fa05563f709e259627f6dd6735e7bce398e86f298b6b3a41865f2d180e9af",
+        "bytes": 2517,
+        "disposition": "package-source"
+      },
+      {
+        "path": "crates/oa-bench/src/main.rs",
+        "source_sha256": "d041ff72accee3accff74d94720cc93f62cadce51eb3424f8b96010756baeedd",
+        "bytes": 17575,
+        "disposition": "package-source"
+      },
+      {
+        "path": "crates/oa-bench/src/metrics_event.rs",
+        "source_sha256": "bcb24e2518c40b63928cd43a45dc1eacb4de09b8db09700fbe26ed8ccc364078",
+        "bytes": 43925,
+        "disposition": "package-source"
+      },
+      {
+        "path": "crates/oa-bench/src/metrics_flow.rs",
+        "source_sha256": "dd03a30f2271b84906c9477eb5a52ecab36947f73c9dcf02c939fb572362d798",
+        "bytes": 21428,
+        "disposition": "package-source"
+      },
+      {
+        "path": "crates/oa-bench/src/metrics_th.rs",
+        "source_sha256": "01cd10d448bacf893fed707aeb706a09fc84be8ccfca68448667fc2a23adbbe9",
+        "bytes": 23120,
+        "disposition": "package-source"
+      },
+      {
+        "path": "crates/oa-bench/src/pair.rs",
+        "source_sha256": "81d8a38ddb9efeee1fcf076cadb23a9fd0c748cffd11edb271955e271cca0fa6",
+        "bytes": 11620,
+        "disposition": "package-source"
+      },
+      {
+        "path": "crates/oa-bench/src/report.rs",
+        "source_sha256": "bf9935c54077144875e70a66fd99c09ed2d9ca73eca88bdd4813421214690db5",
+        "bytes": 15436,
+        "disposition": "package-source"
+      },
+      {
+        "path": "crates/oa-bench/src/run.rs",
+        "source_sha256": "d517494961b7f9f39f71cc20107c4469f907bb41de6f3eddcbd8fa60d30e7007",
+        "bytes": 14931,
+        "disposition": "package-source"
+      },
+      {
+        "path": "crates/oa-bench/src/scan.rs",
+        "source_sha256": "87bacefbdd56349663a698860f8c2a660d6163b1ee889522df5a2adba3bc60d3",
+        "bytes": 8551,
+        "disposition": "package-source"
+      },
+      {
+        "path": "crates/oa-bench/src/split_check.rs",
+        "source_sha256": "27f51b01b0f63de4f35e3b7e129a9a6cc771dd0684cea249544182a42d894e07",
+        "bytes": 4181,
+        "disposition": "package-source"
+      },
+      {
+        "path": "crates/oa-bench/src/stats.rs",
+        "source_sha256": "8da1223ed876e8de4a4bedb95cda29b21ec8831dd3326e021e322c3ffd8d5c19",
+        "bytes": 14766,
+        "disposition": "package-source"
+      },
+      {
+        "path": "crates/oa-bench/src/synth.rs",
+        "source_sha256": "c60ec70021b80f3d3ca5554d59dfa6c3ae643ec83efe36592173264317cdeefb",
+        "bytes": 33604,
+        "disposition": "package-source"
+      },
+      {
+        "path": "crates/oa-bench/src/thindex.rs",
+        "source_sha256": "00ce615dcd9006af9a37840ab603b9b6bdf1857019861d060f8a14b93f1ef913",
+        "bytes": 1333,
+        "disposition": "package-source"
+      },
+      {
+        "path": "crates/oa-bench/src/tracker_input.rs",
+        "source_sha256": "279dc4561e843fb9a1132711b1a58d48d0a3d737d4c9b8d5ca3064373667d2b8",
+        "bytes": 6083,
+        "disposition": "package-source"
+      },
+      {
+        "path": "crates/oa-bench/src/truth.rs",
+        "source_sha256": "37abbba9d553c0cdbc3b1378cac0dec04022debd067607054bf99f6b8df421fa",
+        "bytes": 8140,
+        "disposition": "package-source"
+      },
+      {
+        "path": "crates/oa-bench/tests/airport_identity.rs",
+        "source_sha256": "a6b54af5fb00de194367130e342ce6500911fe3adf2bcd055dc9648212592707",
+        "bytes": 3357,
+        "disposition": "package-test-or-example"
+      },
+      {
+        "path": "crates/oa-bench/tests/altitude_reference.rs",
+        "source_sha256": "12447a1b059a50711fc77eddfeac6a19b1c0f1bec998b226566e214c6a456d7c",
+        "bytes": 4301,
+        "disposition": "package-test-or-example"
+      },
+      {
+        "path": "crates/oa-bench/tests/beacon.rs",
+        "source_sha256": "6349b6264a89b8ef1fab4dbd6753a58260f4630bf920029e622d439f4cb03b58",
+        "bytes": 3731,
+        "disposition": "package-test-or-example"
+      },
+      {
+        "path": "crates/oa-bench/tests/chunked.rs",
+        "source_sha256": "5f5aa4ebf9e14d263b9e5add4c98b19b594a1261573a30dd585e3a9dd6d87637",
+        "bytes": 16561,
+        "disposition": "package-test-or-example"
+      },
+      {
+        "path": "crates/oa-bench/tests/common_time.rs",
+        "source_sha256": "5ea4baa061576d74cbaff15c6e158372ca61664b162f81a1d60358b4c6ae35c0",
+        "bytes": 5704,
+        "disposition": "package-test-or-example"
+      },
+      {
+        "path": "crates/oa-bench/tests/counted_drops.rs",
+        "source_sha256": "ff3666bb6f10692bd9aecae6b3cae7aa2b4d95267417055a0ea79900700512ac",
+        "bytes": 7180,
+        "disposition": "package-test-or-example"
+      },
+      {
+        "path": "crates/oa-bench/tests/eram_export.rs",
+        "source_sha256": "7f94664471ac339a03c1d59909d743099f2fd7c93cbb708d0e46ca07f3ffa250",
+        "bytes": 13627,
+        "disposition": "package-test-or-example"
+      },
+      {
+        "path": "crates/oa-bench/tests/events.rs",
+        "source_sha256": "5d4cd789593251eb5314a5d65b0c10c83c4f28008d28877d1712d4046d4137b7",
+        "bytes": 27895,
+        "disposition": "package-test-or-example"
+      },
+      {
+        "path": "crates/oa-bench/tests/extract.rs",
+        "source_sha256": "751bf18b3435c3ba46337868d457b50c2089870e70082017da6516c5076c4b11",
+        "bytes": 37115,
+        "disposition": "package-test-or-example"
+      },
+      {
+        "path": "crates/oa-bench/tests/fairness.rs",
+        "source_sha256": "4af5c2bef28f86537c3b7cbe01638e7fb90fd544a56ae3915d0411410adbcd15",
+        "bytes": 10386,
+        "disposition": "package-test-or-example"
+      },
+      {
+        "path": "crates/oa-bench/tests/heading_grid.rs",
+        "source_sha256": "79b125b3452bfd4c354dcbc5bbe6dba2ab7c1a477a0b03380c98c2bf6b8ec589",
+        "bytes": 5852,
+        "disposition": "package-test-or-example"
+      },
+      {
+        "path": "crates/oa-bench/tests/hint_over_plan.rs",
+        "source_sha256": "90974575bd744864906bbaa1e78ba6edd9e3ff01f4bebe1ef5ff992d358a715d",
+        "bytes": 13750,
+        "disposition": "package-test-or-example"
+      },
+      {
+        "path": "crates/oa-bench/tests/initiation.rs",
+        "source_sha256": "28704a5e37580e1f19364b25b4839a697d942c1dfc9410bcde944ca735238174",
+        "bytes": 2936,
+        "disposition": "package-test-or-example"
+      },
+      {
+        "path": "crates/oa-bench/tests/input_digest.rs",
+        "source_sha256": "14686f9c36526147b8f2a8e1fdbf2fd204c105fa45dee74cb80a3ac35d02ea90",
+        "bytes": 13738,
+        "disposition": "package-test-or-example"
+      },
+      {
+        "path": "crates/oa-bench/tests/pair_heading.rs",
+        "source_sha256": "884941669fbc106299e9145e625acbeb9a47883f9ad8c1ebcddb2ffdf393913f",
+        "bytes": 2584,
+        "disposition": "package-test-or-example"
+      },
+      {
+        "path": "crates/oa-bench/tests/population.rs",
+        "source_sha256": "27aad9c6ff666f9465eba9938270bb437b073e2d338f8f26664aa78305f7ec46",
+        "bytes": 7244,
+        "disposition": "package-test-or-example"
+      },
+      {
+        "path": "crates/oa-bench/tests/reference_frames.rs",
+        "source_sha256": "bdbf52a0c3c60ae52ab654df906768ce46ffe79150b7a76df8ea71712254c00c",
+        "bytes": 7297,
+        "disposition": "package-test-or-example"
+      },
+      {
+        "path": "crates/oa-bench/tests/robust.rs",
+        "source_sha256": "5bad7b871db6139141a8747da00a3e7d5c1ed11e8f2b2d02eb4a5b248777ae64",
+        "bytes": 11012,
+        "disposition": "package-test-or-example"
+      },
+      {
+        "path": "crates/oa-bench/tests/seal_window.rs",
+        "source_sha256": "8448ffbecaa38b57c9eb4d27526fc779b3ca8a1edd0517e30435c9811a9c4993",
+        "bytes": 5697,
+        "disposition": "package-test-or-example"
+      },
+      {
+        "path": "crates/oa-bench/tests/sealed_loaders.rs",
+        "source_sha256": "d1396d5f7f86458fc95814421e02b9dac4d22cd9490e5f2c47fe3cce35a6a32b",
+        "bytes": 4694,
+        "disposition": "package-test-or-example"
+      },
+      {
+        "path": "crates/oa-bench/tests/selftest.rs",
+        "source_sha256": "9e55140925a2ba492234ff3fc719b3a344450c9cdafe65fc107d1306117ef18d",
+        "bytes": 23971,
+        "disposition": "package-test-or-example"
+      },
+      {
+        "path": "crates/oa-bench/tests/sha256_real_data.rs",
+        "source_sha256": "6f4086217cf8257dc599291498c9c611ce05a6d37410091c3dda85332c74b60e",
+        "bytes": 814,
+        "disposition": "package-test-or-example"
+      },
+      {
+        "path": "crates/oa-bench/tests/split_check.rs",
+        "source_sha256": "6a76ef81fce18620e823de3d5759e36e5d3d67b92b42ada7a267da144890c127",
+        "bytes": 2948,
+        "disposition": "package-test-or-example"
+      },
+      {
+        "path": "crates/oa-bench/tests/stats_report.rs",
+        "source_sha256": "ecc4c4eeb03b44d0e76419ceaca715ddc05d43c99ea0642f9063b79a8f8ab1c0",
+        "bytes": 10173,
+        "disposition": "package-test-or-example"
+      },
+      {
+        "path": "crates/oa-bench/tests/takeoff.rs",
+        "source_sha256": "9644839ad029fcc5b4dd5d3f7e9910f4f0593968d4f0f447eca62ad3db64af62",
+        "bytes": 6189,
+        "disposition": "package-test-or-example"
+      },
+      {
+        "path": "crates/oa-bench/tests/tfms_actual_hidden.rs",
+        "source_sha256": "ecf42afa4c2f09b52ad15bbe46c25fd450748163269187181ff96e5e39582c68",
+        "bytes": 3526,
+        "disposition": "package-test-or-example"
+      },
+      {
+        "path": "crates/oa-bench/tests/tracker_input.rs",
+        "source_sha256": "d8133dc3e8eff0d6388d0db7a261279e5ef4686e0c44f4a023341db11a668a04",
+        "bytes": 7997,
+        "disposition": "package-test-or-example"
+      },
+      {
+        "path": "crates/oa-bench/tests/validation_contract.rs",
+        "source_sha256": "4aa2d798e068d6256711b44259694b5205075835de07c18d1fc813acf75df03c",
+        "bytes": 2206,
+        "disposition": "package-test-or-example"
+      },
+      {
+        "path": "crates/oa-bench/tests/wire.rs",
+        "source_sha256": "601b3163ef0fa60d4f086ad32cf493b8d27171c4748eef9e4fb96fe6836acd3d",
+        "bytes": 24044,
+        "disposition": "package-test-or-example"
+      },
+      {
+        "path": "crates/oa-bench/tests/xml_real_data.rs",
+        "source_sha256": "fa61a1dedf8626d7df8763d6503cbb265a24f4c0c474775d876b52688d8a0ae2",
+        "bytes": 3729,
+        "disposition": "package-test-or-example"
+      },
+      {
+        "path": "rust-toolchain.toml",
+        "source_sha256": "a84ff04ed9735f00343e37e11cc030ff4a795cfe48c3b488dc6116b4a250a662",
+        "bytes": 460,
+        "disposition": "build-or-test-companion"
+      }
+    ],
+    "mixed_file_ranges": [],
+    "mixed_source_context": [],
+    "manifest_path": "source/fb130fd/manifest.json",
+    "manifest_sha256": "1e0cc51bb45e74b260e0e706ed0f301b0159bb96ea3398d6481d8af3ea5d94f6",
+    "execution_source": "Full public repository checkout at the exact fb130fd commit; no overlay or source rewrite.",
+    "execution_mode": "exact-source"
+  },
+  "toolchain_and_recipe": {
+    "toolchain": "Rust 1.89.0",
+    "run_command": [
+      "Not run; no package execution or qualified result is included."
+    ],
+    "required_bindings": [
+      "Caller-supplied inputs and configuration, if required by the package; hashes UNKNOWN."
+    ],
+    "output_contract": [
+      "No runtime output is included; outputs depend on caller inputs and selected package API."
+    ],
+    "tests": [
+      "cargo +1.89.0 test --locked --offline -p oa-bench"
+    ],
+    "scope_limit": "Source provenance only. No package tests, private input, or historical result was executed or included."
+  },
+  "input_bindings": [
+    {
+      "kind": "run-specific external or recorded inputs",
+      "sha256": "UNKNOWN",
+      "state": "not supplied; reproduction and result claims remain unqualified"
+    }
+  ],
+  "output_contract": [
+    "No runtime output is included; outputs depend on caller inputs and selected package API."
+  ],
+  "tests": [
+    {
+      "command": "cargo +1.89.0 test --locked --offline -p oa-bench",
+      "result": "not-run; source files are pinned below"
+    }
+  ],
+  "historical_test_references": [],
+  "scope_limit": "No actual run, input, or output is included; source retrieval does not establish run provenance or current product behavior.",
+  "nonclaims": [
+    "This package is not current-product verification or a current capability claim.",
+    "No private or FAA-derived input/output was copied.",
+    "UNKNOWN run bindings are not replaced by fabricated hashes."
+  ],
+  "readme_path": "packages/source-packages/fb130fd/oa-bench/README.md"
+}

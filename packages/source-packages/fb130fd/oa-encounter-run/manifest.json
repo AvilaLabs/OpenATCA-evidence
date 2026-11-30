@@ -1,0 +1,161 @@
+{
+  "package_id": "oa-encounter-run",
+  "title": "Historical encounter evaluation shell library",
+  "label": "HISTORICAL SOURCE ONLY",
+  "status": "source-pinned; package tests and measurements not run; no current-product verification",
+  "source": {
+    "repository": "AvilaLabs/OpenATCA",
+    "commit": "fb130fd47855750004c2c57903dca36b5cf3fb40",
+    "contract_anchor": "tools/oa-encounter/README.md",
+    "source_files": [
+      {
+        "path": "Cargo.lock",
+        "source_sha256": "9d17f5409029ca13af8b1e07861830112adf887dba38c8bcd41daf9852b9114d",
+        "bytes": 9192,
+        "disposition": "build-or-test-companion"
+      },
+      {
+        "path": "Cargo.toml",
+        "source_sha256": "0f767092a0c3406b4cda96ef102ce841b474e8a0f7d0ffe0de6ea1e59d540b1e",
+        "bytes": 3064,
+        "disposition": "build-or-test-companion"
+      },
+      {
+        "path": "rust-toolchain.toml",
+        "source_sha256": "a84ff04ed9735f00343e37e11cc030ff4a795cfe48c3b488dc6116b4a250a662",
+        "bytes": 460,
+        "disposition": "build-or-test-companion"
+      },
+      {
+        "path": "tools/oa-encounter/Cargo.toml",
+        "source_sha256": "0f09ec77cc2ce18194607d9f81f963a23f836f945e00aea46885871e47116352",
+        "bytes": 1222,
+        "disposition": "package-source"
+      },
+      {
+        "path": "tools/oa-encounter/README.md",
+        "source_sha256": "6b041c8ec99cd00689e0efbb1678cbe8658cf9cac1c5b4e30ba84809b53a8ec9",
+        "bytes": 956,
+        "disposition": "package-source"
+      },
+      {
+        "path": "tools/oa-encounter/a3_rate_diagnostic_profile_v1.json",
+        "source_sha256": "95adb5cd18c10d401c35f2beaacd0ceb54531cedb54b013899978aab332ad865",
+        "bytes": 1292,
+        "disposition": "package-source"
+      },
+      {
+        "path": "tools/oa-encounter/a3_rate_profile_v2.json",
+        "source_sha256": "567678b0da58b715ab0b48ca4691a521998cf432cd33fad1c85f9d7925e2bb76",
+        "bytes": 2745,
+        "disposition": "package-source"
+      },
+      {
+        "path": "tools/oa-encounter/src/args.rs",
+        "source_sha256": "c55afe39b50ee8a0ff95e550710048909fc0f3d0e53e418d1970c676acae9a57",
+        "bytes": 4379,
+        "disposition": "package-source"
+      },
+      {
+        "path": "tools/oa-encounter/src/guard.rs",
+        "source_sha256": "88d9f124d4754fbe1861bc35bc7eeb3d4123b3121f2c44a40532284fb3ad20ce",
+        "bytes": 598,
+        "disposition": "package-source"
+      },
+      {
+        "path": "tools/oa-encounter/src/join.rs",
+        "source_sha256": "40185f4a858ceeccb84fda6a79a8447e96f2df38fcc991fead4b84e085732ab4",
+        "bytes": 50533,
+        "disposition": "package-source"
+      },
+      {
+        "path": "tools/oa-encounter/src/lib.rs",
+        "source_sha256": "50e754633aaf2c28662a76fd2da14def5c08e53b629926dd1dd598a3931b0d33",
+        "bytes": 745,
+        "disposition": "package-source"
+      },
+      {
+        "path": "tools/oa-encounter/src/qualification.rs",
+        "source_sha256": "42d86879889b3a885f5f6a4bf3fd41054ed4f2914de7e51ad5ea89486520cdff",
+        "bytes": 10238,
+        "disposition": "package-source"
+      },
+      {
+        "path": "tools/oa-encounter/src/report.rs",
+        "source_sha256": "20cb7e9d78c0ed734278ba595e88d31a5d772a75112be8786583133baa6ec3b0",
+        "bytes": 24373,
+        "disposition": "package-source"
+      },
+      {
+        "path": "tools/oa-encounter/src/run.rs",
+        "source_sha256": "22345657f23d9b07f6db81861a57a3dcec2f78340a6ba004edbe9d8635d2559a",
+        "bytes": 19021,
+        "disposition": "package-source"
+      },
+      {
+        "path": "tools/oa-encounter/tests/join.rs",
+        "source_sha256": "50006cf01cdda55f9d546f0a0538a82f79202ca6d2b99a600928895fb392f44d",
+        "bytes": 39830,
+        "disposition": "package-test-or-example"
+      },
+      {
+        "path": "tools/oa-encounter/tests/qualification.rs",
+        "source_sha256": "897dd00bb2e22db406eaaf2cb72fbb5281ac52c629f1315a34a4822ae8d6b303",
+        "bytes": 6286,
+        "disposition": "package-test-or-example"
+      },
+      {
+        "path": "tools/oa-encounter/tests/shell.rs",
+        "source_sha256": "1d324f42ce09cc9c0af6ee6db7ec74493d7641c04ae6d62746451038b42fd4d7",
+        "bytes": 23186,
+        "disposition": "package-test-or-example"
+      }
+    ],
+    "mixed_file_ranges": [],
+    "mixed_source_context": [],
+    "manifest_path": "source/fb130fd/manifest.json",
+    "manifest_sha256": "1e0cc51bb45e74b260e0e706ed0f301b0159bb96ea3398d6481d8af3ea5d94f6",
+    "execution_source": "Full public repository checkout at the exact fb130fd commit; no overlay or source rewrite.",
+    "execution_mode": "exact-source"
+  },
+  "toolchain_and_recipe": {
+    "toolchain": "Rust 1.89.0",
+    "run_command": [
+      "Not run; no package execution or qualified result is included."
+    ],
+    "required_bindings": [
+      "Caller-supplied inputs and configuration, if required by the package; hashes UNKNOWN."
+    ],
+    "output_contract": [
+      "No runtime output is included; outputs depend on caller inputs and selected package API."
+    ],
+    "tests": [
+      "cargo +1.89.0 test --locked --offline -p oa-encounter-run"
+    ],
+    "scope_limit": "Source provenance only. No package tests, private input, or historical result was executed or included."
+  },
+  "input_bindings": [
+    {
+      "kind": "run-specific external or recorded inputs",
+      "sha256": "UNKNOWN",
+      "state": "not supplied; reproduction and result claims remain unqualified"
+    }
+  ],
+  "output_contract": [
+    "No runtime output is included; outputs depend on caller inputs and selected package API."
+  ],
+  "tests": [
+    {
+      "command": "cargo +1.89.0 test --locked --offline -p oa-encounter-run",
+      "result": "not-run; source files are pinned below"
+    }
+  ],
+  "historical_test_references": [],
+  "scope_limit": "No actual run, input, or output is included; source retrieval does not establish run provenance or current product behavior.",
+  "nonclaims": [
+    "This package is not current-product verification or a current capability claim.",
+    "No private or FAA-derived input/output was copied.",
+    "UNKNOWN run bindings are not replaced by fabricated hashes."
+  ],
+  "readme_path": "packages/source-packages/fb130fd/oa-encounter-run/README.md"
+}

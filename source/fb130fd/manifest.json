@@ -1,0 +1,766 @@
+{
+  "format": "openatca-source-manifest-v1",
+  "commit": "fb130fd47855750004c2c57903dca36b5cf3fb40",
+  "files": [
+    {
+      "path": "Cargo.lock",
+      "blob": "6d8eec6d2caed441743920e4ac456620f13f1f37",
+      "mode": "100644"
+    },
+    {
+      "path": "Cargo.toml",
+      "blob": "9263797196f6b8436cea7390e416064964c6a9e6",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-bench/Cargo.toml",
+      "blob": "0bce1c61ac77a9b6bdce63c2f5fbbec79327e641",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-bench/src/adsb_truth.rs",
+      "blob": "ddabd579687151a2c3f094ddb15a4b05526564dd",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-bench/src/airspace_env.rs",
+      "blob": "786bf115a5c5623855e645b7afe293cae5e9bc3c",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-bench/src/altimeters.rs",
+      "blob": "11ec5e5e15065ad883ce9ffdf96fb2c7b4200563",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-bench/src/assignment.rs",
+      "blob": "1cc164c7cc1a1383f73cc47ab18a15d08553eb24",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-bench/src/assoc.rs",
+      "blob": "be2cd5e44b14f3bfa3fad0da38104f9457405ab3",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-bench/src/chunked.rs",
+      "blob": "f7cbfc2b914f81a725a0f366d166bc091162028d",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-bench/src/common_time.rs",
+      "blob": "50787126cf0268d4c7315c1414e842520037ef65",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-bench/src/eram_export.rs",
+      "blob": "eab781dbb9132331ae00aac4cebcce26567bd9dd",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-bench/src/geo.rs",
+      "blob": "7db3cf2499aafab626fc92c84a465d2f5d468f4c",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-bench/src/ingest.rs",
+      "blob": "0f555ffccec2fc71e8decd76d59d99c8716ce305",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-bench/src/input.rs",
+      "blob": "c5c9151fc02018958c9fb88e4fceb721fa8eef99",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-bench/src/legacy.rs",
+      "blob": "72622a511fa87b94daed404723ab9a415cd43ebc",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-bench/src/lib.rs",
+      "blob": "2de754fc6e7c460d3f3a6a8a7e39290e4cf4590a",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-bench/src/main.rs",
+      "blob": "86591a053aaaee5abc58c3012ef2c25f3c7a80c0",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-bench/src/metrics_event.rs",
+      "blob": "419104bb4001fb679bad357d5623549bf82ae323",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-bench/src/metrics_flow.rs",
+      "blob": "ead385f1ed21af6ebf3f299fecd0cf5166fe972f",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-bench/src/metrics_th.rs",
+      "blob": "baf2a99becb346e97eccdb9101505513d8e57253",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-bench/src/pair.rs",
+      "blob": "5cd7209425505bb4c4099f5ff1f5822a2e72e03e",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-bench/src/report.rs",
+      "blob": "1177c152feabb25133ff680d68d86b40b2eec238",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-bench/src/run.rs",
+      "blob": "cfa92b4536fca19fb8b8b5deb91abebceb32903b",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-bench/src/scan.rs",
+      "blob": "01aa4f53cbf1f9c5c63f7db6023a2c46c07436ba",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-bench/src/split_check.rs",
+      "blob": "a297b788e400991da4962486576fffddf70cbeaa",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-bench/src/stats.rs",
+      "blob": "03467d2695a128e5f2dd3837be7afa3cd7d827d1",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-bench/src/synth.rs",
+      "blob": "6909141d84ec5966c63fbad2cd69b0f819150a17",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-bench/src/thindex.rs",
+      "blob": "ff0bf860fbc8e9b0f2b4e784a9c39f2074659c02",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-bench/src/tracker_input.rs",
+      "blob": "0c3263cb9e12f0beb4fbac107d421d5f2a7a44c8",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-bench/src/truth.rs",
+      "blob": "6a849fc1f37d6fb9f7aded6b696771505a5f38d0",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-bench/tests/airport_identity.rs",
+      "blob": "b66926deaec80467927d11fddc668b9d1c414739",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-bench/tests/altitude_reference.rs",
+      "blob": "d97f5d827d290ea9825e33ed6933111d97087454",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-bench/tests/beacon.rs",
+      "blob": "959195c5dab215a68cbbc6f7cfe423fdcc849246",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-bench/tests/chunked.rs",
+      "blob": "dee9cf4bfbc91cb03df6c693ef0d2f9755cea963",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-bench/tests/common_time.rs",
+      "blob": "ef78e9ee0c8eb613001db90c8a290474beb7b417",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-bench/tests/counted_drops.rs",
+      "blob": "c0e94b45cf65eb005c6700ef1ce4d1f47ddb5cbf",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-bench/tests/eram_export.rs",
+      "blob": "0209f2dc39ba1e9e7198d8578d1692c851d978c5",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-bench/tests/events.rs",
+      "blob": "8f719850250a4d80e4c87c194e1bd41719e48754",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-bench/tests/extract.rs",
+      "blob": "5292cefd925ccdf0981cf85eb9f14f216f0f99e8",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-bench/tests/fairness.rs",
+      "blob": "706859b645e6521d2ed20890dce385281686c63d",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-bench/tests/heading_grid.rs",
+      "blob": "71f7cd29159ad618e5ff00598ee0df95d4f02ac1",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-bench/tests/hint_over_plan.rs",
+      "blob": "3a27ff07c78797410549bec5480cedde030bb2be",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-bench/tests/initiation.rs",
+      "blob": "e0c17e6e16c0270cfe9c4cbbac5c5267a59922d1",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-bench/tests/input_digest.rs",
+      "blob": "6a1fc9ca0e484053ae128ef92cbec28a07e84fca",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-bench/tests/pair_heading.rs",
+      "blob": "3aebd68dd2b3002661ef7459e1a3630328422be5",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-bench/tests/population.rs",
+      "blob": "eb74ee8feac55c0bcd2622e7729cf06ff016f5d1",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-bench/tests/reference_frames.rs",
+      "blob": "b26596b61b7b4b86c07b8aa0bf4ce9913b4d6970",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-bench/tests/robust.rs",
+      "blob": "684a08097c14ddd4344743d90c5c08f55a6205f8",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-bench/tests/seal_window.rs",
+      "blob": "ba01a26bbe5ff55da3d853f89a7cdce6691ea475",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-bench/tests/sealed_loaders.rs",
+      "blob": "8d708e0615adc1d6fe8e974b61a8d4d894b70b21",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-bench/tests/selftest.rs",
+      "blob": "bd1b7fa145fba8b715286148888c9404da47348f",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-bench/tests/sha256_real_data.rs",
+      "blob": "de1a42e76f1af0335b4a61504b1fe937d9cf9027",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-bench/tests/split_check.rs",
+      "blob": "dc3c906fcaf702001f8515e9a38cc00fdd01bfb1",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-bench/tests/stats_report.rs",
+      "blob": "9ecb390f4cb969f96e124b0fe5c935fd829afe00",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-bench/tests/takeoff.rs",
+      "blob": "6cfe03217642576c89a4b1666777edec30c1cef4",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-bench/tests/tfms_actual_hidden.rs",
+      "blob": "d4c913e95ba9da6a9c3fe17b76288df48612de78",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-bench/tests/tracker_input.rs",
+      "blob": "602a8afbdcbfb67f1a487a00c150e2c3367c5d5c",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-bench/tests/validation_contract.rs",
+      "blob": "f933cb8ffb10ce175ca96ba51108b2ef280a8537",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-bench/tests/wire.rs",
+      "blob": "1e34acef70dd583ae54bafa43f593c0deb72b27e",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-bench/tests/xml_real_data.rs",
+      "blob": "12e1fee9a4896fd652cbb5960bd14842b689f76b",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-encounter/Cargo.toml",
+      "blob": "b6384b171b86aefedce32b6b3eba769cb52e9f0e",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-encounter/src/cycle.rs",
+      "blob": "75ce72068ffb334c039359fd8e4f08ab4d3555f2",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-encounter/src/geom.rs",
+      "blob": "a99c1874b650ed331831b0e8ea803605ca5e8d66",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-encounter/src/grid.rs",
+      "blob": "bbae75e64d339c4a2550c369c667f2a9e203640a",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-encounter/src/lib.rs",
+      "blob": "f249a5cf8095da2945d7807afce42fd3cb9f7b5a",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-encounter/src/state.rs",
+      "blob": "6c8fc8c1e11ba426143035aebde888ea1dfa27c6",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-encounter/src/types.rs",
+      "blob": "841b8dde4679a11ea8644898061c8d2b678cec9d",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-encounter/tests/encounter.rs",
+      "blob": "3d29870e6c52ecc0255ff99ccbe2519985dda723",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-track-tools/Cargo.toml",
+      "blob": "abdbc93072c33a77c8392a219f9edca38108e03a",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-track-tools/examples/fixtures/oa-feed-gaps-clean.txt",
+      "blob": "17b10d61ff5547158d11677376bf6048997c6246",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-track-tools/examples/fixtures/oa-feed-gaps-damaged.txt",
+      "blob": "55e744b25a6c5de22ccf10c754f42b7975772595",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-track-tools/src/fusion_main.rs",
+      "blob": "f5db43bf98e9cd71cf63587f48ed262e46959646",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-track-tools/src/fusion_score.rs",
+      "blob": "e329be576e8b8163aa48d1ba3519986db8ecb120",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-track-tools/src/fusion_world.rs",
+      "blob": "982b800db5dad41fc9b343f42c3d3f2f97c35632",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-track-tools/src/lib.rs",
+      "blob": "2118bf925dc7370a8a9ffa5d31942c8878e16a33",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-track-tools/src/main.rs",
+      "blob": "40ff654517a92351fe382b2aab137e754d3801c6",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-track-tools/src/score.rs",
+      "blob": "460124c3e1913178372a58170da6b345bee0cecf",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-track-tools/tests/common/mod.rs",
+      "blob": "d5e3b41b0538f9eca42728fa5a7747b024293745",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-track-tools/tests/config_limits.rs",
+      "blob": "8879b88422e718146320cb3d18d7b1ca03f94e2a",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-track-tools/tests/fusion.rs",
+      "blob": "26829f51b6966c595741e9ad61d31c3592456bc8",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-track-tools/tests/fusion_duplicates.rs",
+      "blob": "6f9532c29dca897ee1c5227bd8dccabaebed8f3a",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-track-tools/tests/optimism.rs",
+      "blob": "d14c2c3d93127d0f013ab8f678606bf98128e5a2",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-track-tools/tests/score.rs",
+      "blob": "b6d35e72f98ab055ee8eacaa3dca86173a28247a",
+      "mode": "100644"
+    },
+    {
+      "path": "crates/oa-track-tools/tests/sealed_tracker_tools.rs",
+      "blob": "e31802ccb14ebdbadb53b99224359c3c2d219222",
+      "mode": "100644"
+    },
+    {
+      "path": "rust-toolchain.toml",
+      "blob": "ef8fe6848f46968040fda38fbb829b4a894db817",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-encounter/Cargo.toml",
+      "blob": "ca78dd25e26798bd5e427064e06b7d1f777efb3b",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-encounter/README.md",
+      "blob": "1862f06f23fabd11b98de34e025869d7df314253",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-encounter/a3_rate_diagnostic_profile_v1.json",
+      "blob": "4e39f9074a46ee7f697961990fe52baf1ec6c3de",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-encounter/a3_rate_profile_v2.json",
+      "blob": "dde3570bc1018f5d5984ba7f1434e93af01e80ea",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-encounter/src/args.rs",
+      "blob": "37c6ac76a4c86c085a16ada0f7480ef8f64a0f24",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-encounter/src/guard.rs",
+      "blob": "5b799982d8d0c652365f7bff4fcd0a4a748c81d5",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-encounter/src/join.rs",
+      "blob": "25c987ba7134c4b64c93030b4236d0e9698c353b",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-encounter/src/lib.rs",
+      "blob": "33169249f1439f50550c5a257d7b1cf2e693aed2",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-encounter/src/qualification.rs",
+      "blob": "8cc7c36cb786b5d03629ca9c2534d05d29e4b60a",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-encounter/src/report.rs",
+      "blob": "e7ac68e1a5e6646ce30c8852c2fa7220d919cb06",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-encounter/src/run.rs",
+      "blob": "c1941a02d9e9bb631f6fcc916c6bb43d47d81103",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-encounter/tests/join.rs",
+      "blob": "83df5010facc6e118413c2f7752f7d1fbfb90750",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-encounter/tests/qualification.rs",
+      "blob": "792e5dec2e6b8f5640a8fc5e1cfdde602b69ee8c",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-encounter/tests/shell.rs",
+      "blob": "d8d0bd42680da07bcd5105a1f54217595dbb85d7",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-legacy-traj/Cargo.toml",
+      "blob": "fe4f953ff75a104f57c28f7ab6ee6f77581aeed3",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-legacy-traj/README.md",
+      "blob": "ca82f4fce7b9fd06ab56f575541d28f4f99e199e",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-legacy-traj/SHARED_TRAJECTORY.md",
+      "blob": "6e42957b47517f65d241a465929740cc48a9c105",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-legacy-traj/src/core/arrival.rs",
+      "blob": "b023bab3b4e097e316e088e9c1053aff1b6e229b",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-legacy-traj/src/core/bins.rs",
+      "blob": "d70223600d12604581498d0a465557d399040bfb",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-legacy-traj/src/core/cross.rs",
+      "blob": "574953cdfe2e65f44b051d5ec030ba3da91adb0e",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-legacy-traj/src/core/join.rs",
+      "blob": "3a94b7cac44bf5358f327902e2483c5eee41f981",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-legacy-traj/src/core/mod.rs",
+      "blob": "34b442f41ec9280eb0008c845f41e9a34be1c6da",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-legacy-traj/src/core/places.rs",
+      "blob": "1c7aa87fcfcc4a8274cf77a8f167f8062d8228d7",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-legacy-traj/src/core/report.rs",
+      "blob": "f7369e0acec236987fae33d0d9229d7f46999430",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-legacy-traj/src/core/trajectory.rs",
+      "blob": "4102ba0d2e3ab5f7f059eb9a6ca190a91188fd53",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-legacy-traj/src/core/types.rs",
+      "blob": "52454dbc8ce146f089e79c4ca10cbd73ed1a262e",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-legacy-traj/src/lib.rs",
+      "blob": "4334c76313b3ed536cf8564e2689afd5ac5a5cef",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-legacy-traj/src/shell/args.rs",
+      "blob": "576bf9dfb3ad5ac780118512847895b24fc5d6eb",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-legacy-traj/src/shell/arrival.rs",
+      "blob": "5b3ee5e5a28ab12975e20d851457b02364eecf89",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-legacy-traj/src/shell/guard.rs",
+      "blob": "008ba134728945fd537655a485413cad58ae6853",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-legacy-traj/src/shell/mod.rs",
+      "blob": "069465212c3e79635045124c05cfc8684014c853",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-legacy-traj/src/shell/places.rs",
+      "blob": "e0f949accd686dd1ee8e384d52e4778c205fb1a9",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-legacy-traj/src/shell/run.rs",
+      "blob": "86320faa9eba0c2ad8264abe460ec60682f6dbf3",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-legacy-traj/src/shell/write.rs",
+      "blob": "1c2596c69a9b16f3d16e3ee718702a5c9fbbd503",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-legacy-traj/tests/core.rs",
+      "blob": "79fd0f7013aca680ffedc830b8bb308df6721c2a",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-legacy-traj/tests/score.rs",
+      "blob": "66108ce88130f4b4d0d617bc010c4d4da3fd5e18",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-legacy-traj/tests/shared_trajectory.rs",
+      "blob": "9dc445f801645cdb8ec46f31e46d5e1c033a2309",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-legacy-traj/tests/shell.rs",
+      "blob": "a00991dd3afd51a0b11f50c654703d347201c3cc",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-msaw/Cargo.toml",
+      "blob": "baa9355a640c5554f62e0f5fb5ba428155cc228c",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-msaw/EVALUATION.md",
+      "blob": "489ce00ca496bb912bbd68fc8714ebd174f05041",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-msaw/README.md",
+      "blob": "0a42df8831ae2fdd047899d44734033d26d6b584",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-msaw/src/args.rs",
+      "blob": "71e4c275913366c520f8c408def8b9cfed0fd9ab",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-msaw/src/chart_raster.rs",
+      "blob": "4ebf5ac0efc29b9f314d04abe3b7f00846ef2381",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-msaw/src/cifp.rs",
+      "blob": "b17c8187697cc7fad14045b9b3ce8e34ce61b5d5",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-msaw/src/coarse.rs",
+      "blob": "26fb39a99b6fc6749901510f9d7bc2461364460e",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-msaw/src/config.rs",
+      "blob": "e7dee2aab126d35b906b5eb82a40dfee61684e40",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-msaw/src/diagnose.rs",
+      "blob": "4a16c34955b87135b20b62bb93f01e60a5acdd9c",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-msaw/src/eligibility.rs",
+      "blob": "e3279bdf77faef3b221ed32c76be424febbb2f9b",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-msaw/src/evaluation.rs",
+      "blob": "f3c2331db3d98f4fe6511f31df9d8622df30a138",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-msaw/src/floors.rs",
+      "blob": "ef2b3efb8b96965d69abee235f133ebff91b84e2",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-msaw/src/guard.rs",
+      "blob": "69f1c35c0a0f22330fe0aca95f8d1a018584efbf",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-msaw/src/lib.rs",
+      "blob": "1bfec5063bb8bead9b8a56fc775b12f5aac0f145",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-msaw/src/main.rs",
+      "blob": "1789be2606a5a9a5caa78f0a30d78db6ba405dcd",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-msaw/src/qnh.rs",
+      "blob": "6e5ab9d449441f631991acce4281e41660e4a2f2",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-msaw/src/regional.rs",
+      "blob": "f84226ff79fd46d4f9dd6434e7e3e6d08f96371b",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-msaw/src/report.rs",
+      "blob": "7e56e6cf228fcc5ed302e366d1bf3a028a0f4ca2",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-msaw/src/run.rs",
+      "blob": "4c6cac5d0c531f8ec6f6e2ab5fb1a2969765339b",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-msaw/testdata/dev.cfg",
+      "blob": "a119fff58f9b92d6f8a8c585c16635ebb63c8259",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-msaw/tests/coarse.rs",
+      "blob": "a64a17b9241a5ecf56aecdd4434e17a4590f6665",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-msaw/tests/eligibility.rs",
+      "blob": "5890b37285254005b4f837cc6359b0047cdceb93",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-msaw/tests/evaluation.rs",
+      "blob": "7c274ead33f86fcba525f56e5ee7ffc79b05e1a0",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-msaw/tests/evaluation_net.rs",
+      "blob": "f478b68950fa86170b85eec34a1e3f785e107b0f",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-msaw/tests/outputs.rs",
+      "blob": "18defe0355d382bce87ac70f11593c8586dfb9da",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-msaw/tests/regional.rs",
+      "blob": "c56d9f3e9f48b491c38c6ea2a3644f4009c018c9",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-msaw/tests/sealed.rs",
+      "blob": "2c77909551316a3d1e43efcb7c4bc5a832b0c079",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-msaw/tests/shell.rs",
+      "blob": "e063907d2b4ea14b31b9ef612d408e97cc8cfe43",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/oa-msaw/tests/terrain.rs",
+      "blob": "ded438267536d097a02a9d98977b55f754eddc5b",
+      "mode": "100644"
+    }
+  ]
+}

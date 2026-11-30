@@ -1,0 +1,251 @@
+{
+  "package_id": "oa-msaw-run",
+  "title": "Historical minimum safe altitude warning shell",
+  "label": "HISTORICAL SOURCE ONLY",
+  "status": "source-pinned; package tests and measurements not run; no current-product verification",
+  "source": {
+    "repository": "AvilaLabs/OpenATCA",
+    "commit": "fb130fd47855750004c2c57903dca36b5cf3fb40",
+    "contract_anchor": "tools/oa-msaw/README.md",
+    "source_files": [
+      {
+        "path": "Cargo.lock",
+        "source_sha256": "9d17f5409029ca13af8b1e07861830112adf887dba38c8bcd41daf9852b9114d",
+        "bytes": 9192,
+        "disposition": "build-or-test-companion"
+      },
+      {
+        "path": "Cargo.toml",
+        "source_sha256": "0f767092a0c3406b4cda96ef102ce841b474e8a0f7d0ffe0de6ea1e59d540b1e",
+        "bytes": 3064,
+        "disposition": "build-or-test-companion"
+      },
+      {
+        "path": "rust-toolchain.toml",
+        "source_sha256": "a84ff04ed9735f00343e37e11cc030ff4a795cfe48c3b488dc6116b4a250a662",
+        "bytes": 460,
+        "disposition": "build-or-test-companion"
+      },
+      {
+        "path": "tools/oa-msaw/Cargo.toml",
+        "source_sha256": "a1124ffb5b2bb36e5e5f0c7b29be8c086fbaaff69a15a4d2c3c123079386c9ac",
+        "bytes": 1812,
+        "disposition": "package-source"
+      },
+      {
+        "path": "tools/oa-msaw/EVALUATION.md",
+        "source_sha256": "a53baaf15db17293a0e93d1b4357bb850ec4bbfeaa50b247a1bc28d21b43bca4",
+        "bytes": 3206,
+        "disposition": "package-source"
+      },
+      {
+        "path": "tools/oa-msaw/README.md",
+        "source_sha256": "776e10fe783679b2f490044d39680d214b66c2b2dae74eec6dc1f48a149ac747",
+        "bytes": 2356,
+        "disposition": "package-source"
+      },
+      {
+        "path": "tools/oa-msaw/src/args.rs",
+        "source_sha256": "e884f2c7d23a595a1fede0a4f7e691c3636ff3d02743d3e3a637328e1797d472",
+        "bytes": 6808,
+        "disposition": "package-source"
+      },
+      {
+        "path": "tools/oa-msaw/src/chart_raster.rs",
+        "source_sha256": "ac5b65b0d8b31f65fa5bf00ac173c379e193f8c854c8fd4ea60245a2bd0456f5",
+        "bytes": 125,
+        "disposition": "package-source"
+      },
+      {
+        "path": "tools/oa-msaw/src/cifp.rs",
+        "source_sha256": "09c48c42d99375730a79827343a2f1315dee166164b26563c9ebb336fac6de98",
+        "bytes": 24328,
+        "disposition": "package-source"
+      },
+      {
+        "path": "tools/oa-msaw/src/coarse.rs",
+        "source_sha256": "cc090ad0f7dfb465de6c3a6d6230b0477c153506dca29501fd7f804b52f7acf7",
+        "bytes": 117,
+        "disposition": "package-source"
+      },
+      {
+        "path": "tools/oa-msaw/src/config.rs",
+        "source_sha256": "095ca7ea1f60503965fdddc58ddebc80c506f1b2089c8f12b3d92e5081749dd9",
+        "bytes": 132,
+        "disposition": "package-source"
+      },
+      {
+        "path": "tools/oa-msaw/src/diagnose.rs",
+        "source_sha256": "4602b5dcf43c3a56f63a475afc17376065d28b5028d6f97cbcb47d5f1b0137be",
+        "bytes": 61293,
+        "disposition": "package-source"
+      },
+      {
+        "path": "tools/oa-msaw/src/eligibility.rs",
+        "source_sha256": "1d19d96d87d9e23a3715552498017599f56627a89150e52ee49bedf122d59a6c",
+        "bytes": 10995,
+        "disposition": "package-source"
+      },
+      {
+        "path": "tools/oa-msaw/src/evaluation.rs",
+        "source_sha256": "15b5507e90bc43f2235a3ef5785f2366b78a3be6dbbe419f11a0a416529f37d8",
+        "bytes": 11407,
+        "disposition": "package-source"
+      },
+      {
+        "path": "tools/oa-msaw/src/floors.rs",
+        "source_sha256": "d98be1e6415b2c43f77ff707dcc9443cee1468da7586c5ee96527b7f18acfa56",
+        "bytes": 125,
+        "disposition": "package-source"
+      },
+      {
+        "path": "tools/oa-msaw/src/guard.rs",
+        "source_sha256": "62d011b81ad46ccfa91622efa8912e9f5e12e566513ff9623fc158bc5d7d5f18",
+        "bytes": 824,
+        "disposition": "package-source"
+      },
+      {
+        "path": "tools/oa-msaw/src/lib.rs",
+        "source_sha256": "8b4c78026e78285c86c60e28538d85fad9ec99e95fd4bbc1e79158493993f4b3",
+        "bytes": 953,
+        "disposition": "package-source"
+      },
+      {
+        "path": "tools/oa-msaw/src/main.rs",
+        "source_sha256": "d1887135bc9856d62b1d3b45bc4ad9f84063accce591224fcb3aa58c24c12062",
+        "bytes": 2066,
+        "disposition": "package-source"
+      },
+      {
+        "path": "tools/oa-msaw/src/qnh.rs",
+        "source_sha256": "2ede90f038837a5a30139f8ac864c50e35730fcdd9616740cf9d977eecab44db",
+        "bytes": 125,
+        "disposition": "package-source"
+      },
+      {
+        "path": "tools/oa-msaw/src/regional.rs",
+        "source_sha256": "d0748f98f21ec4cd865cb1ff199d6f64602ae05fdf68cefc1b257eb32b62e085",
+        "bytes": 126,
+        "disposition": "package-source"
+      },
+      {
+        "path": "tools/oa-msaw/src/report.rs",
+        "source_sha256": "b127e63f77007c07e72edf3ab15492930b579389ad2c09be83d578f1f0165f4f",
+        "bytes": 50730,
+        "disposition": "package-source"
+      },
+      {
+        "path": "tools/oa-msaw/src/run.rs",
+        "source_sha256": "21b7e4e53668ff2e6ea87721e3ab56eee38d2293def0208de3910ddd8cffd1e3",
+        "bytes": 58578,
+        "disposition": "package-source"
+      },
+      {
+        "path": "tools/oa-msaw/testdata/dev.cfg",
+        "source_sha256": "c076e08c94b9323176318d53af294761929089f8d3833037dabed375f189b8ef",
+        "bytes": 4930,
+        "disposition": "package-test-or-example"
+      },
+      {
+        "path": "tools/oa-msaw/tests/coarse.rs",
+        "source_sha256": "0187b9e0c9ed85bc5d4668aeac8292d5f5374ed892eea440a2a6f32a96c65376",
+        "bytes": 10252,
+        "disposition": "package-test-or-example"
+      },
+      {
+        "path": "tools/oa-msaw/tests/eligibility.rs",
+        "source_sha256": "822be4c43f92e5ea338e023ea2439513ddaf988938e11daf8f2a434c39e32350",
+        "bytes": 7233,
+        "disposition": "package-test-or-example"
+      },
+      {
+        "path": "tools/oa-msaw/tests/evaluation.rs",
+        "source_sha256": "f1555b5852877a648c5b9985922472041afd0fce1369cca7e70b7e4be2fffb19",
+        "bytes": 10435,
+        "disposition": "package-test-or-example"
+      },
+      {
+        "path": "tools/oa-msaw/tests/evaluation_net.rs",
+        "source_sha256": "11693ed70470ec72c44cea429a09ad8ded015f69b9c13dfacbc9ede677464b9f",
+        "bytes": 4148,
+        "disposition": "package-test-or-example"
+      },
+      {
+        "path": "tools/oa-msaw/tests/outputs.rs",
+        "source_sha256": "4599be745da19bd8a2ca8b63399aa9744dfcac73b2ded894425d6aa9e8e8fd4e",
+        "bytes": 5361,
+        "disposition": "package-test-or-example"
+      },
+      {
+        "path": "tools/oa-msaw/tests/regional.rs",
+        "source_sha256": "1f7d83574f6a2fd64daf62434f21560957f746a09561fe6dcc9fbaf722605aa0",
+        "bytes": 6075,
+        "disposition": "package-test-or-example"
+      },
+      {
+        "path": "tools/oa-msaw/tests/sealed.rs",
+        "source_sha256": "66d9b68e63b09a8830bfb5acfff95ba4c0275ff7353e81346e4c1c0616bc9e55",
+        "bytes": 6677,
+        "disposition": "package-test-or-example"
+      },
+      {
+        "path": "tools/oa-msaw/tests/shell.rs",
+        "source_sha256": "953635faa3de378809f5f07ae07f4c0f40607d1a35d552160ff12a9829f17b30",
+        "bytes": 74732,
+        "disposition": "package-test-or-example"
+      },
+      {
+        "path": "tools/oa-msaw/tests/terrain.rs",
+        "source_sha256": "2f1f715bdbf85be08ad49d1877fd7acf6d237eb51d29788bad5ba191810190f5",
+        "bytes": 6713,
+        "disposition": "package-test-or-example"
+      }
+    ],
+    "mixed_file_ranges": [],
+    "mixed_source_context": [],
+    "manifest_path": "source/fb130fd/manifest.json",
+    "manifest_sha256": "1e0cc51bb45e74b260e0e706ed0f301b0159bb96ea3398d6481d8af3ea5d94f6",
+    "execution_source": "Full public repository checkout at the exact fb130fd commit; no overlay or source rewrite.",
+    "execution_mode": "exact-source"
+  },
+  "toolchain_and_recipe": {
+    "toolchain": "Rust 1.89.0",
+    "run_command": [
+      "Not run; no package execution or qualified result is included."
+    ],
+    "required_bindings": [
+      "Caller-supplied inputs and configuration, if required by the package; hashes UNKNOWN."
+    ],
+    "output_contract": [
+      "No runtime output is included; outputs depend on caller inputs and selected package API."
+    ],
+    "tests": [
+      "cargo +1.89.0 test --locked --offline -p oa-msaw-run"
+    ],
+    "scope_limit": "Source provenance only. No package tests, private input, or historical result was executed or included."
+  },
+  "input_bindings": [
+    {
+      "kind": "run-specific external or recorded inputs",
+      "sha256": "UNKNOWN",
+      "state": "not supplied; reproduction and result claims remain unqualified"
+    }
+  ],
+  "output_contract": [
+    "No runtime output is included; outputs depend on caller inputs and selected package API."
+  ],
+  "tests": [
+    {
+      "command": "cargo +1.89.0 test --locked --offline -p oa-msaw-run",
+      "result": "not-run; source files are pinned below"
+    }
+  ],
+  "historical_test_references": [],
+  "scope_limit": "No actual run, input, or output is included; source retrieval does not establish run provenance or current product behavior.",
+  "nonclaims": [
+    "This package is not current-product verification or a current capability claim.",
+    "No private or FAA-derived input/output was copied.",
+    "UNKNOWN run bindings are not replaced by fabricated hashes."
+  ],
+  "readme_path": "packages/source-packages/fb130fd/oa-msaw-run/README.md"
+}

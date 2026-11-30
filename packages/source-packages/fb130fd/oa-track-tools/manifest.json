@@ -1,0 +1,173 @@
+{
+  "package_id": "oa-track-tools",
+  "title": "Historical tracker tools and harnesses",
+  "label": "HISTORICAL SOURCE ONLY",
+  "status": "source-pinned; package tests and measurements not run; no current-product verification",
+  "source": {
+    "repository": "AvilaLabs/OpenATCA",
+    "commit": "fb130fd47855750004c2c57903dca36b5cf3fb40",
+    "contract_anchor": "crates/oa-track-tools/Cargo.toml",
+    "source_files": [
+      {
+        "path": "Cargo.lock",
+        "source_sha256": "9d17f5409029ca13af8b1e07861830112adf887dba38c8bcd41daf9852b9114d",
+        "bytes": 9192,
+        "disposition": "build-or-test-companion"
+      },
+      {
+        "path": "Cargo.toml",
+        "source_sha256": "0f767092a0c3406b4cda96ef102ce841b474e8a0f7d0ffe0de6ea1e59d540b1e",
+        "bytes": 3064,
+        "disposition": "build-or-test-companion"
+      },
+      {
+        "path": "crates/oa-track-tools/Cargo.toml",
+        "source_sha256": "bf5b379f2cbd85dbd1ca5f1cef7d2a15ee8d429a622782e5831e10b5c3b576b5",
+        "bytes": 865,
+        "disposition": "package-source"
+      },
+      {
+        "path": "crates/oa-track-tools/examples/fixtures/oa-feed-gaps-clean.txt",
+        "source_sha256": "a115363e686f318fc4af1ba8f495541989b687cd3cae889c8a8f953a995d6db2",
+        "bytes": 1721,
+        "disposition": "package-test-or-example"
+      },
+      {
+        "path": "crates/oa-track-tools/examples/fixtures/oa-feed-gaps-damaged.txt",
+        "source_sha256": "29c746e5345b8030cef6f4125ef5338672a7f77a9df36da2f1a098cdb180831e",
+        "bytes": 1954,
+        "disposition": "package-test-or-example"
+      },
+      {
+        "path": "crates/oa-track-tools/src/fusion_main.rs",
+        "source_sha256": "87bfee3a77d646b5dfa948e0a5250d3565475e06847eac225c8f5c2ddc6958da",
+        "bytes": 45337,
+        "disposition": "package-source"
+      },
+      {
+        "path": "crates/oa-track-tools/src/fusion_score.rs",
+        "source_sha256": "be90ffa66fd8422e06c6650499bb1c37173b4ed4e83906e726afcbf46f4224f8",
+        "bytes": 34060,
+        "disposition": "package-source"
+      },
+      {
+        "path": "crates/oa-track-tools/src/fusion_world.rs",
+        "source_sha256": "2edc191b4dcd5d4e8c9da1cf16ee1c0d2b3dbeab819927422d6403ffe8ce8833",
+        "bytes": 17559,
+        "disposition": "package-source"
+      },
+      {
+        "path": "crates/oa-track-tools/src/lib.rs",
+        "source_sha256": "ff32f69c4962cb12a79cde10e25ea9fdcb6151a6e2c57b367d3e97f567e17fb8",
+        "bytes": 254,
+        "disposition": "package-source"
+      },
+      {
+        "path": "crates/oa-track-tools/src/main.rs",
+        "source_sha256": "e60b7063e0f2ad4765c90ea4cc7a9180286c1ca522167b0517f9566f5422656f",
+        "bytes": 54973,
+        "disposition": "package-source"
+      },
+      {
+        "path": "crates/oa-track-tools/src/score.rs",
+        "source_sha256": "73d9ce1a8e4ee602f31303cc83bd09401a620cbc64e4c8a957824b58811569b4",
+        "bytes": 48419,
+        "disposition": "package-source"
+      },
+      {
+        "path": "crates/oa-track-tools/tests/common/mod.rs",
+        "source_sha256": "5c3673b82ce7bc28ea1640daf285678007e6b5b90ecbd97d308d37ca21a4f8c3",
+        "bytes": 7805,
+        "disposition": "package-test-or-example"
+      },
+      {
+        "path": "crates/oa-track-tools/tests/config_limits.rs",
+        "source_sha256": "522cc6ae20ceda86069a04e9195981d1e7559dc2f39e2c8e1fa03383c87fa455",
+        "bytes": 7120,
+        "disposition": "package-test-or-example"
+      },
+      {
+        "path": "crates/oa-track-tools/tests/fusion.rs",
+        "source_sha256": "1e342086af205a15d6cfd1acfb289a9425349d06b42bbad0a72f940f08f77376",
+        "bytes": 36903,
+        "disposition": "package-test-or-example"
+      },
+      {
+        "path": "crates/oa-track-tools/tests/fusion_duplicates.rs",
+        "source_sha256": "a79155e3b4e843c0c3dfe14381e2f5fd897accc36ec5aa73a40aafbf4de79cec",
+        "bytes": 6020,
+        "disposition": "package-test-or-example"
+      },
+      {
+        "path": "crates/oa-track-tools/tests/optimism.rs",
+        "source_sha256": "a3e906bf224b714bace2822633030d66b3e259127a9ca93e75163f75c8870e2e",
+        "bytes": 18930,
+        "disposition": "package-test-or-example"
+      },
+      {
+        "path": "crates/oa-track-tools/tests/score.rs",
+        "source_sha256": "a8c959603575f5f660753b7e18e74871530e1743a1ad4efb89dbf0e8d6eaf68d",
+        "bytes": 52671,
+        "disposition": "package-test-or-example"
+      },
+      {
+        "path": "crates/oa-track-tools/tests/sealed_tracker_tools.rs",
+        "source_sha256": "81f9ba5be4b10955e144e830e09bffdada7f120fbf09ce73d2d65122e70b0bf3",
+        "bytes": 2553,
+        "disposition": "package-test-or-example"
+      },
+      {
+        "path": "rust-toolchain.toml",
+        "source_sha256": "a84ff04ed9735f00343e37e11cc030ff4a795cfe48c3b488dc6116b4a250a662",
+        "bytes": 460,
+        "disposition": "build-or-test-companion"
+      }
+    ],
+    "mixed_file_ranges": [],
+    "mixed_source_context": [],
+    "manifest_path": "source/fb130fd/manifest.json",
+    "manifest_sha256": "1e0cc51bb45e74b260e0e706ed0f301b0159bb96ea3398d6481d8af3ea5d94f6",
+    "execution_source": "Full public repository checkout at the exact fb130fd commit; no overlay or source rewrite.",
+    "execution_mode": "exact-source"
+  },
+  "toolchain_and_recipe": {
+    "toolchain": "Rust 1.89.0",
+    "run_command": [
+      "Not run; no package execution or qualified result is included."
+    ],
+    "required_bindings": [
+      "Caller-supplied inputs and configuration, if required by the package; hashes UNKNOWN."
+    ],
+    "output_contract": [
+      "No runtime output is included; outputs depend on caller inputs and selected package API."
+    ],
+    "tests": [
+      "cargo +1.89.0 test --locked --offline -p oa-track-tools"
+    ],
+    "scope_limit": "Source provenance only. No package tests, private input, or historical result was executed or included."
+  },
+  "input_bindings": [
+    {
+      "kind": "run-specific external or recorded inputs",
+      "sha256": "UNKNOWN",
+      "state": "not supplied; reproduction and result claims remain unqualified"
+    }
+  ],
+  "output_contract": [
+    "No runtime output is included; outputs depend on caller inputs and selected package API."
+  ],
+  "tests": [
+    {
+      "command": "cargo +1.89.0 test --locked --offline -p oa-track-tools",
+      "result": "not-run; source files are pinned below"
+    }
+  ],
+  "historical_test_references": [],
+  "scope_limit": "No actual run, input, or output is included; source retrieval does not establish run provenance or current product behavior.",
+  "nonclaims": [
+    "This package is not current-product verification or a current capability claim.",
+    "No private or FAA-derived input/output was copied.",
+    "UNKNOWN run bindings are not replaced by fabricated hashes."
+  ],
+  "readme_path": "packages/source-packages/fb130fd/oa-track-tools/README.md"
+}
