@@ -121,6 +121,12 @@
         "source_sha256": "a84ff04ed9735f00343e37e11cc030ff4a795cfe48c3b488dc6116b4a250a662",
         "bytes": 460,
         "disposition": "build-or-test-companion"
+      },
+      {
+        "path": "tools/test_tracker_package_boundary.py",
+        "source_sha256": "550d1d629aa7fcfce7630572601d64cfbedd77c1062848d186051b4b827ee00f",
+        "bytes": 4603,
+        "disposition": "build-or-test-companion"
       }
     ],
     "mixed_file_ranges": [],

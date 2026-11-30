@@ -9,3 +9,5 @@ Package source entries are indexed in [`source/fb130fd/manifest.json`](../../../
 Toolchain: Rust 1.89.0. Suggested package test recipe: `cargo +1.89.0 test --locked --offline -p oa-track-tools`. It was not run for this historical source package.
 
 Caller inputs and input hashes are UNKNOWN. No input/output data is included.
+
+The retired package-boundary regression is a test companion, recorded at `source/fb130fd/manifest.json` line 766; it is historical source, not a current tracker requirement check.
